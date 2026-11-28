@@ -1,0 +1,3141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soul Free System — 영성을 맑히고 영혼을 자유롭게 하는</title>
+<meta name="description" content="현 정(太空 玄楨) 시인의 《Soul Free System》 — 영성을 맑히고 영혼을 자유롭게 하는. 빛의 치유, 연구 보고서, 한 가족사, Buddha System. 한국어·English·日本語·中文.">
+<meta name="author" content="현 정 (Hyun Jung)">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="Soul Free System — Purifying your spirituality and freeing your soul">
+<meta property="og:description" content="영성을 맑히고 영혼을 자유롭게 하는 / Purifying your spirituality and freeing your soul — by 현 정 (太空 玄楨)">
+<meta property="og:type" content="book">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='96' fill='%236b6467'/%3E%3Cpath d='M100 72 L127 124 L73 124 Z' fill='%230d0b0c'/%3E%3Ccircle cx='100' cy='45' r='15' fill='%232f6fb5'/%3E%3Ccircle cx='50' cy='136' r='14' fill='%23fdfdfb'/%3E%3Ccircle cx='150' cy='136' r='15' fill='%23d18b28'/%3E%3C/svg%3E">
+<style>
+/* Soul Free System — 4-language single-file site */
+:root{
+  --fs: 20px;
+  --bg: #fbf8f2;
+  --bg-2: #f4eee2;
+  --panel: #ffffff;
+  --ink: #241f1a;
+  --ink-soft: #4d453c;
+  --ink-mute: #7a7065;
+  --line: #e2d7c4;
+  --accentl: #b5431a;
+  --accent: #c0511f;
+  --blue: #1f4e8c;
+  --gold: #9d7420;
+  --shadow: 0 1px 2px rgba(60,40,20,.06), 0 10px 30px rgba(60,40,20,.07);
+  --max: 47rem;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕","Noto Sans KR","Hiragino Sans","Yu Gothic",'Microsoft YaHei',system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:var(--fs); line-height:1.85;
+  letter-spacing:-0.003em;
+  word-break:keep-all; overflow-wrap:break-word;
+}
+body[data-lang="ja"],body[data-lang="zh"]{word-break:normal;line-break:strict}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accentl);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #2f6fb5;outline-offset:2px;border-radius:4px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,242,.94);
+  -webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.hdr-in{max-width:74rem;margin:0 auto;padding:.5rem 1rem;display:flex;flex-wrap:wrap;gap:.45rem .8rem;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.55rem;min-width:0}
+.brand svg{width:2.1rem;height:2.1rem;flex:none}
+.brand-txt{min-width:0}
+.brand-sub{display:block;font-size:.62em;color:var(--ink-mute);line-height:1.5;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:32ch}
+.brand-name{display:block;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Batang","바탕",serif;font-weight:700;font-size:.98em;line-height:1.25;letter-spacing:.01em}
+.controls{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.grp{display:flex;align-items:center;gap:.25rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.16rem}
+.grp-label{font-size:.62em;color:var(--ink-mute);padding:0 .35rem;white-space:nowrap}
+.btn{
+  font:inherit;font-size:.72em;line-height:1.4;
+  color:var(--ink-soft);background:transparent;border:0;border-radius:999px;
+  padding:.34em .7em;cursor:pointer;white-space:nowrap;
+  transition:background .15s,color .15s;
+}
+.btn:hover{background:var(--bg-2);color:var(--ink)}
+.btn[aria-pressed="true"],.btn.is-on{background:var(--ink);color:#fff}
+.btn.lang[aria-pressed="true"]{background:var(--accent);color:#fff}
+.btn.fs{min-width:2.5em;font-weight:700}
+.btn.reset{font-size:.68em;padding:.34em .55em}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60rem 30rem at 12% -10%, #fff6e6 0%, rgba(255,246,230,0) 60%),
+    radial-gradient(40rem 24rem at 100% 0%, #eef3fb 0%, rgba(238,243,251,0) 55%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.hero-in{max-width:74rem;margin:0 auto;padding:3.4rem 1.2rem 3rem;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:2.5rem;align-items:center}
+.hero-kicker{font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--accentl);margin:0 0 .9rem;line-height:1.7}
+.hero h1{margin:0;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:2.4em;line-height:1.12;letter-spacing:-.012em;font-weight:700}
+.hero-sub{margin:.35rem 0 0;font-size:1.02em;color:var(--ink-soft);font-family:"Iowan Old Style",Palatino,Georgia,"Batang","바탕",serif}
+.hero-rule{width:3.4rem;height:3px;background:var(--accent);border:0;margin:1.4rem 0 1.1rem}
+.hero-desc{margin:0;color:var(--ink-soft);max-width:34em}
+.hero-meta{margin:1.1rem 0 0;font-size:.72em;color:var(--ink-mute);letter-spacing:.02em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.cta{
+  display:inline-block;font-size:.78em;line-height:1.4;padding:.7em 1.2em;border-radius:999px;
+  border:1px solid var(--ink);color:#fff;background:var(--ink);text-decoration:none;
+}
+.cta:hover{background:#000;text-decoration:none}
+.cta.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.cta.ghost:hover{background:#fff}
+.hero-art{display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.cover-wrap{position:relative;border-radius:4px;overflow:hidden;box-shadow:0 18px 44px rgba(60,40,20,.22);border:1px solid rgba(0,0,0,.06);max-width:24rem;width:100%}
+.cover-wrap img{width:100%}
+.caption{font-size:.64em;color:var(--ink-mute);letter-spacing:.04em;text-align:center}
+
+/* ---------- toc ---------- */
+.toc{max-width:74rem;margin:0 auto;padding:2.6rem 1.2rem 1rem}
+.toc h2{font-size:.78em;letter-spacing:.16em;color:var(--ink-mute);text-transform:uppercase;margin:0 0 1rem;font-weight:600}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.1rem .9rem}
+.toc a{display:flex;gap:.55rem;align-items:baseline;padding:.42rem .2rem;border-bottom:1px solid rgba(226,215,196,.7);font-size:.84em;color:var(--ink-soft)}
+.toc a:hover{color:var(--accentl);text-decoration:none}
+.toc a .n{font-family:Georgia,serif;font-size:.82em;color:var(--ink-mute);min-width:1.6em}
+.toc a.part{font-weight:700;color:var(--ink);border-bottom-color:var(--line)}
+.toc a.part .n{color:var(--accent)}
+
+/* ---------- sections ---------- */
+.sec{padding:3.2rem 0;border-bottom:1px solid rgba(226,215,196,.7)}
+.sec:nth-of-type(even){background:linear-gradient(180deg,rgba(244,238,226,.55),rgba(244,238,226,0))}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.2rem}
+.sec-num{font-family:Georgia,serif;font-size:.72em;letter-spacing:.16em;color:var(--accentl);margin:0 0 .5rem}
+h2.sec-h{
+  font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Batang","바탕","AppleMyungjo",serif;
+  font-size:1.62em;line-height:1.32;margin:0 0 .3rem;letter-spacing:-.01em;font-weight:700;
+  scroll-margin-top:6rem;
+}
+.h-en{display:block;font-size:.56em;font-weight:500;letter-spacing:.06em;color:var(--ink-mute);margin-top:.35rem;font-family:Georgia,serif}
+.lead{font-size:.96em;color:var(--ink-soft);margin:1.1rem 0 0}
+h3{font-size:1.06em;line-height:1.5;margin:2rem 0 .6rem;font-weight:700;color:var(--ink)}
+h3 .h3n{color:var(--accentl);font-family:Georgia,serif;font-size:.86em;margin-right:.4em}
+h4{font-size:.94em;margin:1.5rem 0 .4rem;font-weight:700;color:var(--accentl);letter-spacing:.01em}
+p{margin:.85rem 0}
+ul,ol{margin:.8rem 0;padding-left:1.35em}
+li{margin:.42rem 0}
+li::marker{color:var(--accent)}
+ul.tight li{margin:.3rem 0}
+strong{font-weight:700;color:var(--ink)}
+em{font-style:normal;background:linear-gradient(transparent 62%, #f6e2c8 62%);padding:0 .1em}
+.en-term{font-family:Georgia,serif;font-size:.94em;letter-spacing:.01em}
+blockquote{
+  margin:1.6rem 0;padding:1rem 1.2rem 1rem 1.4rem;border-left:3px solid var(--accent);
+  background:rgba(255,255,255,.72);border-radius:0 6px 6px 0;
+  font-family:"Iowan Old Style",Palatino,Georgia,"Batang","바탕",serif;font-size:1.02em;line-height:1.75;color:#2b241d;
+}
+blockquote p{margin:.4rem 0}
+blockquote cite{display:block;margin-top:.7rem;font-size:.72em;font-style:normal;color:var(--ink-mute);font-family:inherit}
+.callout{
+  margin:1.5rem 0;padding:1rem 1.15rem;border:1px solid var(--line);border-radius:8px;
+  background:rgba(255,255,255,.8);box-shadow:var(--shadow);font-size:.92em;
+}
+.callout .t{display:block;font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--accentl);margin-bottom:.45rem;font-weight:700}
+.callout p:first-of-type{margin-top:0}
+.callout p:last-child{margin-bottom:0}
+.note{font-size:.78em;color:var(--ink-mute);margin:1.2rem 0 0;line-height:1.75}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.9rem;margin:1.5rem 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.05rem 1.1rem;box-shadow:var(--shadow)}
+.card .k{display:flex;align-items:center;gap:.5rem;font-size:.72em;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:.4rem}
+.card .dot{width:.85rem;height:.85rem;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.18)}
+.dot.trans{background:linear-gradient(135deg,#fdfdfd,#dfe9f2);border-color:#b9cddd}
+.dot.white{background:#fff;box-shadow:0 0 0 1px #ddd inset}
+.dot.gold{background:linear-gradient(135deg,#f0c250,#b8860b);border-color:#a9770c}
+.card h3{margin:.1rem 0 .35rem;font-size:1em}
+.card p{margin:.2rem 0;font-size:.86em;color:var(--ink-soft);line-height:1.7}
+.card .en{font-family:Georgia,serif;font-size:.78em;color:var(--ink-mute);letter-spacing:.04em}
+
+/* kv */
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.55rem 1.1rem;margin:1.3rem 0;font-size:.9em}
+.kv dt{color:var(--accentl);font-weight:700;letter-spacing:.02em}
+.kv dd{margin:0;color:var(--ink-soft)}
+@media (max-width:34rem){.kv{grid-template-columns:1fr;gap:.15rem .8rem}.kv dd{margin-bottom:.6rem}}
+
+/* flow steps */
+.flow{display:grid;gap:.7rem;margin:1.4rem 0;counter-reset:fl}
+.step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:.9rem 1rem .9rem 3rem;box-shadow:var(--shadow)}
+.step::before{counter-increment:fl;content:counter(fl);position:absolute;left:.85rem;top:.95rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,serif;font-size:.72em;display:flex;align-items:center;justify-content:center}
+.step .st{display:block;font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--accentl);margin-bottom:.2rem}
+.step p{margin:.2rem 0;font-size:.9em}
+
+/* timeline */
+.tl{list-style:none;margin:1.4rem 0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:.28rem 0 .28rem 1.2rem;margin:0;font-size:.88em}
+.tl li::before{content:"";position:absolute;left:-.36rem;top:.95em;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl .y{font-family:Georgia,serif;font-weight:700;color:var(--accentl);margin-right:.5rem;font-size:.94em}
+
+/* poem */
+.poem{
+  margin:2rem 0;padding:2.2rem 1.5rem;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:rgba(255,255,255,.6);
+  font-family:"Iowan Old Style",Palatino,Georgia,"Batang","바탕",serif;line-height:2.1;
+}
+.poem p{margin:.2rem 0;font-size:1.06em}
+.poem .ph{font-size:.7em;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-mute);font-family:inherit;margin-bottom:1rem}
+.poem .gap{height:.7rem}
+.poem .sig{font-size:.78em;color:var(--ink-mute);margin-top:1.2rem}
+
+/* part banner */
+.part-banner{background:linear-gradient(160deg,#2a2724 0%,#3a322a 55%,#4b3a2a 100%);color:#f7efe2;padding:3.4rem 0}
+.part-banner .wrap{max-width:var(--max)}
+.part-banner .pb-k{font-size:.7em;letter-spacing:.3em;text-transform:uppercase;color:#e3b47c;margin:0 0 .8rem}
+.part-banner h2{font-family:"Iowan Old Style",Palatino,Georgia,"Batang","바탕",serif;font-size:1.9em;line-height:1.3;margin:0;color:#fff}
+.part-banner p{margin:.8rem 0 0;color:#ddd0bd;font-size:.9em}
+.part-banner .pb-en{font-family:Georgia,serif;font-size:.8em;letter-spacing:.06em;color:#c9b79d;margin-top:.5rem}
+
+/* footer */
+.site-foot{background:#211d19;color:#cfc3b2;padding:2.6rem 0 3.2rem;font-size:.8em;line-height:1.85}
+.site-foot .wrap{max-width:var(--max)}
+.site-foot h2{font-size:.86em;color:#f3e8d6;letter-spacing:.06em;margin:0 0 .8rem}
+.site-foot p{margin:.5rem 0;color:#bdb0a0}
+.site-foot a{color:#e3b47c}
+.site-foot .disc{border-top:1px solid #3a342c;margin-top:1.6rem;padding-top:1.2rem;font-size:.92em;color:#a99c8c}
+.site-foot .copy{margin-top:1.2rem;color:#8d8175;font-size:.92em;letter-spacing:.03em}
+
+#backtop{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid rgba(0,0,0,.1);background:rgba(255,255,255,.95);box-shadow:var(--shadow);
+  color:var(--ink);font:inherit;font-size:.8em;cursor:pointer;display:none;align-items:center;justify-content:center;
+}
+#backtop.show{display:flex}
+
+/* responsive */
+@media (max-width:52rem){
+  .hero-in{grid-template-columns:1fr;gap:1.8rem;padding-top:2.4rem}
+  .hero-art{order:-1;align-items:flex-start}
+  .cover-wrap{max-width:15rem}
+  .hero h1{font-size:2em}
+}
+@media (max-width:34rem){
+  :root{--fs:19px}
+  .hdr-in{padding:.42rem .7rem}
+  .brand-sub{display:none}
+  .hero-in{padding:1.8rem .9rem 2rem}
+  .hero h1{font-size:1.72em}
+  .wrap{padding:0 .95rem}
+  .sec{padding:2.4rem 0}
+  h2.sec-h{font-size:1.38em}
+  blockquote{padding:.85rem .95rem .85rem 1rem}
+  .grp-label{display:none}
+  .toc{padding:2rem .95rem .6rem}
+}
+@media print{
+  .site-header,.hero-cta,#backtop,.toc{display:none}
+  body{background:#fff;font-size:11pt}
+  .sec{page-break-inside:avoid;border:0}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+
+</style>
+</head>
+<body data-lang="ko">
+
+<header class="site-header">
+  <div class="hdr-in">
+    <div class="brand">
+      <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="hfg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#7d7478"/><stop offset="100%" stop-color="#5c5458"/></radialGradient>
+          <linearGradient id="hgld" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f6c85a"/><stop offset="100%" stop-color="#c8781a"/></linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="96" fill="url(#hfg)"/>
+        <path d="M100 72 L127 124 L73 124 Z" fill="#0d0b0c"/>
+        <line x1="100" y1="66" x2="100" y2="55" stroke="#0d0b0c" stroke-width="3"/>
+        <line x1="74" y1="126" x2="63" y2="132" stroke="#0d0b0c" stroke-width="3"/>
+        <line x1="126" y1="126" x2="137" y2="132" stroke="#0d0b0c" stroke-width="3"/>
+        <circle cx="100" cy="45" r="15" fill="#2f6fb5"/>
+        <circle cx="50" cy="136" r="14" fill="#fdfdfb" stroke="#d8d4cc" stroke-width="1"/>
+        <circle cx="150" cy="136" r="15" fill="url(#hgld)"/>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-sub" id="brand-sub">영성을 맑히고 영혼을 자유롭게 하는</span>
+        <span class="brand-name">Soul Free System</span>
+      </span>
+    </div>
+    <div class="controls">
+      <div class="grp" id="langGroup" role="group" aria-label="언어">
+        <span class="grp-label" id="langLabel">언어</span>
+        <button type="button" class="btn lang" data-lang="ko" lang="ko" onclick="SFS.setLang('ko')">한국어</button>
+        <button type="button" class="btn lang" data-lang="en" lang="en" onclick="SFS.setLang('en')">English</button>
+        <button type="button" class="btn lang" data-lang="ja" lang="ja" onclick="SFS.setLang('ja')">日本語</button>
+        <button type="button" class="btn lang" data-lang="zh" lang="zh-Hans" onclick="SFS.setLang('zh')">中文</button>
+      </div>
+      <div class="grp" role="group" aria-labelledby="fsLabel">
+        <span class="grp-label" id="fsLabel">글씨</span>
+        <button type="button" class="btn fs" onclick="SFS.smaller()" aria-label="글씨 작게" title="글씨 작게">A−</button>
+        <button type="button" class="btn fs" onclick="SFS.bigger()" aria-label="글씨 크게" title="글씨 크게">A+</button>
+        <button type="button" class="btn reset" id="resetBtn" onclick="SFS.reset()">초기화</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero" aria-label="Soul Free System"></section>
+
+<section class="toc" id="toc">
+  <h2 id="toc-title">차례</h2>
+  <p id="toc-lead" style="font-size:.84em;color:var(--ink-mute);margin:0 0 1rem;max-width:40em"></p>
+  <ol id="toc-list"></ol>
+</section>
+
+<main id="app"></main>
+
+<footer class="site-foot">
+  <div class="wrap" id="foot-body"></div>
+</footer>
+
+<button type="button" id="backtop" aria-label="맨 위로">↑</button>
+
+<noscript>
+  <div style="max-width:47rem;margin:2rem auto;padding:1rem 1.2rem;font-family:sans-serif">
+    이 페이지는 자바스크립트로 언어를 바꿉니다. 자바스크립트를 켜 주세요. / This page switches languages with JavaScript; please enable it.
+  </div>
+</noscript>
+
+<script>
+/* 한국어 — 원문(책)의 표현을 살려 정리 */
+window.L_KO = {
+  doc_title: "Soul Free System — 영성을 맑히고 영혼을 자유롭게 하는",
+  brand_sub: "영성을 맑히고 영혼을 자유롭게 하는",
+  brand_name: "Soul Free System",
+  lang_label: "언어",
+  font_label: "글씨",
+  reset: "초기화",
+  reset_title: "글씨 크기를 처음(20px)으로 되돌립니다",
+  toc_title: "차례",
+  toc_lead: "차례를 누르면 그 자리로 바로 갑니다. 위쪽의 언어 단추로 한국어·English·日本語·中文을 오갈 수 있습니다.",
+  back_top: "맨 위로",
+
+  /* hero */
+  hero_kicker: "깨달음에 드는 Buddha System · 영문 번역본 첨부",
+  hero_desc: "빛은 영성적이면서 물리적인 존재입니다. 투명과 백색과 금빛, 세 에너지장이 흐르는 공간에서 영혼의 상처를 씻고 영성을 맑히는 〈Soul Free System〉. 그 연구 보고서와 한 가족의 사연, 그리고 깨달음의 길을 여는 〈Buddha System〉을 한자리에 모았습니다.",
+  hero_meta: "2023년 초판 · 2026년 재판 · 한누리미디어",
+  hero_btn_read: "서문부터 읽기",
+  hero_btn_toc: "차례 보기",
+  cover_caption: "책 표지",
+  symbol_caption: "표지 심볼 — 삼원(三圓)의 도형",
+
+  /* nav */
+  nav_preface: "서문",
+  nav_light: "빛의 치유",
+  nav_part1: "1부 · Soul Free System",
+  nav_ideology: "이념",
+  nav_goals: "목표",
+  nav_action: "실천 아이디어",
+  nav_why: "개발해야 하는 이유",
+  nav_motivation: "개발하게 된 동기",
+  nav_study: "Study Group 참가 자격",
+  nav_topics: "나누는 주제",
+  nav_counsel: "상담 원칙",
+  nav_isearch: "I-Search Program",
+  nav_thought: "사고실험의 활용",
+  nav_research: "연구 주제와 탐색",
+  nav_devices: "기기들",
+  nav_journal: "일지",
+  nav_method: "치유 방법과 근본 원리",
+  nav_first: "the First System",
+  nav_second: "the Second System",
+  nav_third: "the Third System",
+  nav_master: "the Master Chamber",
+  nav_making: "Master Chamber 만들기",
+  nav_superball: "the Super Ball",
+  nav_proof: "과학적 증명",
+  nav_sequence: "기본 진행 순서",
+  nav_twogoals: "두 가지 목표",
+  nav_buddha: "Buddha System",
+  nav_part2: "2부 · 한 가족사",
+  nav_family: "한 가족사",
+  nav_poem: "영성의 진화 (시)",
+  nav_friend: "벗의 한 마디",
+  nav_author: "저자 소개",
+  nav_book: "책 정보",
+
+  /* preface */
+  pre_h2: "서문",
+  pre_h2_en: "Preface",
+  pre_p1: "생명의 존재는 본래 투명한 빛이다. 빛은 영성적인 동시에 물리적인 존재로 보인다. 눈에 보이는 빛은 물리적인 존재이며, 눈에 보이지 않는 빛의 에너지장은 영성적인 존재일 것이다. 이 투명한 빛이 개성을 띠며 고유한 빛으로 한정되어진다. 다시 투명한 빛으로 돌아가는 것이 본래의 나로 돌아가는 것이다. 여러 색의 빛이 가진 눈에 보이지 않는 건강한 에너지장이 작용하는 물리적 공간을 〈Soul Free System〉이라 하였다.",
+  pre_p2: "이런 영성적인 공간을 만드는 것이 지금의 기술로는 쉽지 않을 것이다. 사람의 아우라 등을 찍는 영상기술은 가능하나 영혼을 찍는 기술은 아직 미흡한 걸로 알려져 있다. 그러나 과학기술이 하루가 다르게 빠른 속도로 눈부신 발전을 하고 있다. 이 문제는 머지않아 해결될 것으로 기대된다.",
+  pre_p3: "청소년을 비롯해서 많은 사람들이 우울증, 자살충동, 빙의, 정신질환 등으로 고생하고 있다. 스님·목사·신부·무당·퇴마사 등이 이 일들을 하고 있지만 그 결과에 대해 제대로 증명은 못하고 있다. 이 작업을 과학적으로 진행하려고 한다. 관심 있는 사람들이 이 아이디어를 계속 연구 발전시키고 〈Soul Free System〉이 완성되어 영적 상처가 치유될 수 있다면 그보다 좋은 일은 없을 것이다.",
+  pre_p4: "이 〈System〉을 활용해 많은 사람들, 특히 청소년들이 우울증·자살충동·정신질환·빙의 등에서 벗어날 수 있을 것이다. 더 나아가 오랜 수행을 하지 않고도 〈Buddha System〉으로 붓다의 깨달음의 길을 여는 날도 올 것이다.",
+  pre_def_t: "두 개의 Mechanism",
+  pre_def1_t: "〈Soul Free System〉",
+  pre_def1_d: "심리적·정신적·영적 치유를 하는 Mechanism이다.",
+  pre_def2_t: "〈Buddha System〉",
+  pre_def2_d: "깨달음에 이르는 Mechanism이다.",
+  pre_p5: "저자가 추구하는 〈Soul Free System〉의 최종 목적지는 개인적인 노력으로 부처가 되는 게 아니라, 영성적인 시스템이 부처의 깨달음의 길을 열게 하는 〈붓다시스템; Buddha System〉이다. 우리 인간의 진화가 우리 모두 부처가 되어야 끝난다고 가정한다면, 이 ‘시스템’이 그 기간을 단축해 줄 수도 있을 것이다.",
+  pre_p6: "이 책을 영성에 대한 물리적 단초를 제공하는 〈연구보고서〉로 이해하시라. 영어권을 비롯해서 그 누군가가 이 연구를 계속 이어가기를 기대한다. 끝으로, 이 〈Soul Free System〉에 관심을 갖고 직접적인 개발의 동기가 된 저자의 가족사를 첨부한다.",
+  pre_sig: "— 저자의 〈서문〉 중에서",
+
+  /* light */
+  light_h2: "빛의 치유",
+  light_h2_en: "Healing of Light",
+  light_lead: "빛은 영성적이며 물리적인 존재다. 눈에는 보이지 않지만 여러 가지 색의 빛이 가진 본래의 기능은 잃지 않고, 각각의 빛이 가진 에너지장의 힘으로 치유하는 분야.",
+  light_c1_k: "투명 에너지장",
+  light_c1_en: "Transparent field",
+  light_c1_d: "모든 차원을 명징하게 정화한다.",
+  light_c2_k: "백색 에너지장",
+  light_c2_en: "White field",
+  light_c2_d: "영성계의 삿된 기운을 청소한다.",
+  light_c3_k: "금빛 에너지장",
+  light_c3_en: "Golden field",
+  light_c3_d: "생명을 기르고 진화시킨다.",
+  light_note: "세 빛은 섞이면 서로 간섭할 수 있으므로 투명 → 백색 → 금빛의 순서로 진행한다. 이 세 에너지장이 흐르는 물리적 공간이 〈Soul Free System〉이다.",
+
+  /* part 1 banner */
+  part1_k: "PART 1",
+  part1_h: "Soul Free System",
+  part1_p: "연구 보고서 — 보이지 않는 빛의 치료법",
+  part1_en: "Research Report",
+
+  /* ideology */
+  ideo_h2: "이념",
+  ideo_h2_en: "Ideology",
+  ideo_lead: "〈Soul Free System〉 연구소는 보이지 않는 빛의 치료법을 연구한다. 빛은 영성적이며 물리적인 존재다. 눈에는 보이지 않지만 여러 가지 색의 빛이 가진 본래의 기능은 잃지 않고, 각각의 빛이 가진 에너지장으로 치유하는 방법을 연구한다.",
+  ideo_h3_space: "System 공간",
+  ideo_space: [
+    "슈만공진(7.83Hz)이 늘 유지된다.",
+    "영성을 Up-grade 시키는 공간.",
+    "영적 변화를 모니터링하는 기계장치.",
+    "영성 힐링센터로 활용."
+  ],
+  ideo_h3_para: "신패러다임",
+  ideo_para: [
+    "목표가 뚜렷하고 사회에 공헌하는 신패러다임.",
+    "지적 사업이고 교육사업이며,",
+    "사람을 이롭게 하며 사람과 사람이 만나는 장(場)."
+  ],
+  ideo_h3_design: "공간의 설계",
+  ideo_k_atm_t: "분위기",
+  ideo_k_atm_d: "북카페 타입 — 마음이 열리는, 편안한.",
+  ideo_k_in_t: "내부",
+  ideo_k_in_d: "천장 — 투명청색 / 좌측 — 백색 / 우측 — 금빛 / 정면 — 노란색 톤(흰 나비와 청소년 그림) / 문 쪽 — 보라.",
+  ideo_k_fix_t: "비품",
+  ideo_k_fix_d: "개인 책상, Round Table, 의자 7개, Note Book, 프린터, 오디오시스템, 책꽂이, 커피세트, 정수기, 냉장고, 조명 등.",
+  ideo_k_doc_t: "갖춤",
+  ideo_k_doc_d: "사업자등록증, 〈Soul Free System〉 명함.",
+  ideo_k_op_t: "운영",
+  ideo_k_op_d: "사무실을 7.83Hz의 슈만공진 상태로 유지한다. 편하게 대화를 나눌 수 있는 카페 분위기에서 〈Soul Free System〉 기초이론 정리 등을 한다. 〈Soul Free System〉, the Master Chamber, the Super Ball 연구를 마무리한다.",
+
+  /* goals */
+  goals_h2: "목표",
+  goals_h2_en: "Goals",
+  goals_items: [
+    "빙의를 해소시켜 두 영혼을 자유롭게 한다.",
+    "우울증 등 심리적·정신적 질병을 치유한다.",
+    "자살률을 낮춘다.",
+    "영적 치유가 끝난 후에는 I-Search Program·심리상담기법 등으로 정상적인 생활을 하도록 돕는다."
+  ],
+  goals_note: "몸(물질)과 영혼(비물질)이 만나는 마음을 물리적으로 정화시켜 영성을 맑히고 영혼을 자유롭게 한다.",
+  goals_h3: "연구의 물음",
+  goals_q: [
+    "깨달은 자들이 뿜어내는 (초)능력의 근원 뿌리는 무엇인가? 어디인가? System적인 활용방법은?",
+    "임계점을 넘어 자발적 창발이 일어나도록 선택—집중—기도 정진하는 방법은?",
+    "깨달음에 이를 수 있는 〈Buddha System〉의 물리적 공간을 만들어 낼 수 있을까?",
+    "참나의 경계를 물리적으로 밝힐 수 있을까?",
+    "영혼의 존재, 영성에너지를 물리적으로 밝힐 수 있을까?"
+  ],
+
+  /* action ideas */
+  act_h2: "실천 아이디어",
+  act_h2_en: "Action Ideas",
+  act_c1_t: "〈Soul Free System〉",
+  act_c1_d: "〈눈에 보이지 않는〉 1st(투명) Chamber, 2nd(백색) Chamber, 3rd(금빛) Chamber의 각 장에 흐르는 에너지로 영성을 맑히고 영혼이 자유로워지도록 하는 장치가 있는 공간.",
+  act_c2_t: "the Master Chamber",
+  act_c2_d: "1st·2nd·3rd의 에너지가 물리적으로 통합 작용하는 실제 공간. the Master가 원격 치유를 성취해 내는 (가상) 공간이며, 이 안에서 치유가 이루어진다.",
+  act_c3_t: "the Super Ball",
+  act_c3_d: "영적 치유를 치료하는 현실적이고 강력한 마무리 System.",
+  act_c4_t: "운(運)을 열고 원(願)을 발하다",
+  act_c4_d: "소원을 이루는 기도 방법.",
+  act_p1: "〈Soul Free System〉은 〈눈에 보이지 않는〉 투명~백색~금빛의 물리적인 작용의 힘으로 치유한다. 기도·발원·축원은 보조적으로 쓰일 수 있다.",
+  act_h3_energy: "세 에너지장의 자리",
+  act_energy: [
+    "〈금빛 에너지장〉은 현실계(3차원)의 발원을 이루어 내는 힘으로 작용한다.",
+    "〈백색 에너지장〉은 영성계(4차원)의 삿된 기운과 탁한 기운을 청소한다.",
+    "〈투명 에너지장〉은 차원의 모든 기운을 명징하게 정화시키는 작용을 한다."
+  ],
+  act_tip: "투명 에너지장이 백색이나 금빛 에너지장을 만드는 것보다 더 어려우면, 우선 백색과 금빛 에너지장으로 영성계와 현실계의 치유 치료를 먼저 해 볼 수도 있을 것이다.",
+
+  /* why */
+  why_h2: "Soul Free System을 개발해야 하는 이유",
+  why_h2_en: "Reasons to Develop It",
+  why_items: [
+    "상담자에게 영적인 위험성이 없이 누구나 치유가 가능하다.",
+    "상담자의 영적 치유 능력에 상관없이 치유가 가능하다.",
+    "상담자가 자칫 받을 수 있는 영적 손상이 전혀 없다 — 기계적·물리적으로 치유하는 과정이므로.",
+    "내담자에게 심리적인 부담감이 없이 진행할 수 있다.",
+    "내담자의 영적 상태에 따라 계속 올라올 수도 있는 탁한 영혼들의 뿌리까지 치유가 가능하다.",
+    "내담자가 의식하지 못하는 사이에 치유가 되는 여유로움이 있다.",
+    "내담자의 경제적 부담이 적다(없다)."
+  ],
+  why_note: "상담실 안에 슈만공진의 7.83Hz 주파수가 흐르도록 한다. 적절한 범위 안에서 기능별 치유 chamber를 활용하며 순일하게 치유되도록 한다.",
+  why_ref: "〈참고〉 정신적으로 건강한 사람의 뇌 에너지장을 복사·전사시켜 치유할 수도 있을 것이다.",
+
+  /* motivation */
+  mot_h2: "Soul Free System을 개발하게 된 동기",
+  mot_h2_en: "Motivation",
+  mot_q: "영적 치유능력을 가지고 쓰는 자들이여! 왜 이 능력을 비싸게 파는가? 개인적인 발명품도 소유물도 아닌데…",
+  mot_p1: "개인적으로 가까이서 체험하는 기회가 있었다. 특히 어려서 영적으로 한 번 깊은 상처를 받으면 평생 고생하는 것을 보았다.",
+  mot_p2: "개인적인 능력이 아닌 〈System적으로 해결〉하며, 합리적으로 과학적으로 풀어야 한다는 소명감을 갖게 되었다.",
+
+  /* study group */
+  study_h2: "Study Group 참가 자격",
+  study_h2_en: "Eligibility for the Study Group",
+  study_lead: "영성계의 존재(영혼)도 한 생명으로 생각하고, 빙의한 생명과 빙의된 생명 두 생명에 깊은 연민과 애정을 느낄 수 있는 사람.",
+  study_items: [
+    "영적(치유) 체험이 있는 사람.",
+    "이 System 개발에 사명감을 느끼고 돈벌이로 생각하지 않을 수 있는 사람.",
+    "일반 사람들이 이 System을 합리적·과학적으로 이해하고 받아들일 수 있을 때까지 함께 노력할 수 있는 사람.",
+    "신앙인이라도 자기가 믿는 종교에 갇혀 있지 않고 열린 사람.",
+    "집단지성으로 〈How To〉를 끌어내는 데 공감하는 사람.",
+    "자신의 공헌을 경제적으로 주장하지 않을 수 있는 사람.",
+    "모든 과정을 개인이 아니라 Group 성과로 인정할 수 있는 사람.",
+    "〈Soul Free System〉을 누구나 쓸 수 있도록 공개(open source)하는 데 이의가 없는 사람."
+  ],
+  study_note: "Study Group은 우선 3인으로 시작해서 5인으로 늘리고 7인을 완성으로 본다. Band와 Blog, Blockchain·AI 등도 활용하도록 한다.",
+
+  /* topics */
+  topics_h2: "나누는 주제",
+  topics_h2_en: "Topics We Share",
+  topics_lead: "〈Soul Free System〉에 관해 대화할 때 상대방과 나누는 주제.",
+  topics_items: [
+    "본인이 영적(치유) 체험이 있는가?",
+    "영격이 높은 사람이 영적인 힘으로 다른 사람의 영혼에 변화를 일으킬 수 있다고 보는가?",
+    "그렇다면 이러한 영적 변화를 과학적·합리적으로 증명할 수 있을 것이라고 생각하는가?",
+    "영성의 길을 바르게 열어 영혼이 제대로 하늘나라로 갔는지를 확인할 수 있는 방법은 어떤 것이 있다고 생각하는가?",
+    "스님·목사·신부·무당·퇴마사 등의 영적 치유가 제대로 되었는지를 알아야 한다고 생각하는데 동의하는가?"
+  ],
+
+  /* counseling */
+  coun_h2: "〈Soul Free System〉 상담 원칙",
+  coun_h2_en: "Counseling Principles",
+  coun_lead: "〈Soul Free System〉 체험 사례를 위한 상담이다.",
+  coun_items: [
+    "찾아오는 인연만 치유한다.",
+    "긍정적인 반응이 있을 때만 한다.",
+    "함께 노력하지 않으면 중지한다.",
+    "일반 심리상담을 원칙으로 한다.",
+    "문제점이 발견되면 계속 해결하며 진행한다.",
+    "부정적 메시지가 강하거나 무겁고 벅차게 느껴지면 중지한다.",
+    "경제적 부담은 상대에게 맞추며 가능한 한 부담이 적게 진행한다."
+  ],
+
+  /* I-Search */
+  is_h2: "I-Search Program",
+  is_lead: "이 과정으로 재발을 방지한다.",
+  is_items: [
+    "〈Soul Free System〉으로 치유한 후, 내가 나이게끔 하는 마무리 과정.",
+    "〈심리상담요법 + 성현들의 가르침 등〉으로 편성한다.",
+    "the Super Ball 기법을 활용할 수도 있다.",
+    "할 수 있다면 마음공부를 통해 참나—깨달음의 경계를 탐색할 수 있도록 돕는다."
+  ],
+  is_note: "싫어하고 두려워하는 것들 — 부정이 강하게 무의식에 작용함을 이해하며, 이 두려움을 감사와 사랑으로 풀어 내보낼 수 있게 한다. 여러 상담기법들을 활용할 수 있다.",
+
+  /* thought experiment */
+  th_h2: "사고실험(thought experiment)의 활용",
+  th_h2_en: "Thought Experiments",
+  th_p1: "〈Soul Free System〉은 물리적 공간을 만들어 실험할 수는 없으나, 상상의 공간에서 Incubation Chamber, White Chamber, Gold Chamber, the Powerful Master Chamber, the Super Ball 등이 작용토록 하는 사고실험을 통해 현실에서의 변화를 관찰한다.",
+  th_p2: "기도나 Mind Map도 사고실험의 활용이라 볼 수 있다.",
+
+  /* research */
+  res_h2: "연구 주제와 탐색하는 내용들",
+  res_h2_en: "Research Topics",
+  res_h3_1: "연구 주제",
+  res_items: [
+    "우리 눈에 빛으로 나타나기 전의 물리적·화학적 단계는 무엇인가?",
+    "빛이 영혼에 미치는 영향.",
+    "빙의 해소, 원한 해소, 영혼 제도.",
+    "우울증·자살충동 해소.",
+    "영적 질량을 높이고 영혼의 격을 Up-grade.",
+    "영적·심리적 갈등 해소, 영적 상처 치유 치료.",
+    "사고실험에 의한 가상공간을 활용한 원격 치유 치료."
+  ],
+  res_h3_2: "탐색하는 내용들",
+  res_explore: [
+    "색깔별로 에너지장 또는 양자장이 따로 있는가?",
+    "빛의 보이지 않는 투명·백색·금빛 에너지장으로 비정신 상태를 치유할 수 있겠는가?",
+    "우리 눈에 빛이나 색으로 나타나기 전의 물리적·화학적 단계는?",
+    "인간계(현실계: 물질계)와 영성계(차원계: 비물질계)가 만나는 경계의 물리적 접근이 가능한가?",
+    "가시적인 (색깔) 빛의 비가시적인… 양자역학적인… 파동적인… 접근이 가능한가? — 투명·백색·금빛의 양자역학적(파동적) 해석은?",
+    "양자장으로 영성의 변화를 일으킬 수 있는가?",
+    "모든 색이나 빛깔은 각각 독특하고 완전히 차별화된 특성을 가진 아우라(에너지장)를 가지고 있는가?",
+    "투명·백색·금빛 등 여러 색깔의 양자장들은 섞이면 서로 충돌할 가능성이 있는가?",
+    "깨달음의 자리가 물리적으로는 양자진공 상태의 자리라 할 수 있을까?",
+    "깨달음의 경계를 물리적으로 접근·규명할 수 있을까?",
+    "슈만공진의 힌트를 살려, 슈만공진의 場보다 훨씬 수승한 場의 흐름을 만들어 〈Soul Free System〉을 완성할 수 있을 것이다.",
+    "건강한 후성유전자(환경) 만들기 — 조성하기.",
+    "〈Soul Free System〉을 Blockchain화 한다."
+  ],
+
+  /* devices */
+  dev_h2: "기기들",
+  dev_h2_en: "Devices",
+  dev_h3_1: "첨단과학을 이용해 개발되어야 할 기기들",
+  dev_items: [
+    "각 색깔 빛의 에너지장 측정기 개발.",
+    "여러 가지 색의 에너지장을 방출하는 기기 — 눈에 보이지 않는 투명·백색·금빛 광선 발생기.",
+    "영성 계발기기.",
+    "영격 변화측정기.",
+    "7.83Hz 슈만공진 발생기.",
+    "물질과 비물질을 가는 접속점의 물리적 계측방법.",
+    "깨달음의 상태를 물리적으로 측정할 수 있는 기기."
+  ],
+  dev_h3_2: "이미 개발된 관련 기계장치들",
+  dev_src: "〈강길전 교수 유튜브 양자의학 강의〉에서 인용",
+  dev_list: [
+    "생명전기·생명전기자기장 측정기",
+    "Kirlian의 사진기",
+    "일본 동북대학의 ‘생물포톤(광자)’ 측정장치",
+    "아우라 촬영 — 미국 Inneractive Enterprises 사의 Aura Video Station",
+    "미국 Progen 사의 윈 아우라(Win Aura) 기계",
+    "레인 — 초양자발생장치",
+    "러시아 콘스탄틴 코로토코프의 GDV(gas discharge visualization) — 에너지장 촬영 장치, 가스 방전 시각화 장치, 아우라 측정",
+    "틸러의 HRD — 사람의 마음을 담아 둘 수 있는 특별한 전자 장치",
+    "의도 저장 전자 장치 — 마음을 저장하는 전자 칩 (마음 → 기(氣) → 전자 혹은 광자)",
+    "아르곤 프라즈마 — 저온 프라즈마 발생장치",
+    "바이오 피드백 — 명상상태(알파파)나 세타파 상태에 도달하면 삐삐 소리를 내게 하는 전자 장치",
+    "마음의 거울(mind mirror)",
+    "전자 귀(Electronic Ear)",
+    "물방울 레이저 프라즈마 — 물의 기화술을 충치 치료에 이용",
+    "하트매츠 연구소 — ‘사람의 감정’을 측정하는 장치",
+    "마인드 스위치(Mind Switch) — 마음을 전송하는 기계",
+    "뉴로폰(Neurophone) — 피부로 듣는 장치",
+    "PIP(Polycontrast Interference Photography) — 영혼을 찍을 수 있는 장치, 다층 대조 간섭 사진술, 스트레스 진단",
+    "복합 대조 간섭을 찍을 수 있는 장치",
+    "위상 아우라메터(Phase aurameter)",
+    "공명 에너지장 영상술",
+    "Hunt의 오라메타",
+    "EIS — 전자간질 스캔장치",
+    "BICOM(Biological COM-PUTER)",
+    "Quantum Magnetic Resonance Analyzer",
+    "AlphaStim — 미세전류 치료기",
+    "CES — 불안·우울 및 불면증 (뇌전기 자극 요법)",
+    "SCENAR — 자기 조절 에너지 신경 피드백 장치",
+    "HRV(Heart Rate Viability) — 스트레스 진단",
+    "HRV 도구 — 유비오 맥파",
+    "모발 미네랄 검사(Hair Mineral Analysis)",
+    "팬들럼 — 진동추",
+    "VIBE machine — Biocharger, PAPIMI, PEMP",
+    "Rafe machine — 플라즈마 웨이브 발생장치 + 주파수 발생장치",
+    "Priore machine",
+    "Biotron — 러시아의 짱칸젠",
+    "REG(random event generator) — 난수 발생기",
+    "ASCID — 의식의 변성상태 유도장치 (1970년 초반 휴스톤 수련 사범 고안, 부작용으로 중지)"
+  ],
+
+  /* journal */
+  jn_h2: "일지",
+  jn_h2_en: "The Journal",
+  jn_h3_1: "일지 내용",
+  jn_items: ["매일 일과", "방문자", "시간", "대화 내용", "환경", "교감", "결론", "교신", "설문지"],
+  jn_h3_2: "일지 쓰고 정리하기",
+  jn_p1: "매일 → 주 → 월 → 분기 → 연 단위로 쓴다.",
+  jn_h3_3: "일지 정리해서 책으로 묶기",
+  jn_p2: "1년 → 3년 → 7년 → 10년 → 15년.",
+
+  /* healing method */
+  me_h2: "치유 방법과 근본 원리",
+  me_h2_en: "Healing Method and Principle",
+  me_h3_1: "치유 방법",
+  me_items: [
+    "1st System — Individual Solution. 개인을 치유하는 방법.",
+    "2nd System — 빙의 해소 Solution.",
+    "3rd System — the Master Solution.",
+    "the Master Chamber — the Master의 사고실험에 의한 원격 치유도 가능하다.",
+    "the Super Ball — the Master의 원격 치유."
+  ],
+  me_h3_2: "근본 원리",
+  me_p1: "〈눈에 보이지 않는〉 투명·백색·금빛의 색깔별 빛의 에너지장을 일정한 공간에 흐르게 하여 영혼과 영성을 정화시켜 치유하고자 한다.",
+  me_items2: [
+    "〈Soul Free System〉은 보이지 않는 〈빛의 치유법〉이다.",
+    "〈Soul Free System〉은 눈에 보이지 않는 색깔별 에너지장(투명·백색·금빛)의 작용으로 치유하는 Mechanism이다.",
+    "영혼을 정화하고 Up-grade 시킨다.",
+    "영혼·영성 Aura의 색깔 변화 촬영으로 증명한다 — PIP 사진술 및 Aura 사진 활용.",
+    "서로 간섭이 일어날 수 있으므로 투명 → 백색 → 금빛 순서로 진행한다."
+  ],
+
+  /* first system */
+  f_h2: "the First System",
+  f_sub: "Individual Solution",
+  f_p1: "일정한 장소에서 개인을 치유하는 방법. 장애 소멸 → 문제 해결 → 치유 치료.",
+  f_c1_t: "Incubation Chamber",
+  f_c1_l: "투명 에너지장",
+  f_c1: ["명징하게 정화시킨다.", "현실계와 영성계를 정화한다.", "청정 에너지장 — 몸과 영성을 청정하게."],
+  f_c2_t: "White Chamber",
+  f_c2_l: "백색 에너지장",
+  f_c2: ["삿된 기운, 탁한 기운을 청소한다.", "영성계를 청소한다.", "영적 장애를 제거한다."],
+  f_c3_t: "Gold Chamber",
+  f_c3_l: "금빛 에너지장",
+  f_c3: ["현실계를 치유·치료한다.", "정상 기능 회복 → 문제 해결."],
+  f_extra: "노란색(연록색)은 목표 달성, 보라색은 방어벽.",
+  f_h3: "세 에너지장의 작용",
+  f_p_gold: "〈금빛 에너지장〉은 내담자의 문제를 해결하고 치유·치료케 하며, 스스로 정화하는 힘을 키워 영적 질량을 높이고 영격을 Up-grade하는 에너지장이다.",
+  f_p_white: "〈백색 에너지장〉은 영성계의 삿된 기운과 탁한 기운을 청소하고 현실계의 치유 작용에 동참하며, 영혼의 영격을 Up-grade하는 에너지장이다.",
+  f_p_trans: "〈투명 에너지장〉은 현실계와 영성계의 삿된 기운과 탁한 기운을 두루 명징하게 정화시켜 모든 장애를 정화시키는 에너지장이다.",
+  f_sky: "Incubation Chamber는 하늘의 기운을, White Chamber는 땅의 기운을, Gold Chamber는 사람의 기운을 북돋운다.",
+  f_h3_tool: "원격 치유의 도구",
+  f_ball: "Gold Ball — 금빛 에너지장을 공의 형태로 상상한다. 원격 치유 시 마스터가 일정 신체 부위의 치유에 이용할 수 있다.",
+  f_band: "Gold Band — 금빛 에너지장을 띠의 형태로 상상한다. 같은 목적으로 이용할 수 있다.",
+
+  /* second system */
+  s_h2: "the Second System",
+  s_sub: "빙의 해소 Solution",
+  s_p1: "일정한 장소에서 빙의를 해소시켜 두 영혼을 자유롭게 한다. 과학적인 증명이 필요하다.",
+  s_h3_flow: "샤워의 자리",
+  s_f1: "투명 Shower — 내담자(빙의된 사람)",
+  s_f2: "백색 Shower — 빙의한 영혼",
+  s_f3: "금빛 Shower — 빙의된 영혼",
+  s_def: "빙의는 몸을 가진 존재와 갖지 못한 존재 간의 영역 싸움이고 영적 얽힘이다.",
+  s_aim: "2nd System으로 삿된 기운의 근본 뿌리까지 정화시키고, 갈등의 근본을 해결하고, 두 영혼을 분리시켜 치유한다.",
+  s_h3_view: "치유 과정 보기",
+  s_p2: "빙의된 사람의 신체 에너지장을 스캔하면 두 개의 영적 에너지가 보일 것이다.",
+  s_p3: "투명한 빛(건강한 에너지장)을 투사·변화시키면 — 빙의한 영혼(백색 에너지장 투사)은 영성계로 빠져 나가고, 빙의된 영혼(금빛 에너지장 투사)만 자신의 육체에 남은 것이 보일 것이다.",
+
+  /* third system */
+  t_h2: "the Third System",
+  t_sub: "Master Solution",
+  t_p1: "일정한 장소에서 우울증·자살충동 등을 해소시킨다. 삿된 기운과 탁한 기운이 소멸(fade out)하고 명징하게 정화되어 영성이 맑아지고 밝아진다.",
+  t_h3_view: "치유 과정 보기",
+  t_p2: "Aura의 색깔을 촬영하면 — 검붉은 계통의 영혼의 색깔이 희고 노란, 맑고 순한 색 계통의 밝은 색으로 바뀐다.",
+  t_p3: "이 방법은 몸을 치유하는 데도 활용할 수 있다.",
+
+  /* master chamber */
+  mc_h2: "the Master Chamber",
+  mc_sub: "the Master의 사고실험에 의한 원격 치유도 가능하다",
+  mc_h3: "통합 Master Chamber",
+  mc_f1: "금빛 Shower",
+  mc_f2: "백색 Shower",
+  mc_f3: "투명 Shower",
+  mc_real: "현실계용 Master Chamber — 금빛 샤워 → 백색 샤워 → 투명 샤워.",
+  mc_spirit: "영성계용 Master Chamber — 백색 샤워 → 투명 샤워.",
+  mc_p2: "the Master의 염력으로, 기도로 원격 치유도 가능하다. 장소에 구애받지 않고 상대방(내담자)을 있는 그 자리에 그대로 놔두고 치유한다.",
+
+  /* making */
+  mk_h2: "the Master Chamber 만들기",
+  mk_sub: "사고실험을 활용한 가상공간",
+  mk_p1: "몸 fade-out… 생각 fade-out… (텅~ 빈 가운데… 맑고 밝고 투명한… 참나·진리 안에서)",
+  mk_ops: [
+    "Incubation Chamber 작용 — 〈투명〉 에너지로 명징하게 정화된다.",
+    "White Chamber 작용 — 〈백색〉 에너지로 탁한 기운을 청소한다.",
+    "Gold Chamber 작용 — 〈금빛〉 에너지로 건강하게 치유된다."
+  ],
+  mk_p2: "명징하게 정화되고… 탁한 기운 청소… 금빛 에너지장 안에서 건강하게 치유된다.",
+  mk_wish: "〈원을…〉 〈뜻을…〉 〈꿈을…〉 — 원을 원만하게 성취하고 장애를 소멸시키는 System-Maker, System-Master.",
+  mk_note: "Gold Ball과 Gold Band도 이 안에서 상상하여 원격 치유에 이용할 수 있다.",
+
+  /* super ball */
+  sb_h2: "the Master의 원격 치유",
+  sb_sub: "the Super Ball",
+  sb_p1: "the Super Ball — 투명·백색·금빛 세 가지 색이 함께 통으로 돌면서 강렬하고 매끄럽게 내담자에게 전달되어 마무리하는 힘을 갖고 있다. Gold Ball과 Gold Band도 원격 치유에 활용할 수 있다.",
+  sb_f1: "1st System",
+  sb_f2: "2nd System",
+  sb_f3: "3rd System",
+  sb_p2: "〈the Super Ball〉은 투명~백색~금빛 샤워의 힘만으로는 치유가 원만하고 매끄럽고 순하게 이루어지지 못할 때, 강력한 힘으로 진행시킨다.",
+  sb_p3: "인연들의 영성을 맑히고 영혼을 자유롭게 하며, 모순을 깨고 치유 치료 성공 성취케 한다.",
+
+  /* proof */
+  pr_h2: "과학적이고 합리적인 접근 — 증명하기",
+  pr_h2_en: "A Scientific Proof",
+  pr_p1: "영적 존재의 변화 과정을 촬영한다. (Kirlian·PIP 사진 등)",
+  pr_f1: "투명 에너지 — 검붉은 색",
+  pr_f2: "백색 에너지 — 두 존재의 색깔 변화",
+  pr_f3: "금빛 에너지 — 밝은 색으로 변화",
+  pr_f4: "영성계로 Out — 밝은색으로 변화!",
+  pr_h3: "the Second System의 풀이",
+  pr_p2: "빙의된 사람의 신체 에너지장을 스캔하면 두 개의 에너지장(영혼)이 나타난다. 여기에 투명한 에너지장을 투사하면 색깔이 밝게 변화하며, 빙의한 영혼과 빙의된 영혼으로 분리된다.",
+  pr_p3: "빙의한 영혼에 백색 에너지를 투사해서 Up-grade 시켜 영성계로 가게 한다. 남아 있는 몸의 원래 주인인 빙의된 영혼에는 금빛 에너지를 투사해서 영격을 Up-grade 시켜 정상적인 생활을 할 수 있게 한다.",
+  pr_p4: "빙의는 몸을 갖지 못한 영혼이 몸을 가진 존재의 몸에 들어와 주인 행세를 하려는 영역 싸움이며 영적 얽힘이다. 〈Soul Free System〉은 이 얽힘을 풀어주어 각자 자기 자리로 돌아가게 한다.",
+  pr_p5: "평상시에도 〈투명+백색+금빛〉 에너지장이 흐르는 the Master Chamber 안에 있으면 영성이 맑고 밝아지고 편안한 마음 상태가 될 것이다.",
+  pr_p6: "블록체인 기술이 사람들이 서로 믿을 수밖에 없는 신뢰를 만들어 냈다. 이 〈Soul Free System〉은 기계적이고 물리적 그리고 시스템적으로 영적인 상처가 치유될 수밖에 없도록 만들어 낼 것이다.",
+  pr_p7: "〈Soul Free System〉은 〈영성을 맑히고 영혼을 자유롭게 하는 기초이론〉이고, the Powerful Master Chamber는 〈영적 치유 치료하는 장〉이며, the Super Ball은 〈영적 치유 치료를 빠르게 마무리하는 장〉이며 the Master가 원격 치유할 수 있는 mechanism이다.",
+  pr_warn: "이 치유 목적과는 달리 탁한 에너지장이 인체에 나쁜 영향을 줄 수도 있을 것이다. 조심스럽게 접근해야 한다. 〈Soul Free System〉은 눈에 보이지 않는 영적 차원의 작업이지만, 과학적으로 합리적으로 누구에게나 설명할 수 있을 때까지 연구 개발되어야 한다.",
+
+  /* sequence */
+  sq_h2: "기본적인 진행 순서",
+  sq_h2_en: "Basic Sequence",
+  sq_note: "시간은 좀 더 연구하여 개인 차이에 따라 변화·조정한다.",
+  sq_s1_t: "진행 전",
+  sq_s1_d: "내담자와 상담 일지를 기록한다. 내담자의 영적 상태를 사진 찍는다. (둘 이상의 영적 존재가 찍히거나 검붉은 색조의 영성이 찍힌다.)",
+  sq_s2_t: "1단계",
+  sq_s2_d: "슈만공진으로 시스템을 운영한다. (5분) 내담자가 편안한 마음이 되게 한다.",
+  sq_s3_t: "2단계",
+  sq_s3_d: "Incubation Chamber on (10분) → White Chamber on (10분) → Gold Chamber on (10분). 순차적으로 시스템을 운영한다. (내담자의 영성이 순하게 변화할 것이다.)",
+  sq_s4_t: "진행 후",
+  sq_s4_d: "내담자의 영적 상태를 다시 사진 찍어 점검한다. (하나의 영적 존재가 찍히거나 밝은 색조의 영성이 찍힌다.)",
+  sq_s5_t: "후속 조치",
+  sq_s5_d: "내담자와 I-Search Program을 실행하며, 마음을 정화시키는 상담 등으로 근본 원인을 스스로 치유하는 과정을 계속한다.",
+  sq_case1: "사례 1 — 이모의 영적 제도 과정. (고양이 → 여치 → 종다리 소리로 변화)",
+  sq_case2: "사례 2 — 어린 내담자 상담 과정. (유치원 때부터 초등학교 5학년까지) 그림이 검붉은 색조 → 희고 노란 파란 초록 분홍 색조로 변화.",
+
+  /* two goals */
+  tg_h2: "이 System의 두 가지 목표",
+  tg_h2_en: "Two Goals",
+  tg_items: [
+    "I. 영적 치유를 할 수 있는 〈Soul Free System〉을 완성한다.",
+    "II. 맑고 밝고 투명한 에너지장의 힘으로 깨달음에 들 수 있는 〈Buddha System〉을 완성한다."
+  ],
+  tg_p1: "〈Buddha System〉은 〈Soul Free System〉의 Incubation Chamber 기능을 더욱 강화하면 가능할 것이다.",
+
+  /* buddha */
+  bd_h2: "Buddha System",
+  bd_h2_en: "Buddha System",
+  bd_lead: "맑고 밝고 투명한 에너지장의 힘을 System화해서 누구나 그 힘으로 깨달음에 들 수 있게 한다. 〈Buddha System〉에 접속시켜 투명한 에너지장의 힘으로 깨달음의 경계에 들게 한다.",
+  bd_p1: "깨달음을 이루고자 하는 건강한 사람에게 — (System 공간) 안에서",
+  bd_c1_t: "Gold Chamber",
+  bd_c1_d: "금빛 에너지장으로 생명을 기르는 〈텃밭〉.",
+  bd_c2_t: "White Chamber",
+  bd_c2_d: "백색 에너지장으로 공(空)한 순수 〈에너지장〉.",
+  bd_c3_t: "Incubation Chamber",
+  bd_c3_d: "투명한 에너지장으로 맑고 밝고 투명한 〈참〉에 들다.",
+  bd_p2: "힘든 수행을 거치지 아니하고도 붓다의 깨달음을 터득하는 날도 올 것이다.",
+  bd_p3: "영성을 맑히고 영혼을 자유롭게 하는 〈Soul Free System〉과 〈Buddha System〉을 완성한다.",
+
+  /* part 2 banner */
+  part2_k: "PART 2",
+  part2_h: "한 가족사",
+  part2_p: "한 영혼의 한풀이와 한 가족의 흥망, 그리고 진화",
+  part2_en: "A Family History",
+
+  /* family */
+  fam_h2: "한 가족사",
+  fam_sub: "한 영혼의 한풀이와 한 가족의 흥망 그리고 진화",
+  fam_h3_a: "다복한 가족",
+  fam_a1: "부부는 금실이 좋은 편이었고 세 아들에 막내딸을 두고 있었다. 첫째 아들과 둘째 아들은 연년생이었고, 셋째와 막내는 서너 살씩 터울이 있었다. 부친은 사업을 해서 먹고 사는 데 넉넉할 정도로 돈을 벌었다. 모친은 남편만을 바라보며 식구들을 챙기며 살았다.",
+  fam_a2: "남들과 마찬가지로 6·25 사변 등을 겪으며 피란살이도 하였다. 고생은 했지만 밥을 굶거나 식구가 죽는 일은 없었다. 무난하게 고비를 넘기고 서울에 안착할 수 있었다.",
+  fam_a3: "첫째 아들이 최고 명문이었던 K중학을, 둘째 아들이 사립의 명문인 B중학을, 셋째 아들이 공립의 명문인 S중학을 들어갔다. 막내딸이 사립의 명문인 J중학에 입학했다. 자녀들이 다 공부를 잘해서 자랑거리였다.",
+  fam_a4: "셋째 아들이 S중학에 입학한 날, 부친은 못 마시는 술을 한잔 마시다. 선비풍의 얌전한 양반이 대문을 박차고 들어와 “우리 아들들 최고다” 하는 기염을 토했다. 이때가 이 집안 최고의 전성기였던 것으로 보인다.",
+  fam_a5: "그 후 부친이 하던 사업장에 불이 났다. 신용으로 사업을 꾸려 나가며 빚에 치였다. 사업이 감당하기 어려울 정도로 아주 힘들어졌다.",
+  fam_h3_b: "둘째 아들의 일탈",
+  fam_b1: "둘째 아들이 고등학교에 입학하고 학교에 가지 않기 시작했다. 이 집안에 먹구름이 끼기 시작했다. ‘아인슈타인이 상대성원리를 발견했다면 나도 할 수 있다’, ‘에디슨이 전기를 발명했다면 나도 할 수 있다’는 등 고집을 부리다 학교를 가지 않고 제 방에 틀어박혀 있기 시작했다. 부모는 먹고 살기 힘든 시절에 험한 꼴 한 번 보인 일 없이 키운 아들의 행동을 이해할 수 없었다. 첫째 아들이 같은 또래로 어느 정도 이해하고, 둘째와 부모 사이에서 다리 역할을 한동안 했다. 시간이 가면서 둘째의 일탈은 점점 심해져 갔다. 폭력만 없지 심성이 점점 황폐해져 갔다. 결국 이삼 년에 한 번꼴로 정신병원을 들락거리게 되었다. 평생을 생산성 제로인 삶을 살다 갔다. 다행히 두 딸과 아들 자녀들이 잘 컸다. 말년에 아버지를 모셔 제 명을 다하고 갔다.",
+  fam_h3_c: "셋째 아들의 일탈",
+  fam_c1: "좋은 중학에 들어가고 대학까지 잘 나왔다. 또래들과 어울리더니 술에 쩔기 시작했다. 부친 사업을 돕는다고 나가서는 사업상 먹는다며 매일 술을 마셨다. 술병이 생기고 복수가 찼다. 입원해서 복수를 빼내면 다시 술을 먹기를 반복했다. 중학교에 다니는 아들이 어느 날 학교에서 돌아와 의자에 앉아 죽은 부친을 보았다. 장례를 치러 어느 절 뒷산에 뿌렸다.",
+  fam_h3_d: "막내딸의 황당",
+  fam_d1: "어려서부터 3남 1녀의 막내로 태어나 귀염은 혼자 다 차지하며 자랐다. 몸은 좀 약한 편이었지만 중고등학교를 잘 다녔고 대학도 무난히 마쳤다. 서서히 눈과 귀가 어두워지기 시작했다. 당시 유명했던 안과와 미8군 군의관에게까지 검사를 받아 보았으나 원인은 밝힐 수 없었다. 미군 의사의 권유로 더 나빠지기 전에 점자를 배웠다. 그 후 다니던 교회에서 엉뚱한 남자를 만나 임신을 했고 어정쩡하게 결혼도 했다. 남자의 폭력을 못 이겨 위자료를 주고 이혼했다. 빙의로 고생을 하다 맏이가 주선한 스님의 도움으로 벗어났다. 남은 여생을 아들과 함께 보냈다.",
+  fam_h3_e: "첫째 아들의 헌신",
+  fam_e1: "첫째는 어려서부터 공부를 잘했다. 늘 1등으로 우등상을 탔고 반장을 했다. 동생들을 잘 보살폈고 집안일도 말없이 챙겼다. 부모는 맏이를 잘 두었다고 늘 자랑스러워했다. 어려서는 몸이 약한 편이었으나 중학교에 다니면서 건강해졌다. 동생들을 챙기면서도 공부를 좋아했다. 총명하고 바른 학생이었다. 중고등학교 때는 등산 등으로 친구들과 유쾌한 시간도 즐겼고, 대학 때는 유아원에서 어린애들과 지내는 등 활발하게 움직였다.",
+  fam_e2: "둘째가 학교를 안 가면서 집안 분위기가 나빠졌다. 그 전까지는 매우 명랑한 편이었고 주위에서 칭찬을 독차지하며 자랐다. 동생들이 삐뚤어지면서 부모와 동생들 사이를 중재했다. 성격이 무거워지고 진지한 모습 일변도로 바뀌었다. 미국 유학을 꿈꾸었고 군대 다녀오는 등 유학시험도 통과했다. 유학 준비를 거의 마쳤으나 부친 사업장의 화재로 유학의 꿈을 접었다. 군생활도 돈을 달라는 걸 주지 않아 공병대에서 삽 들고 땅을 파는 등의 고생을 사서 했다. 후반에는 카투사로 미군과 생활을 하며 사령관 표창·특진 등 빛을 발했다.",
+  fam_e3: "대학 졸업 후 공무원 생활을 했다. WHO 기금으로 네덜란드의 Delft 공대에서 위생공학 분야의 MBA를 마쳤다. 일본 등을 오가며 대통령 표창을 받는 등 잘 나가는 공무원이었다. 그러나 부친은 사업을 오래 하였으나 화재 등으로 인한 빚이 점점 늘었다. 식구들이 길가에 나앉는 것을 볼 수는 없다고 생각했다. 앞길이 유망했던 공무원 생활을 포기하고 사표를 냈다.",
+  fam_e4: "새벽부터 저녁 늦게까지, 일요일도 없이 20여 년 노력했다. 도저히 갚을 수 없다고 생각했던 빚을 갚아 나갔다. 차츰 여유가 생겼고, 부모 형제 본인 집들도 한 칸씩 마련했다. 돈통 옆에서 돈이나 지키는 생활이 점점 싫어졌다. 국가 경제도 경공업에서 중공업으로 변화가 생겼고, 10년 앞이 비관적으로 보였으며, 중국으로의 공장 이전도 쉽지 않아 보였다. D-Day를 정해 사업을 정리했다. 심리상담실을 열어 청소년 위주로 상담을 했다.",
+  fam_e5: "제도권 안에서 다루어지는 심리상담에 한계를 느꼈다. 동생들같이 영적인 상처를 입은 아이들을 위한 〈Soul Free System〉을 개발하겠다 마음먹었다. 개인의 능력이 아닌 과학적이고 합리적인 방법으로 영적 치유를 할 수 있는 시스템을 개발하고자 결심했다. 이번 생에 태어난 이유가 부모 형제들을 돌보는 것이라고 처음엔 생각했으나, 영적 상처를 받고 헤어나지 못하거나 자살충동이나 우울증 등으로 고통받는 아이들을 치유·치료하는 것으로 생각이 바뀌었다. 스님·무당 등 개인의 능력이 아닌 시스템적으로 치유·치료하는 방법을 찾아내는 게 이번 생의 소명이라 생각했고, 그 방법으로 〈Soul Free System〉을 완성해 널리 전하기로 결심했다.",
+  fam_h3_f: "장례식 날, 동생의 입원",
+  fam_f1: "7년을 암으로 고생하던 부친께서 돌아가셨다. 장례를 지내고 선산으로 모시던 그 날, 정신병으로 그 병원에 막내가 입원했다. 그 여동생을 보며 첫째 아들은 정말로 화가 났다. “눈에 보이지는 않지만 어떤 놈이 우리 집안을 이렇게 망가뜨려 놓는지, 내 반드시 알아내고 용서하지 않겠다.”",
+  fam_h3_g: "분노와 결심",
+  fam_g1: "잘 나가던 공무원 생활을 그만둔 첫째 아들은 그동안 화 한 번 내지 않고 지냈다. 그러나 정신병으로 병원에 막내 동생이 입원한 날, 결심이 굳어졌다. “눈에 보이지 않지만 어떤 놈이 우리 집안을 이렇게 망가뜨려 놓는지, 내 반드시 알아내고 용서하지 않겠다.”",
+  fam_h3_h: "빙의를 풀다",
+  fam_h1: "입원한 막내 여동생은 단순한 심리상담으로 치유될 수 있는 게 아님을 알 수 있었다. 동생의 안에 또 하나의 다른 존재가 동생을 좌지우지함을 느낄 수 있었다. 동생이 나가는 교회의 목사님께 부탁을 드려 보았으나 별 효과가 없었다. 스님께 부탁 전화를 드리자, 전화를 받는 즉시 스님 왈, “동생분의 안에 뭐 하나 들어앉았네요” 해서 놀랐다.",
+  fam_h2: "멀리 있는 절에 집사람과 3일을 오가며 기도 정진을 했다. 동생은 빙의에서 풀리고 그 후 재발하지 않고 잘 지냈다. 3일 기도 중 첫날은 ‘고양이 우는 소리’를 들었다. 둘째 날은 ‘여치 우는 소리’를 들었다. 마지막 날에는 ‘종다리가 하늘 높이 날아오르며 지지배배 노래하는 소리’를 들었다. 동생의 몸에 빙의하였던 영혼의 영성이 순화되며 영성계로 가는 과정을 귀로 듣고 확인할 수 있었다. 함께 기도에 참석했던 집사람은 못 듣고 본인만 들은 것을 신기해 했다. 스님 왈, “거사님께서 하늘 소리를 듣는 신통력이 열렸던 것입니다.”",
+  fam_h3_i: "퇴마사의 풀이",
+  fam_i1: "동생이 빙의에서 풀려 정상으로 돌아온 후에도 ‘우리 집안을 이렇게 망가뜨린 존재는 어떤 놈인지 밝혀 내겠다’는 결심에는 변함이 없었다. 이 문제를 풀기 위해 눈 밝은 퇴마사를 수소문 끝에 만났다. 퇴마사의 기도처에서 부모님 사진을 불전에 놓고 그의 기도 정진에 동참했다. 한 시간 남짓 기도 후 그가 이야기했다.",
+  fam_i2: "“한 4백여 년 전에도 부모님께선 부부였다. 양반 집에서는 곧잘 첩을 들이곤 했다. 이 집 남편도 어느 날 소실을 들였다. 안방마님의 성정이 강하고 질투가 극에 달했다. 남편이 출타한 후 마님은 머슴들을 시켜 멍석말이를 했다. 첩은 그 일로 죽었다. 그 원한을 풀려고 이번 생에 어머님의 여동생으로 태어났다. 그 후 한을 품고 우리 집안을 기웃거렸다. 어머니는 여전히 성정이 강해 직접 건드리지 못했다. 장남 또한 쉽게 넘어갈 사람이 아니었다. 허약한 동생들을 차례로 망가뜨렸다. 다행히 장남이 하늘길을 열어줘 제 길 잘 갔다. 여하튼 좋은 일 하셨습니다.” 그간의 사연을 설명해 주었다.",
+  fam_i3: "“어머니는 동생이 없는데요” 하자, 퇴마사는 “아니 있습니다” 하며 한 마디로 잘라 말했다. “아, 그렇습니까?” 하고 끝냈다. 나와서 멀리 계신 큰이모에게 전화를 걸어 물었다. “이모, 나한테 막내 이모가 있어요?” “있지.” “그런데 내가 왜 몰라요?” “그년은 일찍 죽었으니 모르지.” “그런데 왜 아무도 이야기해 주지 않았어요?” “시집가서 못된 신랑 녀석이 애 밴 배를 걷어차서 애와 함께 죽었지. 무슨 좋은 일이라고 이야기하겠니?”",
+  fam_h3_j: "아, 그렇구나",
+  fam_j1: "몸은 죽어 없어지나 그 안에 있던 영혼은 살아 있다. 생전의 한을 그대로 안고 가는구나. 호시탐탐 풀 기회를 엿보다가 적당한 인연을 만나면 맺힌 한을 풀려고 하는구나.",
+  fam_j2: "선악을 떠나 업(業)은 장식(藏識) — 아뢰야식 —에 잠겨 있다가 현생에 연(緣) — 기회 —을 만나면 푼다는 것을 알 수 있었다. 우리는 마음공부를 해야 한다. 순하게 이생을 마무리하고 떠나야 한다고 믿게 되었다. 〈Soul Free System〉을 완성해서 널리 전해서, 상처받은 영혼 특히 청소년들을 영적으로 풀어주려는 결심을 했다.",
+  fam_h3_k: "무자비의 자비, 자비의 무자비",
+  fam_k1: "첫째 아들은 형제들이 10원 한 장 벌지 못하면서도 이번 생을 굶지 않고 자식들까지 키우게 도왔다. 동생들은 영적인 침해로 고생하는 모습을 첫째 아들에게 보여 영성계를 탐구하고 깨닫게 했다. 결과적으로 첫째 아들은 부모 형제가 생활을 할 수 있게 하고, 부모 형제는 첫째 아들에게 마음공부를 하도록 한 것이다.",
+  fam_k2: "무자비의 자비 — 이 연결고리를 깨닫게 되었다. 무자비가 자비가 되고 고혼(苦魂)이 도(道)가 되는 원리가 여기에 있다 하겠다.",
+  fam_close: "죽어도 영혼에 그대로 실려 가네.",
+
+  /* poem */
+  poem_h2: "영성의 진화",
+  poem_h2_en: "Evolution of Spirituality",
+  poem_sub: "시(詩) — 《Soul Free System》 2부에 실린 시",
+  poem_a_d: "첫날",
+  poem_a_l: "고양이가 살광스럽게 울었습니다",
+  poem_b_d: "둘째 날",
+  poem_b_l: "여치가 부드러이 풀 소리를 냈습니다",
+  poem_c_d: "셋째 날",
+  poem_c_l: "종달새가 지지배배 하늘 높이 날아올랐습니다",
+  poem_l1: "삼일간 정성을 드렸습니다",
+  poem_l2: "며칠 후 다시 지지배배… 감사의 마음 전해 왔습니다",
+  poem_l3: "하나의 망으로 얽힌 인연 고리 아름답고 엄정합니다",
+  poem_sig: "— 〈영성의 진화〉, 시화집에서",
+
+  /* friend */
+  fr_h2: "벗의 한 마디",
+  fr_sub: "권욱현 — 서울대학교 명예교수",
+  fr_p1: "오랜 친구 현정이 영적인 세계에 대한 탐구와 구상을 담아 《영혼을 자유롭게 하는 Soul Free System》을 펴내게 된 것을 반갑게 생각합니다. 마음의 고통을 겪는 사람들에게 도움이 되는 길을 찾고자 오랫동안 기울여 온 친구의 열정과 노력에 따뜻한 격려를 보냅니다.",
+  fr_p2: "저자는 슈만 공진과 같은 자연의 전자기 현상에 관심을 기울이며, 빛과 생명, 그리고 인간의 내면 사이에 어떠한 관계가 있을지를 탐색하고 있습니다. 그 탐구는 빛에 우리 눈에 보이는 물리적인 측면뿐 아니라, 눈에 보이지 않는 영적인 힘도 있을 것이라는 생각에서 출발합니다.",
+  fr_p3: "이 책에서 저자는 투명한 빛이 본래의 맑은 자신으로 돌아가도록 돕고, 흰빛의 영적인 힘이 내면의 탁한 기운을 맑게 하며, 금빛의 영적인 힘이 생명력을 북돋울 수 있다는 구상을 펼칩니다. 나아가 이러한 빛의 힘이 작용하는 공간을 조성하여, 마음의 고통을 덜고 심리적·정신적·영적 회복을 돕고자 합니다. 이것이 저자가 추구하는 ‘Soul Free System’의 취지라고 이해합니다.",
+  fr_p4: "저자는 이 시스템이 우울감과 깊은 내적 고통으로 어려움을 겪는 사람들, 특히 청소년들에게 도움이 되기를 소망하고 있습니다. 또한 자신의 구상을 과학적이고 합리적으로 검토할 방법을 모색하며, 뜻을 함께하는 사람들이 이 탐구를 이어가기를 바라고 있습니다.",
+  fr_p5: "평생 공학과 과학에 몸담아 온 저에게 영혼과 영성의 문제는 익숙한 연구 영역이 아니어서, 저자가 제시한 설명이나 치유의 가능성을 충분히 이해하는 데에는 어려움이 있습니다. 다만 따뜻한 사랑과 관심이 마음의 고통을 덜어주고 삶의 힘을 되찾는 데 도움이 된다는 점에는 깊이 공감합니다. 이 책의 바탕에서도 그러한 도움의 길을 찾으려는 저자의 진지한 마음을 읽게 됩니다.",
+  fr_p6: "앞으로 과학기술의 발전과 더불어 인간의 내면에 대한 이해가 한층 깊어지고, 저자의 구상도 객관적인 연구와 검증을 거쳐 사람들의 삶에 도움이 되는 결실로 이어지기를 기대합니다.",
+
+  /* author */
+  au_h2: "저자 소개",
+  au_h2_en: "The Author",
+  au_sub: "太空 玄楨 — 태공 현 정",
+  au_lead: "시인·시화가. 1943년 서울에서 태어나 토목공학을 공부하고 서울시에서 일했으며, 네덜란드 Delft 공대에서 위생공학 석사를 마쳤다. 1976년 가방 회사를 운영했고, 1987년 여름부터 시와 그림을 시작해 1996년 《해동문학》으로 등단했다. 1997년 〈현정 심성개발 상담센터〉를 열어 청소년 상담을 했고, 그 경험이 〈Soul Free System〉의 바탕이 되었다.",
+  au_tl: [
+    "1943 — 서울에서 태어나다",
+    "1962 — 경기고등학교 졸업",
+    "1969 — 한양대학교 토목공학과 졸업, 서울시 근무",
+    "1973 — 네덜란드 Delft 공과대학 위생공학 석사",
+    "1976 — 고려가방 운영",
+    "1987 여름 — 시와 그림을 시작하다",
+    "1996 봄 — 인사동 덕원갤러리에서 개인전, 시화집 《마음 한 조각을 찾다》 출판",
+    "1996 가을 — 계간 《해동문학》(가을호)에 시 6편으로 등단",
+    "1997 1월 — 〈현정 심성개발 상담센터〉 개설·운영",
+    "1997 봄 — 시집 《살며, 사랑하며, 깨우치며》 출판",
+    "2022 가을 — 시화집 《마음 한 조각을 찾다 Ⅱ》 출판",
+    "2023 가을 — 《Soul Free System》 출판",
+    "2024 여름 — 제4시집 《현정과 루나의 시토크》",
+    "2024 겨울 — 제5시집 《현정과 루나, 시화로 대화하다》",
+    "2024 겨울 — 서울시인협회 ‘2024년 올해의 시인상’ 수상",
+    "2025 1월 — ‘현정의 그림TV’ 시작",
+    "2025 봄 — 제6시집 《숨, 그리고 존재》",
+    "2025 겨울 — 제7시집 《마음 한 조각을 찾다 Ⅲ》"
+  ],
+  au_award: "서울시인협회 2024년 ‘올해의 시인상’ 수상",
+  au_p2: "표제와 심볼마크 디자인 — 최영보.",
+
+  /* book */
+  bk_h2: "책 정보",
+  bk_h2_en: "About the Book",
+  bk_k_author_t: "지은이",
+  bk_k_author_d: "현 정 (太空 玄楨)",
+  bk_k_pub_t: "발행처",
+  bk_k_pub_d: "한누리미디어",
+  bk_k_pub2_t: "발행인·디자인",
+  bk_k_pub2_d: "김영란 · 지선숙 (표제·심볼마크 최영보)",
+  bk_k_ed_t: "발행일",
+  bk_k_ed_d: "2023년 11월 7일 초판 · 2026년 11월 25일 재판",
+  bk_k_isbn_t: "ISBN",
+  bk_k_isbn_d: "978-89-7969-880-0 03180",
+  bk_k_price_t: "값",
+  bk_k_price_d: "18,000원",
+  bk_k_page_t: "구성",
+  bk_k_page_d: "본문 + 영문 번역본 수록",
+  bk_q: "생명의 존재는 본래 투명한 빛이다. 빛은 영성적인 동시에 물리적인 존재로 보인다. 눈에 보이는 빛은 물리적인 존재이며, 눈에 보이지 않는 빛의 에너지장은 영성적인 존재일 것이다. 이 투명한 빛이 개성을 띠며 고유한 빛으로 한정되어진다. 다시 투명한 빛으로 돌아가는 것이 본래의 나로 돌아가는 것이다. 여러 색의 빛이 가진 눈에 보이지 않는 건강한 에너지장이 작용하는 물리적 공간을 〈Soul Free System〉이라 하였다.",
+  bk_q_sig: "— 저자의 〈서문〉 중에서",
+
+  /* footer */
+  ft_h: "출처와 안내",
+  ft_p1: "이 홈페이지는 현 정 시인의 저서 《Soul Free System》(한누리미디어, 2023년 초판·2026년 재판)을 소개하기 위해 만들었습니다. 인용한 글과 시, 표지 이미지의 저작권은 저자와 출판사에 있습니다.",
+  ft_p2: "책에 담긴 연구는 저자의 제안이며, 의학적 진단이나 치료를 대신하지 않습니다. 우울증이나 자살충동으로 힘드시다면 전문가의 도움을 받으시기 바랍니다. (자살예방 상담전화 109)",
+  ft_p3: "이 홈페이지는 인터넷 없이도 열리도록 외부 프로그램을 쓰지 않고 하나의 파일로 만들었습니다.",
+  ft_copy: "© 2026 현 정. All rights reserved."
+};
+
+
+/* English — follows the book's own English translation */
+window.L_EN = {
+  doc_title: "Soul Free System — Purifying Your Spirituality and Freeing Your Soul",
+  brand_sub: "Purifying your spirituality and freeing your soul",
+  brand_name: "Soul Free System",
+  lang_label: "Language",
+  font_label: "Text",
+  reset: "Reset",
+  reset_title: "Return the text size to the default (20px)",
+  toc_title: "Contents",
+  toc_lead: "Click any entry to jump to it. Use the buttons at the top to move between 한국어, English, 日本語 and 中文.",
+  back_top: "Back to top",
+
+  hero_kicker: "Buddha System — Coming to Enlightenment · English translation included",
+  hero_desc: "Light is both spiritual and physical. In a space where three energy fields flow — transparent, white and golden — wounds of the soul are washed and spirituality is made clear. Here are the research report, the story of one family, and the Buddha System that opens the path to enlightenment.",
+  hero_meta: "First edition 2023 · Revised edition 2026 · Hannuri Media",
+  hero_btn_read: "Start with the preface",
+  hero_btn_toc: "Contents",
+  cover_caption: "Book cover",
+  symbol_caption: "Cover symbol — the three circles",
+
+  nav_preface: "Preface",
+  nav_light: "Healing of Light",
+  nav_part1: "Part 1 · Soul Free System",
+  nav_ideology: "Ideology",
+  nav_goals: "Goals",
+  nav_action: "Action Ideas",
+  nav_why: "Why It Must Be Developed",
+  nav_motivation: "The Motivation",
+  nav_study: "Study Group Eligibility",
+  nav_topics: "Topics We Share",
+  nav_counsel: "Counseling Principles",
+  nav_isearch: "I-Search Program",
+  nav_thought: "Thought Experiments",
+  nav_research: "Research Topics",
+  nav_devices: "Devices",
+  nav_journal: "The Journal",
+  nav_method: "Method and Principle",
+  nav_first: "The First System",
+  nav_second: "The Second System",
+  nav_third: "The Third System",
+  nav_master: "The Master Chamber",
+  nav_making: "Creating the Master Chamber",
+  nav_superball: "The Super Ball",
+  nav_proof: "A Scientific Proof",
+  nav_sequence: "Basic Sequence",
+  nav_twogoals: "Two Goals",
+  nav_buddha: "Buddha System",
+  nav_part2: "Part 2 · A Family History",
+  nav_family: "A Family History",
+  nav_poem: "Evolution of Spirituality",
+  nav_friend: "A Word from a Friend",
+  nav_author: "The Author",
+  nav_book: "About the Book",
+
+  pre_h2: "Preface",
+  pre_h2_en: "",
+  pre_p1: "The existence of life is inherently transparent light. Light appears to be both spiritual and physical. Visible light is a physical entity; the invisible energy field of light may be a spiritual entity. This transparent light takes on individuality and is limited to a light of its own. To return to transparent light is to return to the original self. The physical space in which the invisible, healthy energy field of light of many colours operates was named the 〈Soul Free System〉.",
+  pre_p2: "Creating such a spiritual space will not be easy with present-day technology. Imaging technology that captures a person's aura is possible, but the technology to capture the soul is still said to be lacking. Yet science and technology advance at a dazzling pace, day after day. This problem may be solved before long.",
+  pre_p3: "Many people, young people among them, suffer from depression, suicidal impulses, possession and mental illness. Monks, pastors, priests, shamans and exorcists take up this work, but they cannot properly prove its results. I mean to carry this work forward scientifically. If people with an interest continue to research and develop this idea, and the 〈Soul Free System〉 is completed so that spiritual wounds can be healed, nothing would be better than that.",
+  pre_p4: "With this 〈System〉, many people — especially young people — will be able to step out of depression, suicidal impulses, mental illness and possession. Further, without long years of practice, the day may come when the path of the Buddha's enlightenment opens through the 〈Buddha System〉.",
+  pre_def_t: "Two mechanisms",
+  pre_def1_t: "〈Soul Free System〉",
+  pre_def1_d: "A mechanism that provides psychological, mental and spiritual healing.",
+  pre_def2_t: "〈Buddha System〉",
+  pre_def2_d: "A mechanism that leads to enlightenment.",
+  pre_p5: "The final destination the author seeks is not to become a Buddha through personal effort, but the Buddha System: a spiritual system that opens the path of the Buddha's enlightenment. If we suppose that human evolution ends only when we all become Buddhas, this 'system' may shorten that period.",
+  pre_p6: "Read this book as a 〈research report〉 that offers a physical starting point for spirituality. I hope that someone — in the English-speaking world and beyond — will carry this research on. Finally, I append the family history that drew me to this 〈Soul Free System〉 and became the direct motive for developing it.",
+  pre_sig: "— From the author's preface",
+
+  light_h2: "Healing of Light",
+  light_h2_en: "",
+  light_lead: "Light is a spiritual and a physical being. Though it is invisible to the eye, this is a field of healing that uses the power of each light's energy field, without losing the original function of light of many colours.",
+  light_c1_k: "Transparent energy field",
+  light_c1_en: "Transparent",
+  light_c1_d: "Clearly purifies all dimensions.",
+  light_c2_k: "White energy field",
+  light_c2_en: "White",
+  light_c2_d: "Cleanses away the impure energies of the spiritual world.",
+  light_c3_k: "Golden energy field",
+  light_c3_en: "Golden",
+  light_c3_d: "Nurtures life and evolves it.",
+  light_note: "Because the three lights may interfere with one another when mixed, the order is transparent → white → golden. The physical space in which these three energy fields flow is the 〈Soul Free System〉.",
+
+  part1_k: "PART 1",
+  part1_h: "Soul Free System",
+  part1_p: "Research Report — the healing method of invisible light",
+  part1_en: "Research Report",
+
+  ideo_h2: "Ideology",
+  ideo_h2_en: "",
+  ideo_lead: "The 〈Soul Free System〉 Institute studies the healing method of invisible light. Light is a spiritual and a physical being. Though invisible to the eye, it researches a way of healing with the energy field each light carries, without losing the original function of light of many colours.",
+  ideo_h3_space: "The system space",
+  ideo_space: [
+    "The Schumann resonance of 7.83 Hz is always maintained.",
+    "A space that upgrades spirituality.",
+    "Instruments that monitor spiritual change.",
+    "Used as a spiritual healing centre."
+  ],
+  ideo_h3_para: "A new paradigm",
+  ideo_para: [
+    "A new paradigm with a clear goal, contributing to society.",
+    "An intellectual enterprise and an educational one,",
+    "A place that benefits people and where person meets person."
+  ],
+  ideo_h3_design: "The design of the space",
+  ideo_k_atm_t: "Atmosphere",
+  ideo_k_atm_d: "Book-café style — a place where the heart opens, comfortable.",
+  ideo_k_in_t: "Interior",
+  ideo_k_in_d: "Ceiling — transparent blue / left — white / right — golden / front — yellow tones (white butterflies and young people in the painting) / door side — violet.",
+  ideo_k_fix_t: "Fixtures",
+  ideo_k_fix_d: "Individual desks, a round table, seven chairs, notebooks, a printer, an audio system, bookshelves, a coffee set, a water purifier, a refrigerator, lighting and so on.",
+  ideo_k_doc_t: "Papers",
+  ideo_k_doc_d: "Business registration, 〈Soul Free System〉 business cards.",
+  ideo_k_op_t: "Operation",
+  ideo_k_op_d: "Keep the office at the Schumann resonance of 7.83 Hz. In a café atmosphere where people can talk comfortably, arrange the basic theory of the 〈Soul Free System〉. Complete the research on the 〈Soul Free System〉, the Master Chamber and the Super Ball.",
+
+  goals_h2: "Goals",
+  goals_h2_en: "",
+  goals_items: [
+    "To dissolve possession and set both souls free.",
+    "To heal psychological and mental illnesses such as depression.",
+    "To lower the suicide rate.",
+    "After spiritual healing is complete, to help the client return to an ordinary life through the I-Search Program, psychological counselling and other methods."
+  ],
+  goals_note: "The mind, where body (material) and soul (immaterial) meet, is purified physically, so that spirituality becomes clear and the soul becomes free.",
+  goals_h3: "Questions of the research",
+  goals_q: [
+    "What is the source and root of the (super)power that enlightened beings give off? Where is it? How may it be used systematically?",
+    "How does one choose, concentrate and pray so that a spontaneous emergence arises beyond the critical point?",
+    "Can we build a physical space — a 〈Buddha System〉 — that leads to enlightenment?",
+    "Can the boundary of the true self be revealed physically?",
+    "Can the existence of the soul, and spiritual energy, be revealed physically?"
+  ],
+
+  act_h2: "Action Ideas",
+  act_h2_en: "",
+  act_c1_t: "〈Soul Free System〉",
+  act_c1_d: "A space holding a device that clears spirituality and frees the soul through the energy flowing in each of the 1st (transparent), 2nd (white) and 3rd (golden) chambers — all of it invisible to the eye.",
+  act_c2_t: "The Master Chamber",
+  act_c2_d: "A real space where the energies of the 1st, 2nd and 3rd chambers act as one physically; a (virtual) space in which the Master achieves remote healing. Healing takes place inside it.",
+  act_c3_t: "The Super Ball",
+  act_c3_d: "A realistic, powerful finishing system for spiritual healing.",
+  act_c4_t: "Opening one's fortune, making one's wish",
+  act_c4_d: "A way of praying that brings a wish to fulfilment.",
+  act_p1: "〈Soul Free System〉 heals through the power of the physical action of transparent, white and golden light. Prayer, vows and blessings may be used as an aid.",
+  act_h3_energy: "Where each energy field belongs",
+  act_energy: [
+    "The 〈golden energy field〉 acts as the force that brings about the fulfilment of wishes in the real world (the third dimension).",
+    "The 〈white energy field〉 cleanses the impure and turbid energies of the spiritual world (the fourth dimension).",
+    "The 〈transparent energy field〉 clearly purifies every energy of every dimension."
+  ],
+  act_tip: "If a transparent energy field proves harder to create than a white or golden one, one may first try healing the spiritual and the real world with the white and golden energy fields.",
+
+  why_h2: "Why the Soul Free System must be developed",
+  why_h2_en: "",
+  why_items: [
+    "Anyone can be healed without spiritual risk to the counsellor.",
+    "Healing is possible regardless of the counsellor's own spiritual healing ability.",
+    "There is no spiritual damage for the counsellor to suffer — the process heals mechanically and physically.",
+    "The client can be guided without psychological burden.",
+    "Healing can reach the very root of the turbid souls that may keep rising, according to the client's spiritual state.",
+    "There is the ease of healing taking place without the client being conscious of it.",
+    "The client's economic burden is small, or none."
+  ],
+  why_note: "Let the 7.83 Hz frequency of the Schumann resonance flow through the counselling room. Within an appropriate range, use the healing chambers according to function so that healing proceeds purely and evenly.",
+  why_ref: "〈Note〉 One might also heal by copying and transferring the brain energy field of a mentally healthy person.",
+
+  mot_h2: "The motivation for developing the Soul Free System",
+  mot_h2_en: "",
+  mot_q: "Those of you who wield the power of spiritual healing! Why do you sell this power so dearly? It is neither a personal invention nor a possession…",
+  mot_p1: "I once had the chance to experience it closely. In particular, I saw that a deep spiritual wound received in childhood makes a person suffer for a lifetime.",
+  mot_p2: "I came to feel a calling: this must be solved not by personal ability but 〈systematically〉, and explained rationally and scientifically.",
+
+  study_h2: "Eligibility to join the Study Group",
+  study_h2_en: "",
+  study_lead: "A person who regards the beings of the spiritual world (souls) as lives in their own right, and can feel deep compassion and affection for both lives — the possessing and the possessed.",
+  study_items: [
+    "A person with spiritual (healing) experience.",
+    "A person who feels a calling in developing this system and can keep from treating it as a way to make money.",
+    "A person who can work together until ordinary people can understand and accept this system rationally and scientifically.",
+    "A believer, yet an open person, not shut inside the religion he or she follows.",
+    "A person who agrees with drawing out the 〈How To〉 through collective intelligence.",
+    "A person who can refrain from claiming his or her contribution in economic terms.",
+    "A person who can recognize every process as a group achievement rather than a personal one.",
+    "A person with no objection to making the 〈Soul Free System〉 open source, so that anyone may use it."
+  ],
+  study_note: "The Study Group begins with three people, grows to five, and is considered complete at seven. Band, blogs, blockchain, AI and the like should also be put to use.",
+
+  topics_h2: "Topics we share",
+  topics_h2_en: "",
+  topics_lead: "Topics to share with the other person when speaking about the 〈Soul Free System〉.",
+  topics_items: [
+    "Have you yourself had a spiritual (healing) experience?",
+    "Do you think a person of high spiritual rank can, through spiritual power, bring change to another person's soul?",
+    "If so, do you think such spiritual change can be proven scientifically and rationally?",
+    "What method do you think exists for opening the path of spirituality rightly and confirming that a soul has gone properly to heaven?",
+    "Spiritual healing by monks, pastors, priests, shamans, exorcists and the like — do you agree that we need to know whether it was done properly?"
+  ],
+
+  coun_h2: "〈Soul Free System〉 counseling principles",
+  coun_h2_en: "",
+  coun_lead: "This is counselling for cases that have experienced the 〈Soul Free System〉.",
+  coun_items: [
+    "Heal only the relationships that come to you.",
+    "Proceed only when there is a positive response.",
+    "Stop if the client will not work together.",
+    "General psychological counselling is the principle.",
+    "If a problem is found, keep resolving it and continue.",
+    "Stop if negative messages feel strong, heavy or overwhelming.",
+    "Set the financial burden to suit the person, and keep it as light as possible."
+  ],
+
+  is_h2: "I-Search Program",
+  is_lead: "This process prevents recurrence.",
+  is_items: [
+    "After healing with the 〈Soul Free System〉, a finishing process that lets me be myself.",
+    "Organized from 〈psychological counselling + the teachings of the sages and others〉.",
+    "The Super Ball technique may also be used.",
+    "If possible, help the person explore, through mind study, the boundary of the true self — of enlightenment."
+  ],
+  is_note: "The things one dislikes and fears — understand that denial works strongly upon the unconscious, and let this fear be released through gratitude and love. Various counselling techniques may be used.",
+
+  th_h2: "The use of thought experiments",
+  th_h2_en: "",
+  th_p1: "The 〈Soul Free System〉 cannot be built as a physical space for experiment; instead, in an imagined space, the Incubation Chamber, White Chamber, Gold Chamber, the Powerful Master Chamber and the Super Ball are set to act, and the changes in reality are observed through such thought experiments.",
+  th_p2: "Prayer and the mind map may also be seen as uses of the thought experiment.",
+
+  res_h2: "Research topics and things to explore",
+  res_h2_en: "",
+  res_h3_1: "Research topics",
+  res_items: [
+    "What are the physical and chemical stages before light appears to our eyes?",
+    "The effect of light upon the soul.",
+    "Resolving possession, resolving resentment, the soul's passing.",
+    "Relieving depression and suicidal impulses.",
+    "Raising spiritual mass and upgrading the rank of the soul.",
+    "Resolving spiritual and psychological conflict; healing spiritual wounds.",
+    "Remote healing through a virtual space made by thought experiment."
+  ],
+  res_h3_2: "Things to explore",
+  res_explore: [
+    "Does each colour have its own energy field, or quantum field?",
+    "Can a non-mental state be healed by the invisible transparent, white and golden energy fields of light?",
+    "What are the physical and chemical stages before light or colour appears to our eyes?",
+    "Is a physical approach possible to the boundary where the human world (the real, material world) meets the spiritual world (the dimension of the immaterial)?",
+    "Can the invisible… the quantum-mechanical… the wave-like… be approached from visible (coloured) light? — and how might transparent, white and golden be read quantum-mechanically, as waves?",
+    "Can a quantum field bring about a change of spirituality?",
+    "Does every colour or hue carry an aura (energy field) of its own, unique and wholly distinct in character?",
+    "Might quantum fields of different colours — transparent, white, golden — collide with one another when mixed?",
+    "Can the place of enlightenment be called, physically, a place of quantum vacuum?",
+    "Can the boundary of enlightenment be approached and identified physically?",
+    "Taking the hint of the Schumann resonance, one may complete the 〈Soul Free System〉 by creating a flow of a field far more sublime than the Schumann field.",
+    "Creating a healthy epigenome — a healthy environment.",
+    "Turning the 〈Soul Free System〉 into blockchain."
+  ],
+
+  dev_h2: "Devices",
+  dev_h2_en: "",
+  dev_h3_1: "Devices to be developed with cutting-edge science",
+  dev_items: [
+    "An energy-field meter for the light of each colour.",
+    "A device that emits energy fields of many colours — an invisible transparent, white and golden ray generator.",
+    "A device for developing spirituality.",
+    "A meter of change in spiritual rank.",
+    "A 7.83 Hz Schumann resonance generator.",
+    "A physical method of measuring the junction between matter and non-matter.",
+    "A device that can physically measure the state of enlightenment."
+  ],
+  dev_h3_2: "Related instruments already developed",
+  dev_src: "Quoted from Professor Gil-Jeon Kang's YouTube lectures on quantum medicine",
+  dev_list: [
+    "Life-electricity and life-electromagnetic-field meters",
+    "Kirlian's camera",
+    "The 'biophoton' measuring apparatus of Tohoku University, Japan",
+    "Aura photography — the Aura Video Station of Inneractive Enterprises, USA",
+    "The Win Aura machine of Progen, USA",
+    "Lane — super-quantum generator",
+    "Konstantin Korotkov's GDV (gas discharge visualization), Russia — an energy-field imaging device, gas discharge visualization, aura measurement",
+    "Tiller's HRD — a special electronic device able to hold a person's heart",
+    "The intention-storage device — an electronic chip that stores the mind (mind → ki → electron or photon)",
+    "Argon plasma — a low-temperature plasma generator",
+    "Biofeedback — an electronic device that beeps when one reaches a meditative (alpha) or theta state",
+    "The mind mirror",
+    "The electronic ear",
+    "Water-drop laser plasma — the vaporization of water with plasma applied to treating tooth decay",
+    "The HeartMath Institute — a device measuring 'human emotion'",
+    "Mind Switch — a machine that transmits the mind",
+    "Neurophone — a device for hearing through the skin",
+    "PIP (Polycontrast Interference Photography) — a device said to photograph the soul; multilayer contrast interferography; stress diagnosis",
+    "A device for imaging complex contrast interference",
+    "The Phase aurameter",
+    "Resonant energy-field imaging",
+    "Hunt's aurameter",
+    "EIS — electronic epilepsy scanning device",
+    "BICOM (Biological COM-PUTER)",
+    "Quantum Magnetic Resonance Analyzer",
+    "AlphaStim — microcurrent therapy device",
+    "CES — for anxiety, depression and insomnia (cranial electrotherapy)",
+    "SCENAR — self-regulating energy neuro-feedback device",
+    "HRV (Heart Rate Viability) — stress diagnosis",
+    "HRV tools — the Uvio pulse wave",
+    "Hair mineral analysis",
+    "Pendulum — the vibrating bob",
+    "VIBE machine — Biocharger, PAPIMI, PEMP",
+    "Rafe machine — plasma wave generator + frequency generator",
+    "Priore machine",
+    "Biotron — by Zhangkangzhen of Russia",
+    "REG (random event generator)",
+    "ASCID — a device to induce altered states of consciousness (devised in the early 1970s by a Houston training instructor; discontinued for side effects)"
+  ],
+
+  jn_h2: "The Journal",
+  jn_h2_en: "",
+  jn_h3_1: "What the journal holds",
+  jn_items: ["The daily round", "Visitors", "Time", "Conversation", "Environment", "Attunement", "Conclusion", "Correspondence", "Questionnaire"],
+  jn_h3_2: "Writing and arranging the journal",
+  jn_p1: "Written daily → weekly → monthly → quarterly → yearly.",
+  jn_h3_3: "Gathering the journal into a book",
+  jn_p2: "One year → three years → seven years → ten years → fifteen years.",
+
+  me_h2: "Healing method and fundamental principle",
+  me_h2_en: "",
+  me_h3_1: "Healing method",
+  me_items: [
+    "1st System — Individual Solution. A method of healing one person.",
+    "2nd System — the possession solution.",
+    "3rd System — the Master Solution.",
+    "The Master Chamber — remote healing through the Master's thought experiment is also possible.",
+    "The Super Ball — the Master's remote healing."
+  ],
+  me_h3_2: "Fundamental principle",
+  me_p1: "The energy fields of light of each colour — invisible transparent, white and golden — are made to flow in a certain space, so that the soul and spirituality are purified and healed.",
+  me_items2: [
+    "The 〈Soul Free System〉 is the invisible 〈healing method of light〉.",
+    "The 〈Soul Free System〉 is a mechanism that heals through the action of the invisible energy fields of each colour — transparent, white and golden.",
+    "It purifies the soul and upgrades it.",
+    "It is proven by photographing changes in the colours of the aura of soul and spirituality — using PIP photography and aura photography.",
+    "Because interference may occur, proceed in the order transparent → white → golden."
+  ],
+
+  f_h2: "The First System",
+  f_sub: "Individual Solution",
+  f_p1: "A method of healing an individual in a certain place. Disappearance of the obstruction → resolution of the problem → healing and treatment.",
+  f_c1_t: "Incubation Chamber",
+  f_c1_l: "Transparent energy field",
+  f_c1: ["Purifies clearly.", "Purifies the real and the spiritual world.", "A clean energy field — body and spirituality made clean."],
+  f_c2_t: "White Chamber",
+  f_c2_l: "White energy field",
+  f_c2: ["Cleanses impure and turbid energy.", "Cleanses the spiritual world.", "Removes spiritual obstacles."],
+  f_c3_t: "Gold Chamber",
+  f_c3_l: "Golden energy field",
+  f_c3: ["Heals and treats the real world.", "Restoration of normal function → resolution of the problem."],
+  f_extra: "Yellow (light green) stands for the achievement of a goal; violet for a wall of defence.",
+  f_h3: "How the three energy fields act",
+  f_p_gold: "The 〈golden energy field〉 resolves the client's problem and brings healing and treatment; it strengthens the power to purify oneself, raises spiritual mass and upgrades spiritual rank.",
+  f_p_white: "The 〈white energy field〉 cleanses the impure and turbid energies of the spiritual world, joins in the healing work of the real world, and upgrades the rank of the soul.",
+  f_p_trans: "The 〈transparent energy field〉 clearly purifies the impure and turbid energies of both the real and the spiritual world, purifying every obstacle.",
+  f_sky: "The Incubation Chamber raises the energy of heaven, the White Chamber the energy of the earth, and the Gold Chamber the energy of people.",
+  f_h3_tool: "Tools of remote healing",
+  f_ball: "Gold Ball — imagine the golden energy field in the form of a ball. In remote healing the Master may use it to heal a particular part of the body.",
+  f_band: "Gold Band — imagine the golden energy field in the form of a band, for the same purpose.",
+
+  s_h2: "The Second System",
+  s_sub: "Solution for possession",
+  s_p1: "In a certain place, possession is dissolved and the two souls are set free. Scientific proof is required.",
+  s_h3_flow: "Where each shower falls",
+  s_f1: "Transparent Shower — the client (the possessed)",
+  s_f2: "White Shower — the possessing soul",
+  s_f3: "Golden Shower — the possessed soul",
+  s_def: "Possession is a turf war between a being with a body and a being without one; a spiritual entanglement.",
+  s_aim: "The Second System purifies evil energy to its very root, resolves the root of the conflict, and heals by separating the two souls.",
+  s_h3_view: "Viewing the healing process",
+  s_p2: "If you scan the body's energy field of a possessed person, two spiritual energies will be seen.",
+  s_p3: "Project a transparent light — a healthy energy field — and change it: the possessing soul (under the white energy field) slips away into the spiritual world, and only the possessed soul (under the golden energy field) is seen remaining in its own body.",
+
+  t_h2: "The Third System",
+  t_sub: "Master Solution",
+  t_p1: "In a certain place, depression, suicidal impulses and the like are dissolved. The impure and turbid energies fade out and are clearly purified, and spirituality becomes clear and bright.",
+  t_h3_view: "Viewing the healing process",
+  t_p2: "Photograph the colours of the aura: the dark red tones of the soul change to bright colours — white and yellow, clear and gentle.",
+  t_p3: "This method may be used to heal the body as well.",
+
+  mc_h2: "The Master Chamber",
+  mc_sub: "Remote healing through the Master's thought experiment is also possible",
+  mc_h3: "The integrated Master Chamber",
+  mc_f1: "Golden Shower",
+  mc_f2: "White Shower",
+  mc_f3: "Transparent Shower",
+  mc_real: "Master Chamber for the real world — golden shower → white shower → transparent shower.",
+  mc_spirit: "Master Chamber for the spiritual world — white shower → transparent shower.",
+  mc_p2: "By the Master's telekinesis, by prayer, remote healing is possible. Regardless of place, the other person (the client) is left exactly where they are, and healed.",
+
+  mk_h2: "Creating the Master Chamber",
+  mk_sub: "A virtual space made by thought experiment",
+  mk_p1: "Body fade-out… thought fade-out… (in the wide, empty middle… clear, bright and transparent… within the true self, within truth)",
+  mk_ops: [
+    "Incubation Chamber on — 〈transparent〉 energy: clearly purified.",
+    "White Chamber on — 〈white〉 energy: the turbid energy is cleansed.",
+    "Gold Chamber on — 〈golden〉 energy: healed into health."
+  ],
+  mk_p2: "Clearly purified… the turbid energy cleansed… healed into health within the golden energy field.",
+  mk_wish: "〈The wish…〉 〈The aim…〉 〈The dream…〉 — the System-Maker, the System-Master, who fulfils the wish wholly and dissolves every obstacle.",
+  mk_note: "The Gold Ball and Gold Band may also be imagined here and used in remote healing.",
+
+  sb_h2: "The Master's remote healing",
+  sb_sub: "The Super Ball",
+  sb_p1: "The Super Ball — the three colours, transparent, white and golden, turn together as one vessel and are delivered intensely and smoothly to the client, with the power to finish the work. The Gold Ball and Gold Band may also be used in remote healing.",
+  sb_f1: "1st System",
+  sb_f2: "2nd System",
+  sb_f3: "3rd System",
+  sb_p2: "When healing does not come about wholly, smoothly and gently by the power of the transparent, white and golden showers alone, 〈the Super Ball〉 drives it forward with a powerful force.",
+  sb_p3: "It clears the spirituality of those we are bound to, frees their souls, breaks through contradiction and brings healing and treatment to success.",
+
+  pr_h2: "A scientific and rational approach — proving it",
+  pr_h2_en: "",
+  pr_p1: "Film the process of change in spiritual beings. (Kirlian and PIP photography, and the like.)",
+  pr_f1: "Transparent energy — dark red",
+  pr_f2: "White energy — the two beings change colour",
+  pr_f3: "Golden energy — changed to bright colour",
+  pr_f4: "Out to the spiritual world — changed to brightness!",
+  pr_h3: "Reading the Second System",
+  pr_p2: "Scanning the body's energy field of a possessed person shows two energy fields (souls). Project a transparent energy field onto them: the colours brighten and the possessing soul is separated from the possessed soul.",
+  pr_p3: "Project white energy onto the possessing soul, upgrading it and sending it to the spiritual world. Project golden energy onto the possessed soul — the original owner of the body that remains — upgrading its spiritual rank so that it can live an ordinary life.",
+  pr_p4: "Possession is a turf war in which a soul without a body enters the body of a being that has one and tries to play the owner; it is a spiritual entanglement. The 〈Soul Free System〉 unties this tangle and lets each return to its own place.",
+  pr_p5: "Even in ordinary times, to be inside the Master Chamber, where the 〈transparent + white + golden〉 energy fields flow, will make one's spirituality clear and bright and bring a comfortable state of mind.",
+  pr_p6: "Blockchain technology has created a trust that people cannot help but place in one another. This 〈Soul Free System〉 will be made so that spiritual wounds are healed mechanically, physically and systematically — as if they could not but be healed.",
+  pr_p7: "The 〈Soul Free System〉 is 〈the basic theory that clears spirituality and frees the soul〉; the Powerful Master Chamber is 〈the field that heals and treats spiritually〉; the Super Ball is 〈the field that swiftly finishes spiritual healing〉 and the mechanism by which the Master may heal at a distance.",
+  pr_warn: "Contrary to this purpose of healing, a turbid energy field may have a bad effect on the human body. It must be approached with care. The 〈Soul Free System〉 is work on a spiritual dimension invisible to the eye, yet it must be researched and developed until it can be explained to anyone scientifically and rationally.",
+
+  sq_h2: "Basic sequence",
+  sq_h2_en: "",
+  sq_note: "The times will be studied further and adjusted according to individual differences.",
+  sq_s1_t: "Before",
+  sq_s1_d: "Record the counselling journal with the client. Photograph the client's spiritual state. (Two or more spiritual beings may be photographed, or spirituality in dark red tones.)",
+  sq_s2_t: "Step 1",
+  sq_s2_d: "Run the system at the Schumann resonance. (5 minutes.) Let the client's mind become comfortable.",
+  sq_s3_t: "Step 2",
+  sq_s3_d: "Incubation Chamber on (10 minutes) → White Chamber on (10 minutes) → Gold Chamber on (10 minutes). Run the system in this order. (The client's spirituality will change gently.)",
+  sq_s4_t: "After",
+  sq_s4_d: "Photograph the client's spiritual state again and check it. (A single spiritual being is photographed, or spirituality in bright tones.)",
+  sq_s5_t: "Follow-up",
+  sq_s5_d: "Run the I-Search Program with the client, and continue the process in which the client heals the root cause themselves through counselling that purifies the mind.",
+  sq_case1: "Case 1 — the spiritual passing of the author's aunt. (A cat → a katydid → the song of a skylark.)",
+  sq_case2: "Case 2 — counselling a young client. (From kindergarten to the fifth grade.) The drawings change from dark red tones to white, yellow, blue, green and pink.",
+
+  tg_h2: "Two goals of this system",
+  tg_h2_en: "",
+  tg_items: [
+    "I. To complete the 〈Soul Free System〉, which makes spiritual healing possible.",
+    "II. To complete the 〈Buddha System〉, which lets anyone come to enlightenment through the power of a clear, bright and transparent energy field."
+  ],
+  tg_p1: "The 〈Buddha System〉 will be possible by strengthening still further the Incubation Chamber function of the 〈Soul Free System〉.",
+
+  bd_h2: "Buddha System",
+  bd_h2_en: "",
+  bd_lead: "The power of a clear, bright and transparent energy field is made into a system, so that anyone may come to enlightenment through that power. One is connected to the 〈Buddha System〉 and brought, by the power of the transparent energy field, to the threshold of enlightenment.",
+  bd_p1: "For a healthy person who wishes to attain enlightenment — inside the system space:",
+  bd_c1_t: "Gold Chamber",
+  bd_c1_d: "A 〈garden plot〉 that nurtures life with the golden energy field.",
+  bd_c2_t: "White Chamber",
+  bd_c2_d: "A pure 〈energy field〉, empty as the white energy field.",
+  bd_c3_t: "Incubation Chamber",
+  bd_c3_d: "Enter the clear, bright and transparent 〈true self〉 by the transparent energy field.",
+  bd_p2: "Even without passing through difficult practice, the day will come when one attains the Buddha's enlightenment.",
+  bd_p3: "Complete the 〈Soul Free System〉 and the 〈Buddha System〉, which clear spirituality and free the soul.",
+
+  part2_k: "PART 2",
+  part2_h: "A Family History",
+  part2_p: "The unravelling of one soul's resentment, the rise and fall of a family, and evolution",
+  part2_en: "A Family History",
+
+  fam_h2: "A Family History",
+  fam_sub: "One soul's resentment, one family's rise and fall, and evolution",
+  fam_h3_a: "A blessed family",
+  fam_a1: "The couple were fond of each other and had three sons and a youngest daughter. The eldest and second sons were born a year apart; the third son and the youngest daughter came three or four years apart. The father ran a business and earned enough to live on comfortably. The mother lived looking only to her husband, caring for the household.",
+  fam_a2: "Like everyone else they lived as refugees through the Korean War. They suffered, but never went hungry and never lost a family member. They passed the worst of it and settled in Seoul.",
+  fam_a3: "The eldest son entered K Middle School, the most prestigious; the second son entered the private B Middle School, also renowned; the third son entered the public S Middle School. The youngest daughter entered J Middle School, a private school of name. All the children studied well, and were the family's pride.",
+  fam_a4: "On the day the third son entered S Middle School, the father drank a glass of liquor he could not hold. A mild, scholarly gentleman, he kicked the gate open and let out a roar: \"Our sons are the best!\" This appears to have been the family's high noon.",
+  fam_a5: "Afterwards the father's business caught fire. He had been running it on credit and was drowning in debt. The business became so hard that it could no longer be carried.",
+
+  fam_h3_b: "The second son's deviation",
+  fam_b1: "The second son entered high school and began not to go. A dark cloud gathered over the house. He held stubbornly to 'If Einstein found the theory of relativity, I can too', 'If Edison invented electric light, so can I', and shut himself in his room. The parents could not understand a son they had raised without ever seeing him in a bad way, through years when making a living was hard. The eldest son, being close in age, understood him to some degree and for a while served as a bridge between the second son and their parents. As time passed the second son's deviation deepened. There was no violence, but his nature grew more and more desolate. In the end he went in and out of a mental hospital once every two or three years. He lived a whole life of zero productivity. Happily his two daughters and a son grew up well, and in his last years they cared for their father until his time was done.",
+
+  fam_h3_c: "The third son's deviation",
+  fam_c1: "He entered a good middle school and came well out of university. Then he fell in with his peers and began to be steeped in drink. He went out to help his father's business and drank every day, saying it was for business. He fell ill with the drink and his abdomen filled with fluid. Admitted to have the fluid drawn, he would begin drinking again — over and over. One day his middle-school son came home from school and found his father dead in a chair. The funeral was held, and his ashes were scattered on the hill behind a temple.",
+
+  fam_h3_d: "The youngest daughter's bewilderment",
+  fam_d1: "Born the youngest of three sons and a daughter, she had all the affection to herself. Her body was somewhat weak, but she went well through middle and high school and finished university without trouble. Then her eyes and ears slowly began to darken. She was examined by the famous eye doctors of the day and even by a US Army medical officer; the cause could not be found. On the American doctor's advice she learned Braille before it grew worse. Later, at the church she attended, she met a worthless man and became pregnant, and married him in a half-hearted way. She could not endure his violence, paid him alimony and divorced. She suffered from possession and was freed with the help of a monk her eldest brother arranged. She spent her remaining years with her son.",
+
+  fam_h3_e: "The eldest son's devotion",
+  fam_e1: "The eldest had studied well from childhood. He always took first place and the prize, and was class president. He looked after his younger siblings and quietly took care of the household. His parents were always proud to have such a firstborn. He had been frail as a small child but grew healthy in middle school. He loved study even while caring for the others. He was a bright and upright student. In middle and high school he enjoyed happy times with friends, climbing the hills; at university he was active, working with small children at a nursery school.",
+  fam_e2: "When the second son stopped going to school the atmosphere at home turned bad. Until then he had been very cheerful, grown up with praise on every side. As his siblings went astray he mediated between them and their parents. His character grew heavy, his manner wholly serious. He dreamed of studying in America, served in the army, passed the examination for study abroad. He had all but finished preparing when the fire at his father's workplace ended the dream. In the army, because he would not hand over money when asked, he chose the hard road — digging earth with a shovel in the engineering corps. In the latter half he served as a KATUSA with the US Army and shone, winning a commander's commendation and a special promotion.",
+  fam_e3: "After university he became a public official. With a WHO grant he completed an MBA in sanitary engineering at Delft University of Technology in the Netherlands. He travelled to Japan and elsewhere and received a presidential commendation — a public servant doing well. But his father's long business left debts that only grew after the fire. He could not bear to see his family sitting by the roadside. He gave up the public service that promised him a future, and resigned.",
+  fam_e4: "From before dawn until late at night, Sundays included, he worked for some twenty years. He paid off debts he had thought could never be repaid. Gradually there was room to breathe; he prepared a home for his parents, his siblings and himself, one by one. The life of guarding money beside the money chest grew more and more hateful to him. The national economy was shifting from light to heavy industry; the next ten years looked bleak, and moving the factory to China did not look easy. He set a D-Day, closed the business, opened a psychological counselling office and counselled mainly young people.",
+  fam_e5: "He felt the limits of counselling as it is practised within the system. He resolved to develop a 〈Soul Free System〉 for children who, like his siblings, had taken spiritual wounds. He determined to build a system that could heal spiritually by a scientific and rational method, not by individual gift. At first he thought the reason he was born in this life was to care for his parents and siblings; that changed into healing and treating children who cannot get free of spiritual wounds, or who suffer from suicidal impulses and depression. He came to think it his calling in this life to find a way of healing systematically — not by the gift of a monk or a shaman — and he resolved to complete the 〈Soul Free System〉 by that way and to spread it widely.",
+
+  fam_h3_f: "The day of the funeral, a sister admitted",
+  fam_f1: "The father, who had suffered seven years with cancer, passed away. The funeral was held and he was carried to the family mountain — and on that very day the youngest daughter was admitted to the mental hospital. Looking at her, the eldest son's anger rose in earnest. \"I cannot see it, but whoever has wrecked our family like this — I will find out without fail, and I will not forgive.\"",
+
+  fam_h3_g: "Anger and resolve",
+  fam_g1: "The eldest son, who had left a promising public career, had gone all that time without once giving way to anger. But on the day his youngest sister was admitted with mental illness, his resolve set. \"I cannot see it, but whoever has wrecked our family like this — I will find out without fail, and I will not forgive.\"",
+
+  fam_h3_h: "Loosing the possession",
+  fam_h1: "It was clear that the youngest sister could not be healed by simple counselling. He could feel another presence inside her, moving her this way and that. He asked the pastor of the church she attended, but it did little. He telephoned a monk to ask for help; the monk, receiving the call, said at once, \"There is something sitting inside your sister\" — and he was startled.",
+  fam_h2: "With his wife he went back and forth for three days to a temple far away, praying and pressing on. The sister was freed of the possession and afterwards did well, without relapse. In the three days of prayer, on the first day he heard the sound of a cat crying. On the second day, the sound of a katydid. On the last day, the sound of a skylark rising high into the sky, singing its chattering song. He could hear, and confirm, the soul that had possessed his sister being refined and going to the spiritual world. His wife, who had prayed beside him, heard none of it and marvelled that he alone had. The monk said, \"The layman has opened the power to hear the sounds of heaven.\"",
+  fam_h3_i: "The exorcist's reading",
+  fam_i1: "Even after his sister returned to herself, his resolve did not change: he would find out what being had wrecked the family. To settle it he searched out a clear-eyed exorcist. At the exorcist's place of prayer he set his parents' photograph before the Buddha and joined in the prayer. After an hour or so the man spoke.",
+  fam_i2: "\"Some four hundred years ago, too, your parents were husband and wife. In noble houses it was common enough to take a concubine. This household's husband took one. The mistress of the inner room had a strong temper and her jealousy reached its height. After the husband went out, she had the farmhands roll the concubine in a straw mat. The concubine died of it. To unravel that resentment she was born in this life as your mother's younger sister. Bearing her grudge she loitered about our family. Your mother's temper was still strong, so she could not touch her directly; the eldest son was not a man to be easily passed either. So she broke the frail younger siblings one after another. Happily the eldest opened the road to heaven for her, and she went her way well. In any case, you have done a good thing.\" So he explained what had passed.",
+  fam_i3: "\"But my mother has no younger sister,\" I said. The exorcist cut in with one word: \"She does.\" \"Is that so?\" I let it end there. Coming out, I telephoned my great-aunt far away and asked. \"Auntie — do I have a youngest aunt?\" \"You do.\" \"Then why don't I know?\" \"She died young, that's why.\" \"But why did no one tell me?\" \"She married, and the worthless bridegroom kicked the belly with the child in it, and she died with the baby. What good news would that be to tell?\"",
+
+  fam_h3_j: "Ah — so that is how it is",
+  fam_j1: "The body dies and is gone, but the soul within it lives. It carries the resentment of its lifetime as it is. Watching for a chance to be loosed, it waits, and when it meets a fitting connection it seeks to dissolve the knot.",
+  fam_j2: "Beyond good and evil, karma lies sunk in the storehouse consciousness — the ālaya — and in this life, meeting a connection, an occasion, it is untied. We must study the mind. One should end this life gently and go. He resolved to complete the 〈Soul Free System〉 and spread it widely, to set free spiritually the wounded souls — young people above all.",
+
+  fam_h3_k: "The mercy of mercilessness, the mercilessness of mercy",
+  fam_k1: "The eldest son helped his brothers live without starving, and raise their children, though they never earned a single coin. The younger siblings showed him what it is to suffer spiritual violation, and led him to explore and realize the spiritual world. In the end, the eldest son made it possible for his parents and siblings to live, and his parents and siblings made it possible for him to study the mind.",
+  fam_k2: "The mercy of mercilessness — he came to realize this link. Here is the principle by which mercilessness becomes mercy, and a suffering soul becomes the Way.",
+  fam_close: "Even in death, it is carried on within the soul.",
+
+  poem_h2: "Evolution of Spirituality",
+  poem_h2_en: "Evolution of Spirituality",
+  poem_sub: "A poem from Part 2 of 《Soul Free System》",
+  poem_a_d: "The first day",
+  poem_a_l: "a cat cried out, fierce and wild",
+  poem_b_d: "The second day",
+  poem_b_l: "a katydid gave a soft, grassy sound",
+  poem_c_d: "The third day",
+  poem_c_l: "a skylark chattered and rose high into the sky",
+  poem_l1: "for three days I offered my sincerity",
+  poem_l2: "some days later, that chatter again… a heart of thanks came to me",
+  poem_l3: "bound in one net, the ring of connections is beautiful and exact",
+  poem_sig: "— 〈Evolution of Spirituality〉, from the poet's illustrated poems",
+
+  fr_h2: "A word from a friend",
+  fr_sub: "Wook Hyun Kwon — Professor Emeritus, Seoul National University",
+  fr_p1: "I am delighted that my longtime friend Hyun Jung is publishing Soul Free System, a book bringing together his explorations and ideas concerning the spiritual world. I warmly commend his dedication to finding ways to help people experiencing emotional suffering.",
+  fr_p2: "Drawing inspiration from natural electromagnetic phenomena such as Schumann resonance, the author explores possible relationships among light, life, and our inner world. His inquiry begins with the idea that light may possess not only visible physical properties but also an unseen spiritual power.",
+  fr_p3: "The author proposes that transparent light may help us return to our original inner clarity, that the spiritual power of white light may clear away inner turmoil, and that the spiritual power of golden light may strengthen vitality. He envisions creating a space in which these proposed powers of light could ease emotional suffering and support psychological, mental, and spiritual recovery. This, as I understand it, is the underlying purpose of his 'Soul Free System.'",
+  fr_p4: "He hopes that this system may help those struggling with sadness and deep inner distress, particularly young people. He also seeks ways to examine his ideas scientifically and rationally, inviting others with a shared interest to carry this exploration forward.",
+  fr_p5: "Having devoted my career to engineering and science, I find that questions of the soul and spirituality lie outside my familiar areas of research. Fully understanding the author's explanations and the healing possibilities he envisions therefore presents a challenge for me. Yet I deeply appreciate how love and compassionate attention can ease emotional suffering and help people regain strength in their lives. In this book, I recognize the author's sincere desire to offer such help.",
+  fr_p6: "I hope that advances in science and technology will deepen our understanding of the human inner world, and that, through objective research and careful evaluation, the author's ideas may bear fruit in ways that benefit people's lives.",
+
+  au_h2: "The Author",
+  au_h2_en: "",
+  au_sub: "太空 玄楨 — Taegong, Hyun Jung",
+  au_lead: "Poet and painter of poetry. Born in Seoul in 1943, he studied civil engineering and worked for the City of Seoul, then took a master's degree in sanitary engineering at Delft University of Technology in the Netherlands. He ran a bag company from 1976, began writing poetry and painting in the summer of 1987, and made his literary debut in 1996 in the quarterly Haedong Literature. In 1997 he opened the Mentality Development Counseling Center and counselled young people — an experience that became the ground of the 〈Soul Free System〉.",
+  au_tl: [
+    "1943 — born in Seoul",
+    "1962 — graduated, Gyeonggi High School",
+    "1969 — graduated, Hanyang University (Civil Engineering); joined the City of Seoul",
+    "1973 — MSc in sanitary engineering, Delft University of Technology, the Netherlands",
+    "1976 — ran Koryo Bag Company",
+    "Summer 1987 — began poetry and painting",
+    "Spring 1996 — solo exhibition at Deokwon Gallery, Insa-dong; published the poetry collection 《Find a Piece of the Mind》",
+    "Autumn 1996 — literary debut with six poems in the quarterly 《Haedong Literature》",
+    "January 1997 — opened the Mentality Development Counseling Center",
+    "Spring 1997 — poetry collection 《Living, Loving, Awakening》",
+    "Autumn 2022 — poetry collection 《Find a Piece of the Mind II》",
+    "Autumn 2023 — 《Soul Free System》 published",
+    "Summer 2024 — fourth collection, 《Poetry Talk of Hyun Jung and Luna》",
+    "Winter 2024 — fifth collection, 《Hyun Jung and Luna, Talking in Poems and Paintings》",
+    "Winter 2024 — Seoul Poets' Association 'Poet of the Year 2024' award",
+    "January 2025 — began 'Hyun Jung's Painting TV'",
+    "Spring 2025 — sixth collection, 《Breath, and Being》",
+    "Winter 2025 — seventh collection, 《Find a Piece of the Mind III》"
+  ],
+  au_award: "Seoul Poets' Association, 'Poet of the Year 2024'",
+  au_p2: "Title and symbol mark designed by Young-Bo Choi.",
+
+  bk_h2: "About the book",
+  bk_h2_en: "",
+  bk_k_author_t: "Author",
+  bk_k_author_d: "Hyun Jung (太空 玄楨)",
+  bk_k_pub_t: "Publisher",
+  bk_k_pub_d: "Hannuri Media",
+  bk_k_pub2_t: "Publisher & design",
+  bk_k_pub2_d: "Young-Ran Kim · Ji-Sun Sook (title and symbol mark by Young-Bo Choi)",
+  bk_k_ed_t: "Published",
+  bk_k_ed_d: "First edition 7 November 2023 · Revised edition 25 November 2026",
+  bk_k_isbn_t: "ISBN",
+  bk_k_isbn_d: "978-89-7969-880-0 03180",
+  bk_k_price_t: "Price",
+  bk_k_price_d: "18,000 won",
+  bk_k_page_t: "Contents",
+  bk_k_page_d: "Main text with the English translation included",
+  bk_q: "The existence of life is inherently transparent light. Light appears to be both spiritual and physical. Visible light is a physical entity, and the invisible energy field of light may be a spiritual entity. This transparent light takes on individuality and is limited to a light of its own. To return to transparent light is to return to the original self. The physical space in which the invisible, healthy energy field of light of many colours operates was named the 〈Soul Free System〉.",
+  bk_q_sig: "— from the author's preface",
+
+  ft_h: "Sources and notes",
+  ft_p1: "This site was made to introduce 《Soul Free System》 by the poet Hyun Jung (Hannuri Media; first edition 2023, revised edition 2026). Copyright in the quoted passages, the poems and the cover image belongs to the author and the publisher.",
+  ft_p2: "The research in this book is the author's proposal and does not replace medical diagnosis or treatment. If depression or suicidal thoughts are weighing on you, please seek help from a professional. (Suicide prevention hotline, Korea: 109)",
+  ft_p3: "This site is a single file with no external programs, so that it opens even without an internet connection.",
+  ft_copy: "© 2026 Hyun Jung. All rights reserved."
+};
+
+
+/* 日本語 — 品位ある現代語で */
+window.L_JA = {
+  doc_title: "Soul Free System — 霊性を清らかにし、魂を自由にする",
+  brand_sub: "霊性を清らかにし、魂を自由にする",
+  brand_name: "Soul Free System",
+  lang_label: "言語",
+  font_label: "文字",
+  reset: "リセット",
+  reset_title: "文字の大きさを最初（20px）に戻します",
+  toc_title: "目次",
+  toc_lead: "目次を押すとその場所へ移ります。上のボタンで 한국어・English・日本語・中文 を切り替えられます。",
+  back_top: "ページの先頭へ",
+
+  hero_kicker: "悟りに至る Buddha System · 英文訳を収録",
+  hero_desc: "光は霊的であり、同時に物理的な存在です。透明と白と金の三つのエネルギー場が流れる空間で、魂の傷を洗い、霊性を清らかにする〈Soul Free System〉。その研究報告と一つの家族の物語、そして悟りへの道を開く〈Buddha System〉をここに一冊にまとめました。",
+  hero_meta: "2023年初版 · 2026年改訂版 · ハンヌリメディア",
+  hero_btn_read: "序文から読む",
+  hero_btn_toc: "目次を見る",
+  cover_caption: "表紙",
+  symbol_caption: "表紙のシンボル — 三つの円の図",
+
+  nav_preface: "序文",
+  nav_light: "光の癒し",
+  nav_part1: "第1部 · Soul Free System",
+  nav_ideology: "理念",
+  nav_goals: "目標",
+  nav_action: "実践のアイデア",
+  nav_why: "開発すべき理由",
+  nav_motivation: "開発の動機",
+  nav_study: "Study Group 参加資格",
+  nav_topics: "分かち合うテーマ",
+  nav_counsel: "相談の原則",
+  nav_isearch: "I-Search Program",
+  nav_thought: "思考実験の活用",
+  nav_research: "研究課題と探究",
+  nav_devices: "機器",
+  nav_journal: "日誌",
+  nav_method: "癒しの方法と根本原理",
+  nav_first: "the First System",
+  nav_second: "the Second System",
+  nav_third: "the Third System",
+  nav_master: "the Master Chamber",
+  nav_making: "Master Chamber の作り方",
+  nav_superball: "the Super Ball",
+  nav_proof: "科学的な証明",
+  nav_sequence: "基本的な進行手順",
+  nav_twogoals: "二つの目標",
+  nav_buddha: "Buddha System",
+  nav_part2: "第2部 · ある家族の歴史",
+  nav_family: "ある家族の歴史",
+  nav_poem: "霊性の進化（詩）",
+  nav_friend: "友からの言葉",
+  nav_author: "著者紹介",
+  nav_book: "書誌情報",
+
+  pre_h2: "序文",
+  pre_h2_en: "Preface",
+  pre_p1: "生命の存在は、もともと透明な光である。光は霊的であると同時に、物理的な存在として見える。目に見える光は物理的な存在であり、目に見えない光のエネルギー場は霊的な存在であろう。この透明な光が個性を帯び、固有の光として限定されていく。ふたたび透明な光へ戻ることが、本来の私へ戻ることである。さまざまな色の光が持つ、目に見えない健やかなエネルギー場が働く物理的な空間を〈Soul Free System〉と呼んだ。",
+  pre_p2: "このような霊的な空間を造ることは、今の技術では容易ではないだろう。人のオーラなどを撮る映像技術は可能だが、魂を撮る技術はまだ不十分だと言われている。しかし科学技術は日ごとに目覚ましい速さで進歩している。この問題も遠からず解決されるものと期待している。",
+  pre_p3: "青少年をはじめ、多くの人がうつ病、自殺衝動、憑依、精神疾患などで苦しんでいる。僧侶、牧師、神父、巫女、祓い師などがその仕事をしているが、その結果をきちんと証明できてはいない。この仕事を科学的に進めようと思う。関心を持つ人たちがこのアイデアを研究し発展させ、〈Soul Free System〉が完成して霊的な傷が癒やされうるなら、これに勝る喜びはない。",
+  pre_p4: "この〈System〉を用いて、多くの人、とりわけ青少年がうつ病、自殺衝動、精神疾患、憑依などから抜け出せるようになるだろう。さらに、長い修行を経ずとも、〈Buddha System〉によってブッダの悟りの道が開かれる日も来るだろう。",
+  pre_def_t: "二つのメカニズム",
+  pre_def1_t: "〈Soul Free System〉",
+  pre_def1_d: "心理的・精神的・霊的な癒しを行うメカニズムである。",
+  pre_def2_t: "〈Buddha System〉",
+  pre_def2_d: "悟りに至るメカニズムである。",
+  pre_p5: "著者が求める〈Soul Free System〉の最終的な目的地は、個人的な努力によって仏になることではなく、霊的なシステムがブッダの悟りの道を開く〈Buddha System〉である。私たち人間の進化が、すべての人が仏になることで終わると仮定するなら、この「システム」はその期間を短くしてくれるかもしれない。",
+  pre_p6: "この本は、霊性についての物理的な手がかりを与える〈研究報告書〉として読んでいただきたい。英語圏をはじめ、誰かがこの研究を続けてくれることを願っている。最後に、この〈Soul Free System〉に関心を持ち、開発の直接の動機となった著者の家族の歴史を添える。",
+  pre_sig: "— 著者の〈序文〉より",
+
+  light_h2: "光の癒し",
+  light_h2_en: "Healing of Light",
+  light_lead: "光は霊的であり、物理的な存在である。目には見えないが、さまざまな色の光が本来の働きを失わず、それぞれの光が持つエネルギー場の力で癒やす分野。",
+  light_c1_k: "透明のエネルギー場",
+  light_c1_en: "Transparent",
+  light_c1_d: "あらゆる次元を明浄に浄化する。",
+  light_c2_k: "白色のエネルギー場",
+  light_c2_en: "White",
+  light_c2_d: "霊性界の邪気を清める。",
+  light_c3_k: "金色のエネルギー場",
+  light_c3_en: "Golden",
+  light_c3_d: "生命を育て、進化させる。",
+  light_note: "三つの光は混ざると互いに干渉することがあるため、透明 → 白 → 金の順に進める。この三つのエネルギー場が流れる物理的な空間が〈Soul Free System〉である。",
+
+  part1_k: "PART 1",
+  part1_h: "Soul Free System",
+  part1_p: "研究報告書 — 見えない光の癒しの方法",
+  part1_en: "Research Report",
+
+  ideo_h2: "理念",
+  ideo_h2_en: "Ideology",
+  ideo_lead: "〈Soul Free System〉研究所は、見えない光の癒しの方法を研究する。光は霊的であり、物理的な存在である。目には見えないが、さまざまな色の光が本来の働きを失わず、それぞれの光が持つエネルギー場で癒やす方法を研究する。",
+  ideo_h3_space: "システムの空間",
+  ideo_space: [
+    "シューマン共振（7.83Hz）が常に保たれている。",
+    "霊性をアップグレードさせる空間。",
+    "霊的な変化をモニタリングする計測機器。",
+    "霊性ヒーリングセンターとして活用する。"
+  ],
+  ideo_h3_para: "新しいパラダイム",
+  ideo_para: [
+    "目標が明確で、社会に貢献する新しいパラダイム。",
+    "知的な事業であり、教育事業であり、",
+    "人を益し、人と人が出会う場（場）。"
+  ],
+  ideo_h3_design: "空間の設計",
+  ideo_k_atm_t: "雰囲気",
+  ideo_k_atm_d: "ブックカフェの趣 — 心が開く、安らかな場所。",
+  ideo_k_in_t: "内部",
+  ideo_k_in_d: "天井 — 透明な青 / 左 — 白 / 右 — 金 / 正面 — 黄色の調べ（白い蝶と青少年の絵）/ 扉側 — 紫。",
+  ideo_k_fix_t: "備品",
+  ideo_k_fix_d: "個人机、ラウンドテーブル、椅子7脚、ノートブック、プリンター、オーディオシステム、本棚、コーヒーセット、浄水器、冷蔵庫、照明など。",
+  ideo_k_doc_t: "備え",
+  ideo_k_doc_d: "事業者登録証、〈Soul Free System〉の名刺。",
+  ideo_k_op_t: "運営",
+  ideo_k_op_d: "事務所を7.83Hzのシューマン共振状態に保つ。気楽に話せるカフェの雰囲気のなかで、〈Soul Free System〉の基礎理論の整理などを行う。〈Soul Free System〉、the Master Chamber、the Super Ball の研究を仕上げる。",
+
+  goals_h2: "目標",
+  goals_h2_en: "Goals",
+  goals_items: [
+    "憑依を解き、二つの魂を自由にする。",
+    "うつ病などの心理的・精神的疾患を癒やす。",
+    "自殺率を下げる。",
+    "霊的な癒しが終わった後は、I-Search Program や心理相談の技法などで、日常の生活に戻れるよう助ける。"
+  ],
+  goals_note: "体（物質）と魂（非物質）が出会う心を物理的に浄化し、霊性を清らかにして魂を自由にする。",
+  goals_h3: "研究の問い",
+  goals_q: [
+    "悟った者たちが放つ（超）能力の源の根は何か。どこにあるのか。システム的に活用する方法は。",
+    "臨界点を越えて自発的な創発が起こるよう、選択—集中—祈祷・精進する方法は。",
+    "悟りに至る〈Buddha System〉の物理的な空間を造り出せるだろうか。",
+    "真我の境界を物理的に明らかにできるだろうか。",
+    "魂の存在、霊性のエネルギーを物理的に明らかにできるだろうか。"
+  ],
+
+  act_h2: "実践のアイデア",
+  act_h2_en: "Action Ideas",
+  act_c1_t: "〈Soul Free System〉",
+  act_c1_d: "〈目に見えない〉1st（透明）Chamber、2nd（白）Chamber、3rd（金）Chamber のそれぞれに流れるエネルギーで、霊性を清らかにし魂が自由になるようにする装置のある空間。",
+  act_c2_t: "the Master Chamber",
+  act_c2_d: "1st・2nd・3rd のエネルギーが物理的に統合して働く実際の空間。the Master が遠隔の癒しを成し遂げる（仮想の）空間であり、このなかで癒しが行われる。",
+  act_c3_t: "the Super Ball",
+  act_c3_d: "霊的な癒しを仕上げる、現実的で力強いシステム。",
+  act_c4_t: "運を開き、願いを発つ",
+  act_c4_d: "願いをかなえる祈りの方法。",
+  act_p1: "〈Soul Free System〉は、〈目に見えない〉透明〜白〜金の物理的な働きの力で癒やす。祈りや発願、祈禱は補助として用いることができる。",
+  act_h3_energy: "三つのエネルギー場の持ち場",
+  act_energy: [
+    "〈金色のエネルギー場〉は、現実界（三次元）の願いを成し遂げる力として働く。",
+    "〈白色のエネルギー場〉は、霊性界（四次元）の邪気と濁った気を清める。",
+    "〈透明のエネルギー場〉は、次元のあらゆる気を明浄に浄化する働きをする。"
+  ],
+  act_tip: "透明のエネルギー場が、白や金のエネルギー場をつくるよりも難しいなら、まず白と金のエネルギー場で霊性界と現実界の癒しを試してみることもできるだろう。",
+
+  why_h2: "Soul Free System を開発すべき理由",
+  why_h2_en: "Reasons to Develop It",
+  why_items: [
+    "相談者に霊的な危険がなく、誰でも癒やされることが可能である。",
+    "相談者の霊的な癒しの能力に関わりなく癒やされることが可能である。",
+    "相談者が受けかねない霊的な損傷がまったくない — 機械的・物理的に癒やす過程であるから。",
+    "来談者に心理的な負担なく進めることができる。",
+    "来談者の霊的な状態によっては上がってくるかもしれない濁った魂の根まで癒やすことが可能である。",
+    "来談者が意識しないうちに癒やされていく余裕がある。",
+    "来談者の経済的な負担が少ない（ない）。"
+  ],
+  why_note: "相談室のなかにシューマン共振の7.83Hzの周波数が流れるようにする。適切な範囲のなかで機能別の癒しの chamber を用い、純一に癒やされるようにする。",
+  why_ref: "〈参考〉精神的に健やかな人の脳のエネルギー場を複写・転写して癒やすこともできるだろう。",
+
+  mot_h2: "Soul Free System を開発するに至った動機",
+  mot_h2_en: "Motivation",
+  mot_q: "霊的な癒しの力を持つ者たちよ。なぜこの力を高く売るのか。個人的な発明品でも所有物でもないのに…",
+  mot_p1: "個人的に間近で体験する機会があった。とりわけ、幼いころに霊的な深い傷を一度負うと、一生苦しむ姿を見てきた。",
+  mot_p2: "個人的な力ではなく〈システム的に解決〉し、合理的・科学的に解かなければならないという使命感を持つようになった。",
+
+  study_h2: "Study Group 参加資格",
+  study_h2_en: "Eligibility",
+  study_lead: "霊性界の存在（魂）も一つの生命と考え、憑依した生命と憑依された生命、二つの生命に深い憐れみと愛情を感じられる人。",
+  study_items: [
+    "霊的な（癒しの）体験のある人。",
+    "この System の開発に使命感を感じ、金儲けとは考えないでいられる人。",
+    "一般の人々がこの System を合理的・科学的に理解し受け入れられるまで、ともに努められる人。",
+    "信仰者であっても、自分の信じる宗教に閉じこもらず開かれた人。",
+    "集合知によって〈How To〉を引き出すことに共感する人。",
+    "自分の貢献を経済的に主張しないでいられる人。",
+    "すべての過程を個人のものではなく Group の成果として認められる人。",
+    "〈Soul Free System〉を誰でも使えるよう公開（open source）することに異議のない人。"
+  ],
+  study_note: "Study Group はまず3人で始め、5人に増やし、7人を完成と見る。Band やブログ、ブロックチェーン・AI なども活用する。",
+
+  topics_h2: "分かち合うテーマ",
+  topics_h2_en: "Topics We Share",
+  topics_lead: "〈Soul Free System〉について話すとき、相手と分かち合うテーマ。",
+  topics_items: [
+    "ご自身に霊的な（癒しの）体験があるか。",
+    "霊格の高い人が霊的な力で他の人の魂に変化を起こせると考えるか。",
+    "そうならば、そのような霊的な変化を科学的・合理的に証明できると考えるか。",
+    "霊性の道を正しく開き、魂がきちんと天上へ還ったかを確かめる方法には、どのようなものがあると考えるか。",
+    "僧侶・牧師・神父・巫女・祓い師などの霊的な癒しがきちんと行われたかを知る必要があると考えるが、これに同意するか。"
+  ],
+
+  coun_h2: "〈Soul Free System〉相談の原則",
+  coun_h2_en: "Counseling Principles",
+  coun_lead: "〈Soul Free System〉の体験事例のための相談である。",
+  coun_items: [
+    "訪ねてくる縁だけを癒やす。",
+    "前向きな反応があるときだけ行う。",
+    "ともに努めなければ中止する。",
+    "一般の心理相談を原則とする。",
+    "問題が見つかれば解決しながら続ける。",
+    "否定的なメッセージが強く、重く、耐えがたく感じられれば中止する。",
+    "経済的な負担は相手に合わせ、できるだけ負担が少なくなるように進める。"
+  ],
+
+  is_h2: "I-Search Program",
+  is_lead: "この過程で再発を防ぐ。",
+  is_items: [
+    "〈Soul Free System〉で癒やされた後、私が私になるための仕上げの過程。",
+    "〈心理相談の療法 + 聖賢たちの教えなど〉で編成する。",
+    "the Super Ball の技法を用いることもできる。",
+    "できるなら、心の学びを通して真我—悟りの境界を探究できるよう助ける。"
+  ],
+  is_note: "嫌い、恐れるもの — 否定が強く無意識に働いていることを理解し、この恐れを感謝と愛でほどいて手放せるようにする。さまざまな相談技法を用いることができる。",
+
+  th_h2: "思考実験（thought experiment）の活用",
+  th_h2_en: "Thought Experiments",
+  th_p1: "〈Soul Free System〉は物理的な空間を造って実験することはできないが、想像の空間のなかで Incubation Chamber、White Chamber、Gold Chamber、the Powerful Master Chamber、the Super Ball などが働くようにする思考実験を通して、現実での変化を観察する。",
+  th_p2: "祈りやマインドマップも、思考実験の活用と見ることができる。",
+
+  res_h2: "研究課題と探究する内容",
+  res_h2_en: "Research Topics",
+  res_h3_1: "研究課題",
+  res_items: [
+    "私たちの目に光として現れる前の、物理的・化学的な段階は何か。",
+    "光が魂に及ぼす影響。",
+    "憑依の解消、怨みの解消、魂の済度。",
+    "うつ病・自殺衝動の解消。",
+    "霊的な質量を高め、魂の格をアップグレードする。",
+    "霊的・心理的な葛藤の解消、霊的な傷の癒しと治療。",
+    "思考実験による仮想空間を活用した遠隔の癒しと治療。"
+  ],
+  res_h3_2: "探究する内容",
+  res_explore: [
+    "色ごとにエネルギー場、あるいは量子場が別にあるのか。",
+    "光の見えない透明・白・金のエネルギー場で、非精神状態を癒やすことができるか。",
+    "私たちの目に光や色として現れる前の、物理的・化学的な段階は。",
+    "人間界（現実界：物質界）と霊性界（次元界：非物質界）が出会う境界への物理的な接近は可能か。",
+    "可視の（色の）光から、不可視の…量子力学的な…波動的な…接近は可能か — 透明・白・金の量子力学的（波動的）な解釈は。",
+    "量子場で霊性の変化を起こすことができるか。",
+    "あらゆる色や光は、それぞれ独特で完全に差別化された特性を持つオーラ（エネルギー場）を持っているのか。",
+    "透明・白・金などさまざまな色の量子場は、混ざると互いに衝突する可能性があるのか。",
+    "悟りの座を、物理的には量子真空の座と言えるだろうか。",
+    "悟りの境界を物理的に接近・究明できるだろうか。",
+    "シューマン共振のヒントを生かし、シューマン共振の場よりもはるかに優れた場の流れを造って〈Soul Free System〉を完成できるだろう。",
+    "健やかなエピジェネティクス（環境）を造ること — 整えること。",
+    "〈Soul Free System〉をブロックチェーン化する。"
+  ],
+
+  dev_h2: "機器",
+  dev_h2_en: "Devices",
+  dev_h3_1: "最先端科学によって開発されるべき機器",
+  dev_items: [
+    "色ごとの光のエネルギー場の測定器の開発。",
+    "さまざまな色のエネルギー場を放つ機器 — 目に見えない透明・白・金の光線発生器。",
+    "霊性の開発機器。",
+    "霊格の変化の測定器。",
+    "7.83Hz シューマン共振発生器。",
+    "物質と非物質を分かつ接続点の物理的な計測方法。",
+    "悟りの状態を物理的に測定できる機器。"
+  ],
+  dev_h3_2: "すでに開発されている関連の機械装置",
+  dev_src: "〈カン・ギルジョン教授のユーチューブ量子医学の講義〉より引用",
+  dev_list: [
+    "生体電気・生体電磁場の測定器",
+    "キルリアンの写真機",
+    "日本・東北大学の「生物フォトン（光子）」測定装置",
+    "オーラ撮影 — 米国 Inneractive Enterprises 社の Aura Video Station",
+    "米国 Progen 社の Win Aura 機器",
+    "レイン — 超量子発生装置",
+    "ロシア・コンスタンチン・コロトコフの GDV（gas discharge visualization）— エネルギー場の撮影装置、ガス放電の可視化装置、オーラ測定",
+    "ティラーの HRD — 人の心を収められる特別な電子装置",
+    "意図の保存装置 — 心を保存する電子チップ（心 → 気 → 電子あるいは光子）",
+    "アルゴンプラズマ — 低温プラズマ発生装置",
+    "バイオフィードバック — 瞑想状態（アルファ波）やシータ波の状態に至るとピッと音を出す電子装置",
+    "心の鏡（mind mirror）",
+    "電子の耳（Electronic Ear）",
+    "水滴レーザープラズマ — 水の気化術を虫歯の治療に用いる",
+    "ハートマス研究所 — 「人の感情」を測る装置",
+    "マインドスイッチ（Mind Switch）— 心を送る機械",
+    "ニューロフォン（Neurophone）— 皮膚で聴く装置",
+    "PIP（Polycontrast Interference Photography）— 魂を撮ることができる装置、多層対照干渉写真術、ストレス診断",
+    "複合の対照干渉を撮ることのできる装置",
+    "位相オーラメーター（Phase aurameter）",
+    "共鳴エネルギー場の映像術",
+    "ハントのオーラメーター",
+    "EIS — 電子てんかんスキャン装置",
+    "BICOM（Biological COM-PUTER）",
+    "Quantum Magnetic Resonance Analyzer",
+    "AlphaStim — 微小電流治療器",
+    "CES — 不安・うつ・不眠（脳電気刺激療法）",
+    "SCENAR — 自己調整エネルギー神経フィードバック装置",
+    "HRV（Heart Rate Viability）— ストレス診断",
+    "HRV ツール — ユビオ脈波",
+    "毛髪ミネラル検査（Hair Mineral Analysis）",
+    "ペンデュラム — 振り子",
+    "VIBE machine — Biocharger、PAPIMI、PEMP",
+    "Rafe machine — プラズマ波発生装置 + 周波数発生装置",
+    "Priore machine",
+    "Biotron — ロシアのジャンカンジェン",
+    "REG（random event generator）— 乱数発生器",
+    "ASCID — 意識の変性状態を誘導する装置（1970年代初めにヒューストンの修練教官が考案、副作用により中止）"
+  ],
+
+  jn_h2: "日誌",
+  jn_h2_en: "The Journal",
+  jn_h3_1: "日誌の内容",
+  jn_items: ["毎日の日課", "訪問者", "時間", "会話の内容", "環境", "交感", "結論", "交信", "アンケート"],
+  jn_h3_2: "日誌を書いて整理する",
+  jn_p1: "毎日 → 週 → 月 → 四半期 → 年 の単位で書く。",
+  jn_h3_3: "日誌を整理して本にまとめる",
+  jn_p2: "1年 → 3年 → 7年 → 10年 → 15年。",
+
+  me_h2: "癒しの方法と根本原理",
+  me_h2_en: "Method and Principle",
+  me_h3_1: "癒しの方法",
+  me_items: [
+    "1st System — Individual Solution。個人を癒やす方法。",
+    "2nd System — 憑依の解消 Solution。",
+    "3rd System — the Master Solution。",
+    "the Master Chamber — the Master の思考実験による遠隔の癒しも可能である。",
+    "the Super Ball — the Master の遠隔の癒し。"
+  ],
+  me_h3_2: "根本原理",
+  me_p1: "〈目に見えない〉透明・白・金の、色ごとの光のエネルギー場を一定の空間に流し、魂と霊性を浄化して癒やそうとする。",
+  me_items2: [
+    "〈Soul Free System〉は、見えない〈光の癒しの方法〉である。",
+    "〈Soul Free System〉は、目に見えない色ごとのエネルギー場（透明・白・金）の働きで癒やすメカニズムである。",
+    "魂を浄化し、アップグレードする。",
+    "魂と霊性のオーラの色の変化を撮影して証明する — PIP 写真術およびオーラ写真を活用。",
+    "互いに干渉することがあるため、透明 → 白 → 金 の順に進める。"
+  ],
+
+  f_h2: "the First System",
+  f_sub: "Individual Solution",
+  f_p1: "一定の場所で個人を癒やす方法。障害の消滅 → 問題の解決 → 癒しと治療。",
+  f_c1_t: "Incubation Chamber",
+  f_c1_l: "透明のエネルギー場",
+  f_c1: ["明浄に浄化する。", "現実界と霊性界を浄化する。", "清浄なエネルギー場 — 体と霊性を清らかに。"],
+  f_c2_t: "White Chamber",
+  f_c2_l: "白色のエネルギー場",
+  f_c2: ["邪気と濁った気を清める。", "霊性界を清める。", "霊的な障害を取り除く。"],
+  f_c3_t: "Gold Chamber",
+  f_c3_l: "金色のエネルギー場",
+  f_c3: ["現実界を癒やし治療する。", "正常な機能の回復 → 問題の解決。"],
+  f_extra: "黄色（黄緑）は目標の達成、紫は防御の壁。",
+  f_h3: "三つのエネルギー場の働き",
+  f_p_gold: "〈金色のエネルギー場〉は、来談者の問題を解き、癒やし治療させ、自ら浄化する力を育てて霊的な質量を高め、霊格をアップグレードするエネルギー場である。",
+  f_p_white: "〈白色のエネルギー場〉は、霊性界の邪気と濁った気を清め、現実界の癒しの働きに加わり、魂の霊格をアップグレードするエネルギー場である。",
+  f_p_trans: "〈透明のエネルギー場〉は、現実界と霊性界の邪気と濁った気をあまねく明浄に浄化し、すべての障害を浄めるエネルギー場である。",
+  f_sky: "Incubation Chamber は天の気を、White Chamber は地の気を、Gold Chamber は人の気を育てる。",
+  f_h3_tool: "遠隔の癒しの道具",
+  f_ball: "Gold Ball — 金色のエネルギー場を球の形に想像する。遠隔の癒しのとき、Master が一定の身体の部位を癒やすのに用いることができる。",
+  f_band: "Gold Band — 金色のエネルギー場を帯の形に想像する。同じ目的に用いることができる。",
+
+  s_h2: "the Second System",
+  s_sub: "憑依の解消 Solution",
+  s_p1: "一定の場所で憑依を解き、二つの魂を自由にする。科学的な証明が必要である。",
+  s_h3_flow: "シャワーの持ち場",
+  s_f1: "透明 Shower — 来談者（憑依された人）",
+  s_f2: "白色 Shower — 憑依した魂",
+  s_f3: "金色 Shower — 憑依された魂",
+  s_def: "憑依とは、体を持つ存在と持たない存在のあいだの領域争いであり、霊的な絡まりである。",
+  s_aim: "2nd System で邪気の根本の根まで浄化し、葛藤の根本を解き、二つの魂を分けて癒やす。",
+  s_h3_view: "癒しの過程を見る",
+  s_p2: "憑依された人の身体のエネルギー場をスキャンすると、二つの霊的なエネルギーが見えるだろう。",
+  s_p3: "透明な光（健やかなエネルギー場）を投射し変化させると — 憑依した魂（白色のエネルギー場の投射）は霊性界へ抜け出し、憑依された魂（金色のエネルギー場の投射）だけが自分の肉体に残ったのが見えるだろう。",
+
+  t_h2: "the Third System",
+  t_sub: "Master Solution",
+  t_p1: "一定の場所で、うつ病や自殺衝動などを解消する。邪気と濁った気が消滅（fade out）し、明浄に浄化されて霊性が清らかに明るくなる。",
+  t_h3_view: "癒しの過程を見る",
+  t_p2: "オーラの色を撮影すると — 黒みがかった赤の系統の魂の色が、白と黄の、清らかで穏やかな色の系統の明るい色に変わる。",
+  t_p3: "この方法は体を癒やすのにも活用できる。",
+
+  mc_h2: "the Master Chamber",
+  mc_sub: "the Master の思考実験による遠隔の癒しも可能である",
+  mc_h3: "統合 Master Chamber",
+  mc_f1: "金色 Shower",
+  mc_f2: "白色 Shower",
+  mc_f3: "透明 Shower",
+  mc_real: "現実界用の Master Chamber — 金色のシャワー → 白のシャワー → 透明のシャワー。",
+  mc_spirit: "霊性界用の Master Chamber — 白のシャワー → 透明のシャワー。",
+  mc_p2: "the Master の念力で、祈りで、遠隔の癒しも可能である。場所を問わず、相手（来談者）をその場にそのまま置いたままで癒やす。",
+
+  mk_h2: "the Master Chamber の作り方",
+  mk_sub: "思考実験を活用した仮想の空間",
+  mk_p1: "体の fade-out… 考えの fade-out…（からりと空のただ中で… 清らかで明るく透明な… 真我・真理のうちで）",
+  mk_ops: [
+    "Incubation Chamber の働き — 〈透明〉のエネルギーで明浄に浄化される。",
+    "White Chamber の働き — 〈白〉のエネルギーで濁った気を清める。",
+    "Gold Chamber の働き — 〈金〉のエネルギーで健やかに癒やされる。"
+  ],
+  mk_p2: "明浄に浄化され… 濁った気を清め… 金色のエネルギー場のなかで健やかに癒やされる。",
+  mk_wish: "〈願いを…〉〈志を…〉〈夢を…〉 — 願いを円満に成し遂げ、障害を消す System-Maker、System-Master。",
+  mk_note: "Gold Ball と Gold Band も、このなかで想像して遠隔の癒しに用いることができる。",
+
+  sb_h2: "the Master の遠隔の癒し",
+  sb_sub: "the Super Ball",
+  sb_p1: "the Super Ball — 透明・白・金の三つの色が一つになって巡りながら、強烈に、滑らかに来談者へ届き、仕上げる力を持つ。Gold Ball と Gold Band も遠隔の癒しに活用できる。",
+  sb_f1: "1st System",
+  sb_f2: "2nd System",
+  sb_f3: "3rd System",
+  sb_p2: "〈the Super Ball〉は、透明〜白〜金のシャワーの力だけでは癒しが円満に、滑らかに、穏やかに成し遂げられないときに、力強く進める。",
+  sb_p3: "縁ある者たちの霊性を清らかにし、魂を自由にし、矛盾を破って癒しと治療を成し遂げさせる。",
+
+  pr_h2: "科学的で合理的な接近 — 証明すること",
+  pr_h2_en: "A Scientific Proof",
+  pr_p1: "霊的な存在の変化の過程を撮影する。（キルリアン写真・PIP 写真など）",
+  pr_f1: "透明のエネルギー — 黒みがかった赤",
+  pr_f2: "白色のエネルギー — 二つの存在の色の変化",
+  pr_f3: "金色のエネルギー — 明るい色に変化",
+  pr_f4: "霊性界へ Out — 明るい色に変化！",
+  pr_h3: "the Second System の説き明かし",
+  pr_p2: "憑依された人の身体のエネルギー場をスキャンすると、二つのエネルギー場（魂）が現れる。ここに透明なエネルギー場を投射すると、色が明るく変わり、憑依した魂と憑依された魂に分かれる。",
+  pr_p3: "憑依した魂に白色のエネルギーを投射してアップグレードさせ、霊性界へ行かせる。残った体のもとの持ち主である憑依された魂には金色のエネルギーを投射して霊格をアップグレードさせ、日常の生活ができるようにする。",
+  pr_p4: "憑依とは、体を持たない魂が、体を持つ存在の体に入って主人のふりをしようとする領域争いであり、霊的な絡まりである。〈Soul Free System〉はこの絡まりをほどき、それぞれを自分の場所へ帰す。",
+  pr_p5: "ふだんでも、〈透明 + 白 + 金〉のエネルギー場が流れる the Master Chamber のなかにいれば、霊性は清らかで明るくなり、心は安らかな状態になるだろう。",
+  pr_p6: "ブロックチェーン技術は、人々が互いに信じ合うほかない信頼を生み出した。この〈Soul Free System〉は、機械的に、物理的に、そしてシステム的に、霊的な傷が癒やされずにはいられないように仕上げていくだろう。",
+  pr_p7: "〈Soul Free System〉は〈霊性を清らかにし魂を自由にする基礎理論〉であり、the Powerful Master Chamber は〈霊的な癒しを行う場〉、the Super Ball は〈霊的な癒しを速やかに仕上げる場〉であり、the Master が遠隔で癒やすことのできるメカニズムである。",
+  pr_warn: "この癒しの目的とは異なり、濁ったエネルギー場が人体に悪い影響を及ぼすこともあるだろう。慎重に近づかねばならない。〈Soul Free System〉は目に見えない霊的な次元の仕事であるが、科学的・合理的に誰にでも説明できるようになるまで研究開発されねばならない。",
+
+  sq_h2: "基本的な進行手順",
+  sq_h2_en: "Basic Sequence",
+  sq_note: "時間はさらに研究し、個人差に応じて変え、整える。",
+  sq_s1_t: "進行の前",
+  sq_s1_d: "来談者と相談の日誌を記録する。来談者の霊的な状態を写真に撮る。（二つ以上の霊的な存在が写るか、黒みがかった赤の色調の霊性が写る。）",
+  sq_s2_t: "第1段階",
+  sq_s2_d: "シューマン共振でシステムを動かす。（5分）来談者の心が安らかになるようにする。",
+  sq_s3_t: "第2段階",
+  sq_s3_d: "Incubation Chamber on（10分） → White Chamber on（10分） → Gold Chamber on（10分）。順にシステムを動かす。（来談者の霊性は穏やかに変わっていくだろう。）",
+  sq_s4_t: "進行の後",
+  sq_s4_d: "来談者の霊的な状態をふたたび写真に撮って点検する。（一つの霊的な存在が写るか、明るい色調の霊性が写る。）",
+  sq_s5_t: "後続の措置",
+  sq_s5_d: "来談者と I-Search Program を行い、心を浄化する相談などで、根本の原因を自ら癒やす過程を続ける。",
+  sq_case1: "事例1 — 叔母の霊的な済度の過程。（猫 → キリギリス → ヒバリの声へと変化）",
+  sq_case2: "事例2 — 幼い来談者の相談の過程。（幼稚園のころから小学5年まで）絵が黒みがかった赤の色調から、白・黄・青・緑・桃色の色調へと変わる。",
+
+  tg_h2: "この System の二つの目標",
+  tg_h2_en: "Two Goals",
+  tg_items: [
+    "I. 霊的な癒しのできる〈Soul Free System〉を完成する。",
+    "II. 清らかで明るく透明なエネルギー場の力で、誰でも悟りに至れる〈Buddha System〉を完成する。"
+  ],
+  tg_p1: "〈Buddha System〉は、〈Soul Free System〉の Incubation Chamber の機能をさらに強めれば可能になるだろう。",
+
+  bd_h2: "Buddha System",
+  bd_h2_en: "Buddha System",
+  bd_lead: "清らかで明るく透明なエネルギー場の力をシステム化し、誰もがその力で悟りに至れるようにする。〈Buddha System〉につなぎ、透明なエネルギー場の力で悟りの境界に入らせる。",
+  bd_p1: "悟りを成し遂げようとする健やかな人に — （System 空間）のなかで",
+  bd_c1_t: "Gold Chamber",
+  bd_c1_d: "金色のエネルギー場で生命を育てる〈畑〉。",
+  bd_c2_t: "White Chamber",
+  bd_c2_d: "白色のエネルギー場で空（くう）なる純粋な〈エネルギー場〉。",
+  bd_c3_t: "Incubation Chamber",
+  bd_c3_d: "透明なエネルギー場で、清らかで明るく透明な〈真〉に入る。",
+  bd_p2: "つらい修行を経ずとも、ブッダの悟りを体得する日も来るだろう。",
+  bd_p3: "霊性を清らかにし魂を自由にする〈Soul Free System〉と〈Buddha System〉を完成する。",
+
+  part2_k: "PART 2",
+  part2_h: "ある家族の歴史",
+  part2_p: "一つの魂の怨みの解消と、一つの家族の興亡、そして進化",
+  part2_en: "A Family History",
+
+  fam_h2: "ある家族の歴史",
+  fam_sub: "一つの魂の怨みの解消と、一つの家族の興亡、そして進化",
+  fam_h3_a: "幸せな家族",
+  fam_a1: "夫婦の仲は睦まじく、三人の息子と末の娘がいた。長男と次男は年子で、三男と末娘は三、四歳の隔たりがあった。父は事業を営み、暮らしに困らないほどに稼いだ。母は夫だけを見つめ、家族を世話して生きた。",
+  fam_a2: "人と同じく朝鮮戦争などを経て避難の暮らしもした。苦労はしたが、飢えることや家族が死ぬことはなかった。難なく峠を越え、ソウルに落ち着くことができた。",
+  fam_a3: "長男は最高の名門だったK中学に、次男は私立の名門B中学に、三男は公立の名門S中学に入った。末娘は私立の名門J中学に入学した。子どもたちはみなよく学び、自慢の種だった。",
+  fam_a4: "三男がS中学に入学した日、父は飲めない酒を一杯あおった。学者風の穏やかな両班が門を蹴破って入ってきて、「わが息子たちは最高だ」と声を張り上げた。このときがこの家の最盛期だったのだろう。",
+  fam_a5: "その後、父の営む事業場が火事になった。信用で事業を回しながら借金に追われた。事業は手に負えないほどに難しくなっていった。",
+
+  fam_h3_b: "次男の逸脱",
+  fam_b1: "次男は高校に入学すると、学校へ行かなくなった。この家に暗雲が立ちこめ始めた。「アインシュタインが相対性理論を見つけたなら、私にもできる」「エジソンが電気を発明したなら、私にもできる」と意地を張り、学校へ行かず自分の部屋に閉じこもり始めた。暮らしの苦しい時代に、一度もみっともない姿を見せずに育てた息子の行いが、両親には理解できなかった。長男は同じ年ごろとしてある程度理解し、しばらく次男と両親のあいだの橋渡しをした。時が経つにつれ、次男の逸脱は次第に深くなった。暴力はなかったが、心根が少しずつ荒れていった。結局、二、三年に一度の割合で精神病院を出入りするようになった。一生を生産性ゼロの暮らしに生きた。幸い、二人の娘と息子はよく育った。晩年は子どもたちが父を看取り、天寿をまっとうした。",
+
+  fam_h3_c: "三男の逸脱",
+  fam_c1: "よい中学に入り、大学も無事に出た。仲間とつきあううちに酒に溺れ始めた。父の事業を手伝うと出ては、事業のためだと毎日酒を飲んだ。酒で病み、腹に水がたまった。入院して水を抜けば、また飲むことを繰り返した。中学生の息子が、ある日学校から帰って椅子に座ったまま死んでいる父を見つけた。葬儀を営み、どこかの寺の裏山にまいた。",
+
+  fam_h3_d: "末娘の不運",
+  fam_d1: "三人の息子と一人の娘の末として生まれ、愛らしさをひとり占めにして育った。体は少し弱かったが、中学高校をよく通い、大学も無事に終えた。しだいに目と耳が暗くなり始めた。当時名の知れた眼科や、米第8軍の軍医にまで診てもらったが、原因は分からなかった。米軍医のすすめで、悪くなる前に点字を学んだ。その後、通っていた教会でとんでもない男に出会って妊娠し、中途半端に結婚もした。男の暴力に耐えかね、慰謝料を払って離婚した。憑依に苦しみ、長兄が取り計らった僧侶の助けで抜け出した。残りの人生を息子とともに過ごした。",
+
+  fam_h3_e: "長男の献身",
+  fam_e1: "長男は幼いころからよく学んだ。いつも一番で優等賞を取り、級長を務めた。弟妹をよく世話し、家のことも黙って取りしきった。両親は長子をよく授かったと、いつも誇りに思っていた。幼いころは体が弱かったが、中学に通ううちに丈夫になった。弟妹の世話をしながらも学びを好んだ。聡明で正しい生徒だった。中学高校のころは登山などで友人と楽しい時を過ごし、大学のころは託児所で幼い子たちと過ごすなど、活発に動いた。",
+  fam_e2: "次男が学校へ行かなくなり、家の空気が悪くなった。それまではとても明るく、周りから褒められて育った。弟妹が曲がっていくにつれ、両親と弟妹のあいだを取りもった。性格は重くなり、真剣な姿ばかりになった。米国留学を夢み、兵役を経て留学試験も通った。留学の準備をほとんど終えていたが、父の事業場の火事で夢を閉じた。軍隊でも金をくれというのに応じず、工兵隊でシャベルをとって土を掘る苦労を買って出た。後半はカチューサとして米軍と暮らし、司令官の表彰や特別進級に輝いた。",
+  fam_e3: "大学を卒業すると公務員として生きた。WHO の基金で、オランダのデルフト工科大学で衛生工学の MBA を終えた。日本などを往来し、大統領表彰を受けるなど、よく伸びた公務員だった。だが父は長く事業を営むうち、火事などによる借金がしだいに増えた。家族が路頭に迷うのを見るわけにはいかないと考えた。先の明るい公務員の生活を捨て、辞表を出した。",
+  fam_e4: "夜明け前から夜遅くまで、日曜もなく二十年あまり努めた。到底返せないと思っていた借金を返していった。しだいに余裕が生まれ、両親、兄弟、自分の家も一軒ずつ整えた。金箱のそばで金を見張るような暮らしが、しだいに嫌になっていった。国の経済も軽工業から重工業へ変わり、十年先は悲観的に見え、中国への工場移転も容易ではなさそうだった。D-Day を決めて事業を整理した。心理相談室を開き、青少年を中心に相談を受けた。",
+  fam_e5: "制度のなかで行われる心理相談に限界を感じた。弟妹のように霊的な傷を負った子どもたちのための〈Soul Free System〉を開発しようと思い定めた。個人の力ではなく、科学的で合理的な方法で霊的な癒しのできるシステムを開発しようと決意した。この生に生まれた理由は最初、両親と兄弟を看るためだと考えていたが、霊的な傷から抜け出せず、あるいは自殺衝動やうつ病などに苦しむ子どもたちを癒やし治療することへと考えが変わった。僧侶や巫女など個人の力ではなく、システム的に癒やし治療する方法を見つけることがこの生の使命だと考え、その方法として〈Soul Free System〉を完成し広く伝えようと決心した。",
+
+  fam_h3_f: "葬儀の日、妹の入院",
+  fam_f1: "七年を癌に苦しんだ父が亡くなった。葬儀を営み、先祖の山へ送るその日に、末の妹が精神病でその病院に入院した。その妹を見て、長男は本当に腹が立った。「目には見えないが、どのような者がわが家をこんなに壊したのか、必ず突き止めて、許さない。」",
+
+  fam_h3_g: "怒りと決心",
+  fam_g1: "よく伸びていた公務員の生活をやめた長男は、それまで一度も怒りを表さずに過ごしていた。しかし精神病で末の妹が入院した日、決心は固まった。「目には見えないが、どのような者がわが家をこんなに壊したのか、必ず突き止めて、許さない。」",
+
+  fam_h3_h: "憑依を解く",
+  fam_h1: "入院した末の妹は、単なる心理相談では癒やされないことが分かった。妹の内にまた別の存在がいて妹を動かしているのを感じた。妹が通う教会の牧師に頼んでみたが、たいした効果はなかった。僧侶に電話で頼むと、電話を受けるなり僧侶は言った。「妹さんの内に何かが一つ座っていますね」 — 驚いた。",
+  fam_h2: "遠くの寺へ家内と三日を通って祈り、精進した。妹は憑依から解け、その後は再発せずよく過ごした。三日の祈りのうち、初日は「猫の鳴く声」を聞いた。二日目は「キリギリスの鳴く声」を聞いた。最後の日には「ヒバリが空高く舞い上がり、さえずる声」を聞いた。妹の体に憑依していた魂の霊性が和らぎ、霊性界へ向かう過程を耳で聞き、確かめることができた。ともに祈りに加わった家内は聞こえず、自分だけが聞いたのを不思議がった。僧侶は言った。「居士は天の声を聞く神通力が開いたのです。」",
+  fam_h3_i: "祓い師の読み",
+  fam_i1: "妹が憑依から解け、もとに戻った後も、「わが家をこんなに壊した存在が何者かを突き止める」という決心は変わらなかった。この問題を解くため、目の利く祓い師を探し回ってついに会った。祓い師の祈りの場で両親の写真を仏前に置き、彼の祈りに加わった。一時間ほど祈ったのち、彼は語った。",
+  fam_i2: "「四百年ほど前も、ご両親は夫婦でした。両班の家ではよく側妾を迎えたものです。この家の夫もある日、側妾を迎えました。奥方の気性が強く、嫉妬は極に達していました。夫が外出した後、奥方は下人たちにむしろ巻きにさせました。側妾はそのことで死にました。その怨みを解こうと、この生で母上の妹として生まれたのです。その後、恨みを抱えてわが家をうろつきました。母上は今も気性が強く、直接には手を出せませんでした。長男も容易に越せる相手ではありませんでした。弱い弟妹を次々に壊しました。幸い長男が天の道を開いてやったので、自分の道をよく行きました。ともあれ、よいことをされました。」 — これまでのいきさつを説明した。",
+  fam_i3: "「母には妹がいませんが」と言うと、祓い師は「いいえ、います」と一言で切り捨てた。「ああ、そうですか」と終えた。外に出て、遠くにいる大伯母に電話をかけて尋ねた。「伯母さん、私に末の伯母がいるんですか。」「いるよ。」「それならなぜ私は知らないのですか。」「あの女は早く死んだから知らないのさ。」「それならなぜ誰も話してくれなかったのですか。」「嫁に行って、ろくでもない婿が子を孕んだ腹を蹴って、子もろとも死んだのさ。何がよい知らせで話すものか。」",
+
+  fam_h3_j: "ああ、そういうことか",
+  fam_j1: "体は死んで消えても、その内にあった魂は生きている。生前の恨みをそのまま抱えていくのだな。じっと解く機会をうかがい、ふさわしい縁に出会えば、結ばれた恨みを解こうとするのだな。",
+  fam_j2: "善悪を離れ、業は蔵識 — 阿頼耶識 — に沈み、現生に縁 — 機会 — に出会えば解けることが分かった。私たちは心の学びをしなければならない。穏やかにこの生を終えて去るべきだと信じるようになった。〈Soul Free System〉を完成して広く伝え、傷ついた魂、とりわけ青少年を霊的に解き放とうと決心した。",
+
+  fam_h3_k: "無慈悲の慈悲、慈悲の無慈悲",
+  fam_k1: "長男は、弟妹たちが十ウォンも稼げないながらもこの生で飢えず、子らまで育てられるよう助けた。弟妹たちは、霊的な侵害に苦しむ姿を長男に見せ、霊性界を探究し悟るようにさせた。結果として、長男は両親と兄弟が暮らせるようにし、両親と兄弟は長男に心の学びをさせたのである。",
+  fam_k2: "無慈悲の慈悲 — このつながりに気づかされた。無慈悲が慈悲となり、苦魂が道となる原理は、ここにあると言えよう。",
+  fam_close: "死んでも魂にそのまま負われていく。",
+
+  poem_h2: "霊性の進化",
+  poem_h2_en: "Evolution of Spirituality",
+  poem_sub: "詩 — 『Soul Free System』第2部に収められた詩",
+  poem_a_d: "初日",
+  poem_a_l: "猫が荒々しく鳴きました",
+  poem_b_d: "二日目",
+  poem_b_l: "キリギリスが柔らかく草の音を立てました",
+  poem_c_d: "三日目",
+  poem_c_l: "ヒバリがさえずり空高く舞い上がりました",
+  poem_l1: "三日間、誠を尽くしました",
+  poem_l2: "幾日か後、またさえずり… 感謝の心が届きました",
+  poem_l3: "一つの網に絡まった縁の環は、美しく厳かです",
+  poem_sig: "— 〈霊性の進化〉、詩画集より",
+
+  fr_h2: "友からの言葉",
+  fr_sub: "クォン・ウクヒョン — ソウル大学校名誉教授",
+  fr_p1: "長年の友であるヒョンジョンが、霊的な世界への探求と構想をまとめた『魂を自由にする Soul Free System』を世に出すことを、喜ばしく思います。心の苦しみを抱える人々の助けとなる道を探そうと長く傾けてきた友の情熱と努力に、あたたかな励ましを送ります。",
+  fr_p2: "著者はシューマン共振のような自然の電磁気現象に関心を寄せ、光と生命、そして人間の内面のあいだにどのような関係があるのかを探究しています。その探求は、光には私たちの目に見える物理的な側面だけでなく、目に見えない霊的な力もあるだろうという考えから出発しています。",
+  fr_p3: "この本で著者は、透明な光が本来の清らかな自分へ戻るのを助け、白い光の霊的な力が内面の濁った気を清め、金色の光の霊的な力が生命力を育てうるという構想を展開します。さらに、こうした光の力が働く空間を整え、心の苦しみを和らげ、心理的・精神的・霊的な回復を助けたいとしています。これが著者の求める「Soul Free System」の趣旨だと理解しています。",
+  fr_p4: "著者は、このシステムがうつ感と深い内なる苦しみに苦しむ人々、とりわけ青少年の助けとなることを願っています。また、自らの構想を科学的・合理的に検討する方法を模索し、志を同じくする人々がこの探求を続けてくれることを望んでいます。",
+  fr_p5: "生涯を工学と科学に捧げてきた私にとって、魂と霊性の問題はなじみのある研究領域ではなく、著者の示す説明や癒しの可能性を十分に理解するには難しさがあります。ただ、あたたかな愛と関心が心の苦しみを和らげ、生きる力を取り戻す助けになるという点には深く共感します。この本の底にも、そのような助けの道を探そうとする著者の真摯な心を読み取ります。",
+  fr_p6: "これから科学技術の発展とともに人間の内面への理解がいっそう深まり、著者の構想も客観的な研究と検証を経て、人々の暮らしに役立つ実りへとつながることを期待します。",
+
+  au_h2: "著者紹介",
+  au_h2_en: "The Author",
+  au_sub: "太空 玄楨 — テゴン・ヒョンジョン",
+  au_lead: "詩人・詩画家。1943年にソウルで生まれ、土木工学を学んでソウル市に勤め、オランダのデルフト工科大学で衛生工学の修士を終えました。1976年にかばん会社を営み、1987年の夏から詩と絵を始め、1996年に季刊『海東文学』で詩壇に登場しました。1997年に〈ヒョンジョン心性開発相談センター〉を開いて青少年の相談にあたり、その経験が〈Soul Free System〉の土台となりました。",
+  au_tl: [
+    "1943 — ソウルで生まれる",
+    "1962 — 京畿高等学校 卒業",
+    "1969 — 漢陽大学校 土木工学科 卒業、ソウル市に勤務",
+    "1973 — オランダ・デルフト工科大学 衛生工学 修士",
+    "1976 — コリョかばん（高麗カバン）を営む",
+    "1987年夏 — 詩と絵を始める",
+    "1996年春 — 仁寺洞（インサドン）徳原（トグォン）ギャラリーで個展、詩画集『心のひとひらを探して』刊行",
+    "1996年秋 — 季刊『海東文学』（秋号）に詩6編で登場",
+    "1997年1月 — 〈ヒョンジョン心性開発相談センター〉を開設・運営",
+    "1997年春 — 詩集『生きて、愛して、悟って』刊行",
+    "2022年秋 — 詩画集『心のひとひらを探して Ⅱ』刊行",
+    "2023年秋 — 『Soul Free System』刊行",
+    "2024年夏 — 第4詩集『ヒョンジョンとルナの詩トーク』",
+    "2024年冬 — 第5詩集『ヒョンジョンとルナ、詩画で語らう』",
+    "2024年冬 — ソウル詩人協会「2024年 今年の詩人賞」受賞",
+    "2025年1月 — 「ヒョンジョンの絵TV」を始める",
+    "2025年春 — 第6詩集『息、そして存在』",
+    "2025年冬 — 第7詩集『心のひとひらを探して Ⅲ』"
+  ],
+  au_award: "ソウル詩人協会「2024年 今年の詩人賞」受賞",
+  au_p2: "表題とシンボルマークのデザイン — チェ・ヨンボ。",
+
+  bk_h2: "書誌情報",
+  bk_h2_en: "About the Book",
+  bk_k_author_t: "著者",
+  bk_k_author_d: "ヒョンジョン（太空 玄楨）",
+  bk_k_pub_t: "発行所",
+  bk_k_pub_d: "ハンヌリメディア（한누리미디어）",
+  bk_k_pub2_t: "発行人・デザイン",
+  bk_k_pub2_d: "キム・ヨンナン · チ・ソンスク（表題・シンボルマーク チェ・ヨンボ）",
+  bk_k_ed_t: "発行日",
+  bk_k_ed_d: "2023年11月7日 初版 · 2026年11月25日 改訂版",
+  bk_k_isbn_t: "ISBN",
+  bk_k_isbn_d: "978-89-7969-880-0 03180",
+  bk_k_price_t: "定価",
+  bk_k_price_d: "18,000ウォン",
+  bk_k_page_t: "構成",
+  bk_k_page_d: "本文 + 英文訳を収録",
+  bk_q: "生命の存在は、もともと透明な光である。光は霊的であると同時に、物理的な存在として見える。目に見える光は物理的な存在であり、目に見えない光のエネルギー場は霊的な存在であろう。この透明な光が個性を帯び、固有の光として限定されていく。ふたたび透明な光へ戻ることが、本来の私へ戻ることである。さまざまな色の光が持つ、目に見えない健やかなエネルギー場が働く物理的な空間を〈Soul Free System〉と呼んだ。",
+  bk_q_sig: "— 著者の〈序文〉より",
+
+  ft_h: "出典とご案内",
+  ft_p1: "このホームページは、詩人ヒョンジョンの著書『Soul Free System』（ハンヌリメディア、2023年初版・2026年改訂版）を紹介するために作りました。引用した文章と詩、表紙画像の著作権は著者と出版社にあります。",
+  ft_p2: "本書の研究は著者の提案であり、医学的な診断や治療に代わるものではありません。うつ病や自殺衝動でつらいときは、専門家の助けを受けてください。（韓国・自殺予防相談電話 109）",
+  ft_p3: "このホームページは、インターネットがなくても開けるよう、外部プログラムを使わず一つのファイルで作っています。",
+  ft_copy: "© 2026 ヒョンジョン. All rights reserved."
+};
+
+
+/* 中文（简体）— 典雅而自然的现代书面语 */
+window.L_ZH = {
+  doc_title: "Soul Free System — 使灵性澄明，让灵魂自由",
+  brand_sub: "使灵性澄明，让灵魂自由",
+  brand_name: "Soul Free System",
+  lang_label: "语言",
+  font_label: "字号",
+  reset: "重置",
+  reset_title: "把字号恢复为最初的大小（20px）",
+  toc_title: "目录",
+  toc_lead: "点击目录即可跳到相应位置。用上方的按钮可在 한국어、English、日本語、中文 之间切换。",
+  back_top: "回到顶部",
+
+  hero_kicker: "通往觉悟的 Buddha System · 附英文译本",
+  hero_desc: "光是灵性的存在，也是物质的存在。在透明、白色与金色三种能量场流布的空间里，洗净灵魂的创伤、使灵性澄明的〈Soul Free System〉。这里汇集了它的研究报告、一个家族的往事，以及开启觉悟之道的〈Buddha System〉。",
+  hero_meta: "2023年初版 · 2026年再版 · 한누리미디어（Hanuri Media）",
+  hero_btn_read: "从序文读起",
+  hero_btn_toc: "查看目录",
+  cover_caption: "书封",
+  symbol_caption: "封面徽记 — 三圆之形",
+
+  nav_preface: "序文",
+  nav_light: "光的疗愈",
+  nav_part1: "第一部 · Soul Free System",
+  nav_ideology: "理念",
+  nav_goals: "目标",
+  nav_action: "实践的构想",
+  nav_why: "必须开发它的理由",
+  nav_motivation: "开发的动机",
+  nav_study: "Study Group 参加资格",
+  nav_topics: "交流的话题",
+  nav_counsel: "咨询原则",
+  nav_isearch: "I-Search Program",
+  nav_thought: "思想实验的运用",
+  nav_research: "研究课题与探索",
+  nav_devices: "仪器",
+  nav_journal: "日志",
+  nav_method: "疗愈方法与根本原理",
+  nav_first: "the First System",
+  nav_second: "the Second System",
+  nav_third: "the Third System",
+  nav_master: "the Master Chamber",
+  nav_making: "Master Chamber 的营造",
+  nav_superball: "the Super Ball",
+  nav_proof: "科学的证明",
+  nav_sequence: "基本流程",
+  nav_twogoals: "两个目标",
+  nav_buddha: "Buddha System",
+  nav_part2: "第二部 · 一个家族的往事",
+  nav_family: "一个家族的往事",
+  nav_poem: "灵性的进化（诗）",
+  nav_friend: "友人的话",
+  nav_author: "作者简介",
+  nav_book: "图书信息",
+
+  pre_h2: "序文",
+  pre_h2_en: "Preface",
+  pre_p1: "生命的存在，本来是透明的光。光看起来既是灵性的，又是物质的存在。看得见的光是物质的存在，而看不见的光的能量场，应当是灵性的存在。这透明的光带上个性，被限定为各自固有的光。重新回到透明的光，就是回到本来的我。种种颜色的光所拥有的、看不见的健康能量场发生作用的物质空间，被称为〈Soul Free System〉。",
+  pre_p2: "以今日的技术，造出这样的灵性空间并不容易。拍摄人的气场等影像技术虽已可行，据说拍摄灵魂的技术仍不完善。然而科学技术正以日新月异的速度飞速发展，这个问题想必不久便会解决。",
+  pre_p3: "包括青少年在内，许多人正为忧郁症、自杀冲动、附体、精神疾病等所苦。僧人、牧师、神父、巫者、驱魔师等在做这些事，却无法对结果作出确切的证明。我想以科学的方式推进这项工作。若有感兴趣的人继续研究、发展这个构想，〈Soul Free System〉得以完成，灵性的创伤得以疗愈，那便是再好不过的事。",
+  pre_p4: "借这个〈System〉，许多人——尤其是青少年——将能够摆脱忧郁症、自杀冲动、精神疾病与附体。更进一步，不必经过长年的修行，借〈Buddha System〉开启佛陀觉悟之道的日子也会到来。",
+  pre_def_t: "两种机制",
+  pre_def1_t: "〈Soul Free System〉",
+  pre_def1_d: "进行心理、精神与灵性疗愈的机制。",
+  pre_def2_t: "〈Buddha System〉",
+  pre_def2_d: "通往觉悟的机制。",
+  pre_p5: "作者所求的〈Soul Free System〉的终点，不是凭个人的努力成佛，而是让灵性的系统开启佛陀觉悟之道的〈Buddha System〉。若假定人类的进化要待我们全都成佛才告终，这个“系统”或许能缩短那段时日。",
+  pre_p6: "请把这本书读作一份提供灵性之物质起点的〈研究报告〉。包括英语世界在内，我期待有人把这研究继续下去。最后，附上使作者关注这〈Soul Free System〉、并成为开发之直接动因的家族往事。",
+  pre_sig: "— 摘自作者的〈序文〉",
+
+  light_h2: "光的疗愈",
+  light_h2_en: "Healing of Light",
+  light_lead: "光是灵性的存在，也是物质的存在。虽然眼睛看不见，却不失各种颜色的光本有的功能，而以各自能量场的力量施以疗愈的领域。",
+  light_c1_k: "透明能量场",
+  light_c1_en: "Transparent",
+  light_c1_d: "使一切维度澄澈清净。",
+  light_c2_k: "白色能量场",
+  light_c2_en: "White",
+  light_c2_d: "清除灵性界的邪气。",
+  light_c3_k: "金色能量场",
+  light_c3_en: "Golden",
+  light_c3_d: "养育生命，使之进化。",
+  light_note: "三种光混合时会互相干涉，因此依透明 → 白色 → 金色之序进行。这三种能量场流布的物质空间，就是〈Soul Free System〉。",
+
+  part1_k: "PART 1",
+  part1_h: "Soul Free System",
+  part1_p: "研究报告 — 看不见的光的疗愈之法",
+  part1_en: "Research Report",
+
+  ideo_h2: "理念",
+  ideo_h2_en: "Ideology",
+  ideo_lead: "〈Soul Free System〉研究所研究看不见的光的疗愈之法。光是灵性的存在，也是物质的存在。虽然眼睛看不见，却不失各种颜色的光本有的功能，而研究以各自能量场疗愈的方法。",
+  ideo_h3_space: "System 的空间",
+  ideo_space: [
+    "始终维持舒曼共振（7.83Hz）。",
+    "提升灵性（Up-grade）的空间。",
+    "监测灵性变化的机械装置。",
+    "用作灵性疗愈中心。"
+  ],
+  ideo_h3_para: "新范式",
+  ideo_para: [
+    "目标清晰、贡献社会的新范式。",
+    "是知性的事业，也是教育事业，",
+    "造福于人、人与人相遇的场所（场）。"
+  ],
+  ideo_h3_design: "空间的布置",
+  ideo_k_atm_t: "气氛",
+  ideo_k_atm_d: "书吧式 — 令人心开、安适自在。",
+  ideo_k_in_t: "内部",
+  ideo_k_in_d: "天花 — 透明青 / 左侧 — 白 / 右侧 — 金 / 正面 — 黄色调（白蝶与青少年的画）/ 门侧 — 紫。",
+  ideo_k_fix_t: "器物",
+  ideo_k_fix_d: "个人书桌、圆桌、椅子七把、笔记本、打印机、音响、书架、咖啡器具、净水器、冰箱、照明等。",
+  ideo_k_doc_t: "证照",
+  ideo_k_doc_d: "营业执照、〈Soul Free System〉名片。",
+  ideo_k_op_t: "运营",
+  ideo_k_op_d: "使办公室保持在 7.83Hz 的舒曼共振状态。在可以自在交谈的咖啡馆气氛中，整理〈Soul Free System〉的基础理论等。完成〈Soul Free System〉、the Master Chamber、the Super Ball 的研究。",
+
+  goals_h2: "目标",
+  goals_h2_en: "Goals",
+  goals_items: [
+    "解除附体，使两个灵魂都得自由。",
+    "疗愈忧郁症等心理与精神疾病。",
+    "降低自杀率。",
+    "灵性疗愈结束后，以 I-Search Program、心理咨询技法等，帮助来谈者回到正常的生活。"
+  ],
+  goals_note: "把身体（物质）与灵魂（非物质）相遇的心以物理方式净化，使灵性澄明，让灵魂自由。",
+  goals_h3: "研究的追问",
+  goals_q: [
+    "觉悟者所放出的（超）能力的根源是什么？在哪里？系统性地运用的方法又是什么？",
+    "越过临界点、使自发的涌现发生，当如何选择—专注—祈祷精进？",
+    "能否造出通往觉悟的〈Buddha System〉物质空间？",
+    "能否以物理方式揭示真我的边界？",
+    "能否以物理方式揭示灵魂的存在与灵性能量？"
+  ],
+
+  act_h2: "实践的构想",
+  act_h2_en: "Action Ideas",
+  act_c1_t: "〈Soul Free System〉",
+  act_c1_d: "设有装置的空间——以〈看不见的〉1st（透明）Chamber、2nd（白色）Chamber、3rd（金色）Chamber 各自场中流动的能量，使灵性澄明、灵魂得自由。",
+  act_c2_t: "the Master Chamber",
+  act_c2_d: "1st、2nd、3rd 的能量在物理上统合作用的实际空间；是 the Master 成就远程疗愈的（虚拟）空间，疗愈在其中进行。",
+  act_c3_t: "the Super Ball",
+  act_c3_d: "把灵性疗愈收束完成的、现实而强有力的 System。",
+  act_c4_t: "开运与发愿",
+  act_c4_d: "使愿望得以实现的祈祷之法。",
+  act_p1: "〈Soul Free System〉以〈看不见的〉透明～白色～金色的物质作用之力疗愈。祈祷、发愿、祝愿可作为辅助使用。",
+  act_h3_energy: "三种能量场各司其位",
+  act_energy: [
+    "〈金色能量场〉作为成就现实界（三维）愿望的力量而起作用。",
+    "〈白色能量场〉清除灵性界（四维）的邪气与浊气。",
+    "〈透明能量场〉使各维度的一切气都澄澈净化。"
+  ],
+  act_tip: "若透明能量场比造出白色或金色能量场更难，也可以先用白色与金色能量场，试行灵性界与现实界的疗愈。",
+
+  why_h2: "为什么必须开发 Soul Free System",
+  why_h2_en: "Reasons to Develop It",
+  why_items: [
+    "对咨询者没有灵性的危险，任何人都可以被疗愈。",
+    "不论咨询者自身的灵性疗愈能力如何，都可以疗愈。",
+    "咨询者全然不会受到灵性的损伤 — 因为这是机械的、物理的疗愈过程。",
+    "可以在不带给来谈者心理负担的情况下进行。",
+    "依来谈者的灵性状态，连可能不断浮起的浊魂之根也能疗愈。",
+    "来谈者在不知不觉之间便被疗愈，从容不迫。",
+    "来谈者的经济负担很小（甚至没有）。"
+  ],
+  why_note: "使咨询室内流动着舒曼共振的 7.83Hz 频率。在适当的范围内运用各功能的疗愈 chamber，使疗愈纯一地进行。",
+  why_ref: "〈参考〉也可以复制、转写精神健康者的脑能量场来疗愈。",
+
+  mot_h2: "开发 Soul Free System 的动机",
+  mot_h2_en: "Motivation",
+  mot_q: "拥有灵性疗愈之力而使用它的人们啊！为什么把这能力卖得那样贵？它既不是个人的发明，也不是私有的物件……",
+  mot_p1: "我曾有机会近距离体验。尤其是，一个人若在幼年受过一次深重的灵性创伤，便要一生受苦——我看见了这一点。",
+  mot_p2: "于是有了这样的使命感：不能凭个人的能力，而要〈以系统解决〉，以合理而科学的方式解开。",
+
+  study_h2: "Study Group 参加资格",
+  study_h2_en: "Eligibility",
+  study_lead: "把灵性界的存在（灵魂）也看作一个生命，对附体的生命与被附体的生命这两个生命，都能感到深切悲悯与爱的人。",
+  study_items: [
+    "有灵性（疗愈）体验的人。",
+    "对这 System 的开发感到使命，能够不把它当作谋生之道的人。",
+    "能够一同努力，直到一般人可以合理而科学地理解并接受这 System 的人。",
+    "即使是信仰者，也不被自己所信宗教所困、心境开放的人。",
+    "认同以集体智慧引出〈How To〉的人。",
+    "能够不在经济上主张自己贡献的人。",
+    "能够把一切过程认作 Group 的成果而非个人成果的人。",
+    "对把〈Soul Free System〉公开（open source）使人人可用没有异议的人。"
+  ],
+  study_note: "Study Group 先以三人开始，增至五人，以七人为完成。Band、博客、区块链与 AI 等也应加以运用。",
+
+  topics_h2: "交流的话题",
+  topics_h2_en: "Topics We Share",
+  topics_lead: "谈论〈Soul Free System〉时与对方交流的话题。",
+  topics_items: [
+    "您自己有过灵性（疗愈）的体验吗？",
+    "灵格高的人能否以灵性之力，在别人的灵魂中引起变化？",
+    "若能，您认为这样的灵性变化可以被科学而合理地证明吗？",
+    "您认为有什么方法，可以正当地开启灵性之路，并确认灵魂确实回到了天上？",
+    "僧人、牧师、神父、巫者、驱魔师等的灵性疗愈是否做得妥当，我们认为应当知晓——您同意吗？"
+  ],
+
+  coun_h2: "〈Soul Free System〉的咨询原则",
+  coun_h2_en: "Counseling Principles",
+  coun_lead: "这是为〈Soul Free System〉体验个案所作的咨询。",
+  coun_items: [
+    "只疗愈寻上门来的缘分。",
+    "只在有正面反应时进行。",
+    "若不愿一同努力，便停止。",
+    "以一般心理咨询为原则。",
+    "发现问题便持续解决并推进。",
+    "若负面信息强烈、沉重、令人难以承受，便停止。",
+    "经济负担依对方情况而定，尽量使负担轻少。"
+  ],
+
+  is_h2: "I-Search Program",
+  is_lead: "以此过程防止复发。",
+  is_items: [
+    "经〈Soul Free System〉疗愈之后，使我成为我自己的收束过程。",
+    "以〈心理咨询疗法 + 圣贤的教诲等〉编成。",
+    "也可运用 the Super Ball 技法。",
+    "若有可能，帮助他透过心的修习，探索真我—觉悟的边界。"
+  ],
+  is_note: "所厌恶、所畏惧之物 — 理解否定强烈地作用于无意识，使这恐惧能以感恩与爱解开、放出。可运用多种咨询技法。",
+
+  th_h2: "思想实验（thought experiment）的运用",
+  th_h2_en: "Thought Experiments",
+  th_p1: "〈Soul Free System〉无法造出物质空间来实验，但在想象的空间里，使 Incubation Chamber、White Chamber、Gold Chamber、the Powerful Master Chamber、the Super Ball 等发生作用，透过这样的思想实验观察现实中的变化。",
+  th_p2: "祈祷与心智图（Mind Map）也可视为思想实验的运用。",
+
+  res_h2: "研究课题与探索的内容",
+  res_h2_en: "Research Topics",
+  res_h3_1: "研究课题",
+  res_items: [
+    "在我们的眼睛看到光之前，物理与化学的階段是什么？",
+    "光对灵魂的影响。",
+    "解除附体、化解怨恨、灵魂的济度。",
+    "解除忧郁与自杀冲动。",
+    "提高灵性质量，提升灵魂的格（Up-grade）。",
+    "解除灵性与心理的冲突，疗愈灵性的创伤。",
+    "运用思想实验所成虚拟空间的远程疗愈。"
+  ],
+  res_h3_2: "探索的内容",
+  res_explore: [
+    "每种颜色是否各有其能量场或量子场？",
+    "能否以光之看不见的透明、白色、金色能量场，疗愈非精神的状态？",
+    "在我们的眼睛看到光或颜色之前的物理、化学階段是什么？",
+    "能否以物理方式接近人界（现实界：物质界）与灵性界（维度界：非物质界）相遇的边界？",
+    "能否从可见的（颜色之）光，接近那不可见的……量子力学的……波动的……？ — 透明、白色、金色的量子力学（波动）解读为何？",
+    "能否以量子场引起灵性的变化？",
+    "一切颜色或色泽，是否各有独特而完全区别化的气场（能量场）？",
+    "透明、白色、金色等不同颜色的量子场混合时，是否可能互相冲突？",
+    "觉悟之座，物理上能否称为量子真空之座？",
+    "能否以物理方式接近并究明觉悟的边界？",
+    "借舒曼共振的启示，造出远比舒曼共振场更为殊胜的场的流动，便可完成〈Soul Free System〉。",
+    "造出健康的表观遗传（环境）— 加以营造。",
+    "把〈Soul Free System〉区块链化。"
+  ],
+
+  dev_h2: "仪器",
+  dev_h2_en: "Devices",
+  dev_h3_1: "须以尖端科学开发的仪器",
+  dev_items: [
+    "各色光之能量场的测定器。",
+    "放出各种颜色能量场的仪器 — 看不见的透明、白色、金色光线发生器。",
+    "灵性开发仪器。",
+    "灵格变化测定器。",
+    "7.83Hz 舒曼共振发生器。",
+    "物质与非物质接合点的物理计量方法。",
+    "能以物理方式测定觉悟状态的仪器。"
+  ],
+  dev_h3_2: "已经开发的相关机械装置",
+  dev_src: "引自〈姜吉全教授 YouTube 量子医学讲座〉",
+  dev_list: [
+    "生命电、生命电磁场测定器",
+    "基里安（Kirlian）照相机",
+    "日本东北大学的“生物光子”测定装置",
+    "气场摄影 — 美国 Inneractive Enterprises 公司的 Aura Video Station",
+    "美国 Progen 公司的 Win Aura 仪器",
+    "Lane — 超量子发生器",
+    "俄罗斯康斯坦丁·科罗特科夫的 GDV（gas discharge visualization）— 能量场摄影装置、气体放电可视化装置、气场测定",
+    "蒂勒（Tiller）的 HRD — 能盛放人心的特殊电子装置",
+    "意图储存电子装置 — 储存心念的电子芯片（心 → 气 → 电子或光子）",
+    "氩等离子体 — 低温等离子体发生器",
+    "生物反馈 — 到达冥想状态（α波）或 θ波状态时发出哔声的电子装置",
+    "心之镜（mind mirror）",
+    "电子耳（Electronic Ear）",
+    "水滴激光等离子体 — 以水的气化术治疗蛀牙",
+    "哈特玛斯研究所 — 测定“人的情感”的装置",
+    "Mind Switch — 传送心念的机器",
+    "Neurophone — 以皮肤聆听的装置",
+    "PIP（Polycontrast Interference Photography）— 可拍摄灵魂的装置，多层对照干涉摄影术，压力诊断",
+    "可拍摄复合对照干涉的装置",
+    "相位气场仪（Phase aurameter）",
+    "共振能量场影像术",
+    "Hunt 的气场仪",
+    "EIS — 电子癫痫扫描装置",
+    "BICOM（Biological COM-PUTER）",
+    "Quantum Magnetic Resonance Analyzer",
+    "AlphaStim — 微电流治疗器",
+    "CES — 焦虑、忧郁与失眠（脑电刺激疗法）",
+    "SCENAR — 自我调节能量神经反馈装置",
+    "HRV（Heart Rate Viability）— 压力诊断",
+    "HRV 工具 — Uvio 脉波",
+    "毛发矿物质检查（Hair Mineral Analysis）",
+    "摆锤 — 振动锤",
+    "VIBE machine — Biocharger、PAPIMI、PEMP",
+    "Rafe machine — 等离子波发生器 + 频率发生器",
+    "Priore machine",
+    "Biotron — 俄罗斯的 Zhan Kangzhen",
+    "REG（random event generator）— 随机数发生器",
+    "ASCID — 诱发意识变异状态的装置（1970年代初由休斯敦的修炼教官设计，因副作用而中止）"
+  ],
+
+  jn_h2: "日志",
+  jn_h2_en: "The Journal",
+  jn_h3_1: "日志的内容",
+  jn_items: ["每日作息", "来访者", "时间", "对话内容", "环境", "交感", "结论", "通信", "问卷"],
+  jn_h3_2: "写日志并整理",
+  jn_p1: "以每日 → 每周 → 每月 → 每季 → 每年为单位书写。",
+  jn_h3_3: "把日志整理成书",
+  jn_p2: "一年 → 三年 → 七年 → 十年 → 十五年。",
+
+  me_h2: "疗愈方法与根本原理",
+  me_h2_en: "Method and Principle",
+  me_h3_1: "疗愈方法",
+  me_items: [
+    "1st System — Individual Solution。疗愈个人的方法。",
+    "2nd System — 解除附体的 Solution。",
+    "3rd System — the Master Solution。",
+    "the Master Chamber — 依 the Master 的思想实验作远程疗愈亦可。",
+    "the Super Ball — the Master 的远程疗愈。"
+  ],
+  me_h3_2: "根本原理",
+  me_p1: "使〈看不见的〉透明、白色、金色各色光的能量场在一定空间中流动，以净化灵魂与灵性而疗愈。",
+  me_items2: [
+    "〈Soul Free System〉是看不见的〈光的疗愈之法〉。",
+    "〈Soul Free System〉是以看不见的各色能量场（透明、白色、金色）的作用疗愈的机制。",
+    "净化灵魂并使之 Up-grade。",
+    "以拍摄灵魂与灵性气场的颜色变化来证明 — 运用 PIP 摄影术与气场摄影。",
+    "彼此可能发生干涉，因此依透明 → 白色 → 金色之序进行。"
+  ],
+
+  f_h2: "the First System",
+  f_sub: "Individual Solution",
+  f_p1: "在一定场所疗愈个人的方法。障碍消失 → 问题解决 → 疗愈与治疗。",
+  f_c1_t: "Incubation Chamber",
+  f_c1_l: "透明能量场",
+  f_c1: ["使之澄澈净化。", "净化现实界与灵性界。", "清净能量场 — 使身体与灵性清净。"],
+  f_c2_t: "White Chamber",
+  f_c2_l: "白色能量场",
+  f_c2: ["清除邪气与浊气。", "清理灵性界。", "除去灵性的障碍。"],
+  f_c3_t: "Gold Chamber",
+  f_c3_l: "金色能量场",
+  f_c3: ["疗愈、治疗现实界。", "恢复常态功能 → 问题解决。"],
+  f_extra: "黄色（浅绿）为达成目标，紫色为防御之墙。",
+  f_h3: "三种能量场的作用",
+  f_p_gold: "〈金色能量场〉解决来谈者的问题，使之疗愈、治疗，并培养自我净化的力量，提高灵性质量，提升灵格。",
+  f_p_white: "〈白色能量场〉清除灵性界的邪气与浊气，参与现实界的疗愈作用，并提升灵魂的灵格。",
+  f_p_trans: "〈透明能量场〉使现实界与灵性界的邪气与浊气普遍澄澈净化，净化一切障碍。",
+  f_sky: "Incubation Chamber 鼓舞天之气，White Chamber 鼓舞地之气，Gold Chamber 鼓舞人之气。",
+  f_h3_tool: "远程疗愈的工具",
+  f_ball: "Gold Ball — 把金色能量场想象成球。远程疗愈时，Master 可用它疗愈身体的某一部位。",
+  f_band: "Gold Band — 把金色能量场想象成带状，用于同一目的。",
+
+  s_h2: "the Second System",
+  s_sub: "解除附体的 Solution",
+  s_p1: "在一定场所解除附体，使两个灵魂得自由。需要科学的证明。",
+  s_h3_flow: "各道 Shower 的位置",
+  s_f1: "透明 Shower — 来谈者（被附体者）",
+  s_f2: "白色 Shower — 附体的灵魂",
+  s_f3: "金色 Shower — 被附体的灵魂",
+  s_def: "附体是有身体的存在与没有身体的存在之间的领域之争，是灵性的缠结。",
+  s_aim: "以 2nd System 净化邪气的根本之根，解决冲突的根本，分离两个灵魂而疗愈。",
+  s_h3_view: "观看疗愈过程",
+  s_p2: "扫描被附体者身体的能量场，会看见两个灵性的能量。",
+  s_p3: "投射透明之光（健康的能量场）使之变化 — 附体的灵魂（白色能量场投射）退往灵性界，只有被附体的灵魂（金色能量场投射）留在自己肉身中的样子，将会显现。",
+
+  t_h2: "the Third System",
+  t_sub: "Master Solution",
+  t_p1: "在一定场所解除忧郁、自杀冲动等。邪气与浊气消失（fade out），澄澈净化，灵性变得清朗明亮。",
+  t_h3_view: "观看疗愈过程",
+  t_p2: "拍摄气场的颜色 — 暗红一系的灵魂之色，转为白与黄、清柔一系的明亮之色。",
+  t_p3: "这方法也可用于疗愈身体。",
+
+  mc_h2: "the Master Chamber",
+  mc_sub: "依 the Master 的思想实验作远程疗愈亦可",
+  mc_h3: "统合 Master Chamber",
+  mc_f1: "金色 Shower",
+  mc_f2: "白色 Shower",
+  mc_f3: "透明 Shower",
+  mc_real: "现实界用的 Master Chamber — 金色 Shower → 白色 Shower → 透明 Shower。",
+  mc_spirit: "灵性界用的 Master Chamber — 白色 Shower → 透明 Shower。",
+  mc_p2: "以 the Master 的念力、以祈祷，也可作远程疗愈。不拘场所，让对象（来谈者）留在原处，就那样疗愈。",
+
+  mk_h2: "Master Chamber 的营造",
+  mk_sub: "运用思想实验的虚拟空间",
+  mk_p1: "身体 fade-out…… 念头 fade-out……（在空荡荡的中央…… 清朗、明亮、透明…… 在真我与真理之中）",
+  mk_ops: [
+    "Incubation Chamber 作用 — 〈透明〉能量，澄澈净化。",
+    "White Chamber 作用 — 〈白色〉能量，清除浊气。",
+    "Gold Chamber 作用 — 〈金色〉能量，健康地疗愈。"
+  ],
+  mk_p2: "澄澈净化…… 清除浊气…… 在金色能量场中健康地疗愈。",
+  mk_wish: "〈愿……〉〈志……〉〈梦……〉 — 使愿望圆满成就、消除障碍的 System-Maker、System-Master。",
+  mk_note: "Gold Ball 与 Gold Band 也可在其中想象，用于远程疗愈。",
+
+  sb_h2: "the Master 的远程疗愈",
+  sb_sub: "the Super Ball",
+  sb_p1: "the Super Ball — 透明、白色、金色三色一同成团旋转，强烈而顺畅地传达到来谈者，具有收束完成之力。Gold Ball 与 Gold Band 也可用于远程疗愈。",
+  sb_f1: "1st System",
+  sb_f2: "2nd System",
+  sb_f3: "3rd System",
+  sb_p2: "〈the Super Ball〉在仅凭透明～白色～金色 Shower 之力，疗愈不能圆满、顺畅、柔和地完成时，以强大的力量推进。",
+  sb_p3: "使有缘者的灵性澄明，使灵魂自由，打破矛盾，令疗愈与治疗成功成就。",
+
+  pr_h2: "科学而合理的进路 — 加以证明",
+  pr_h2_en: "A Scientific Proof",
+  pr_p1: "拍摄灵性存在的变化过程。（基里安、PIP 照片等）",
+  pr_f1: "透明能量 — 暗红色",
+  pr_f2: "白色能量 — 两个存在的颜色变化",
+  pr_f3: "金色能量 — 转为明亮之色",
+  pr_f4: "退往灵性界 — 转为明亮之色！",
+  pr_h3: "the Second System 的解读",
+  pr_p2: "扫描被附体者身体的能量场，会出现两个能量场（灵魂）。在此投射透明能量场，颜色便明亮地变化，附体的灵魂与被附体的灵魂由此分开。",
+  pr_p3: "向附体的灵魂投射白色能量，使之 Up-grade，前往灵性界。向留在身体上的原主——被附体的灵魂——投射金色能量，提升其灵格，使之能过正常的生活。",
+  pr_p4: "附体是没有身体的灵魂进入有身体者的身体、想要充当主人的领域之争，是灵性的缠结。〈Soul Free System〉解开这缠结，使各自回到自己的位置。",
+  pr_p5: "平时若身处〈透明 + 白色 + 金色〉能量场流动的 the Master Chamber 之中，灵性也会清朗明亮，心境安适。",
+  pr_p6: "区块链技术造出了人们不得不彼此信任的信赖。这〈Soul Free System〉将以机械的、物理的、系统的方式，使灵性的创伤不得不被疗愈。",
+  pr_p7: "〈Soul Free System〉是〈使灵性澄明、让灵魂自由的基础理论〉；the Powerful Master Chamber 是〈进行灵性疗愈的场〉；the Super Ball 是〈迅速收束灵性疗愈的场〉，也是 the Master 得以远程疗愈的机制。",
+  pr_warn: "与这疗愈的目的相反，浊的能量场也可能对人体造成不良影响，必须以谨慎的态度接近。〈Soul Free System〉虽是眼睛看不见的灵性维度的工作，却必须研究开发到能以科学、合理的方式向任何人说明为止。",
+
+  sq_h2: "基本的流程",
+  sq_h2_en: "Basic Sequence",
+  sq_note: "时间将再作研究，依个人差异而变化、调整。",
+  sq_s1_t: "进行之前",
+  sq_s1_d: "记录与来谈者的咨询日志。拍摄来谈者的灵性状态。（会拍到两个以上灵性存在，或拍到暗红色调的灵性。）",
+  sq_s2_t: "第一阶段",
+  sq_s2_d: "以舒曼共振运转系统。（5分钟）使来谈者心境安适。",
+  sq_s3_t: "第二阶段",
+  sq_s3_d: "Incubation Chamber on（10分钟）→ White Chamber on（10分钟）→ Gold Chamber on（10分钟）。依次运转系统。（来谈者的灵性将柔和地变化。）",
+  sq_s4_t: "进行之后",
+  sq_s4_d: "再次拍摄来谈者的灵性状态加以检视。（会拍到一个灵性存在，或拍到明亮色调的灵性。）",
+  sq_s5_t: "后续措施",
+  sq_s5_d: "与来谈者进行 I-Search Program，并以净化心念的咨询等，继续由他自己疗愈根本原因的过程。",
+  sq_case1: "事例 1 — 姨母的灵性济度过程。（猫 → 螽斯 → 云雀之声的变化）",
+  sq_case2: "事例 2 — 幼年来谈者的咨询过程。（从幼儿园到小学五年级）画作由暗红色调转为白、黄、蓝、绿、粉的色调。",
+
+  tg_h2: "这 System 的两个目标",
+  tg_h2_en: "Two Goals",
+  tg_items: [
+    "I. 完成能够进行灵性疗愈的〈Soul Free System〉。",
+    "II. 完成能以清朗、明亮、透明的能量场之力使任何人进入觉悟的〈Buddha System〉。"
+  ],
+  tg_p1: "〈Buddha System〉只要把〈Soul Free System〉的 Incubation Chamber 功能再加强，便有可能实现。",
+
+  bd_h2: "Buddha System",
+  bd_h2_en: "Buddha System",
+  bd_lead: "把清朗、明亮、透明的能量场之力系统化，使任何人都能凭这力量进入觉悟。接上〈Buddha System〉，以透明能量场之力，使人进入觉悟的边界。",
+  bd_p1: "对于愿成就觉悟的健康之人 — 在（System 空间）之中",
+  bd_c1_t: "Gold Chamber",
+  bd_c1_d: "以金色能量场养育生命的〈田地〉。",
+  bd_c2_t: "White Chamber",
+  bd_c2_d: "以白色能量场呈现空寂纯粹的〈能量场〉。",
+  bd_c3_t: "Incubation Chamber",
+  bd_c3_d: "以透明能量场进入清朗、明亮、透明的〈真〉。",
+  bd_p2: "即使不经历艰难的修行，体得佛陀觉悟的日子也会到来。",
+  bd_p3: "完成使灵性澄明、让灵魂自由的〈Soul Free System〉与〈Buddha System〉。",
+
+  part2_k: "PART 2",
+  part2_h: "一个家族的往事",
+  part2_p: "一个灵魂的怨结、一个家族的兴亡，以及进化",
+  part2_en: "A Family History",
+
+  fam_h2: "一个家族的往事",
+  fam_sub: "一个灵魂的怨结、一个家族的兴亡，以及进化",
+  fam_h3_a: "多福之家",
+  fam_a1: "夫妇感情和睦，育有三个儿子和一个幺女。长子与次子相差一岁，三子与幺女相隔三四岁。父亲经营事业，挣得足以宽裕度日的钱。母亲只望着丈夫，照料一家。",
+  fam_a2: "与众人一样，历经战争与逃难。虽曾受苦，却不曾挨饿，也不曾有家人亡故。安然渡过难关，在首尔安顿下来。",
+  fam_a3: "长子考入最有名的 K 中学，次子考入私立名校 B 中学，三子考入公立名校 S 中学，幺女考入私立名校 J 中学。子女们书都读得好，是家中的骄傲。",
+  fam_a4: "三子考入 S 中学的那天，父亲喝下一杯本不能喝的酒。平日温雅如书生的他踹开大门，放声说：“我们的儿子们是最好的！”那大约是这家最盛的时候。",
+  fam_a5: "此后，父亲经营的场所失火。他靠信用周转事业，被债务所迫。事业艰难到难以承担。",
+
+  fam_h3_b: "次子的偏离",
+  fam_b1: "次子升入高中后便不去上学。这家里开始聚起乌云。“爱因斯坦能发现相对论，我也能。”“爱迪生能发明电，我也能。”他如此执拗，不去学校，开始把自己关在房里。父母无法理解这个在谋生艰难的岁月里、从不曾让他们看见一次难堪模样的儿子。长子与他年纪相仿，多少能够理解，一时在次子与父母之间充当桥梁。时光流逝，次子的偏离越来越深。虽无暴力，心性却日渐荒芜。终于每隔两三年便进出一次精神病院，一生过着零产出的日子。所幸两个女儿和一个儿子都长得好，晚年由子女奉养，尽了天年。",
+
+  fam_h3_c: "三子的偏离",
+  fam_c1: "他进了好中学，也顺利念完大学。与同辈交往之后，开始沉溺于酒。他说要帮父亲的事业而出门，又说为了生意，每天喝酒。因此生了酒病，腹中积水。住院抽出积水，又再喝酒，反复不已。读中学的儿子有一天放学回家，看见父亲坐在椅子上已经死去。办了丧事，骨灰撒在某座寺庙的后山。",
+
+  fam_h3_d: "幺女的坎坷",
+  fam_d1: "她生为三男一女中的老幺，独享了所有的疼爱。身体稍弱，中学高中都好好念完，大学也顺利毕业。眼睛与耳朵却渐渐暗了下来。她看过当时有名的眼科，甚至请美第八军军医检查，也查不出原因。依美军医生的劝告，在恶化之前学了点字。后来在常去的教会遇到一个荒唐的男人，怀了孕，又勉强结了婚。受不了那男人的暴力，给了赡养费而离婚。她为附体所苦，靠长兄安排的僧人帮助才脱身。余下的年月与儿子一同度过。",
+
+  fam_h3_e: "长子的奉献",
+  fam_e1: "长男自幼书读得好，总拿第一、得优等奖，又当班长。他好好照看弟妹，家里的事也默默操持。父母总以有这样的长子为荣。幼时身体较弱，读中学后便健壮起来。照看弟妹的同时仍爱读书，是聪慧端正的学生。中学高中时与朋友登山，共度愉快时光；大学时在托儿所与孩子们相处，活跃地奔走。",
+  fam_e2: "次子不去学校之后，家里的气氛坏了下去。在那之前他十分开朗，在众人的称赞中长大。弟妹们走偏之后，他在父母与弟妹之间调停。性格变得沉重，只剩一副严肃的模样。他曾梦想赴美留学，服完兵役，也通过了留学考试，准备几乎完毕，却因父亲事业场所失火而断了这梦。在军中，因为不肯给索钱的人钱，便在工兵队拿铁锹挖地，吃了许多苦。后来以 KATUSA 身份与美军一同生活，获得司令官表彰与特别晋升，颇显光彩。",
+  fam_e3: "大学毕业后当了公务员。以 WHO 基金在荷兰代尔夫特理工大学修完卫生工程的 MBA。往返日本等地，获总统表彰，是一名顺遂的公务员。然而父亲经营日久，因失火等事债务渐增。他想，总不能看着家人流落街头。于是放弃前途看好的公务员生活，递上辞呈。",
+  fam_e4: "从黎明到深夜，连星期日也没有，努力了二十多年。把原以为根本还不清的债一一还上。渐渐宽裕，为父母、兄弟和自己各备了一处住所。守着钱箱数钱的日子，他越来越厌恶。国家经济也由轻工业转向重工业，往后十年看来悲观，把工厂迁往中国也不容易。他定下 D-Day，收拾了事业，开了一间心理咨询室，以青少年为主进行咨询。",
+  fam_e5: "他感到体制内心理咨询的局限。于是决意开发——为那些像弟妹一样受了灵性创伤的孩子们，开发〈Soul Free System〉。他决心开发一套能以科学而合理的方法进行灵性疗愈的系统，而不靠个人的能力。起初他以为此生出生的理由，是照看父母兄弟；后来想法改变了：是疗愈、治疗那些因灵性创伤而无法自拔，或因自杀冲动、忧郁而受苦的孩子们。他认定，找出不靠僧人、巫者等个人能力、而以系统疗愈的方法，是此生的使命；并决心以那方法完成〈Soul Free System〉，广为传布。",
+
+  fam_h3_f: "葬礼那天，妹妹入院",
+  fam_f1: "受癌病折磨七年的父亲过世了。办完丧事，送往前山的那一天，幺妹因精神病住进了那家医院。看着这个妹妹，长子真的动了怒：“虽然看不见，但究竟是谁把我们一家弄成这样，我一定查出来，绝不原谅。”",
+
+  fam_h3_g: "愤怒与决意",
+  fam_g1: "放下顺遂公务员生活的长子，那些年不曾发过一次火。然而在幺妹因精神病入院的那天，决心定下了：“虽然看不见，但究竟是谁把我们一家弄成这样，我一定查出来，绝不原谅。”",
+
+  fam_h3_h: "解开附体",
+  fam_h1: "他明白，入院的幺妹不是单靠心理咨询就能疗愈的。他能感到妹妹体内另有一个存在，在摆布着她。他拜托妹妹常去教会的牧师，却没有多大效果。他打电话拜托一位僧人，僧人一接电话便说：“你妹妹体内坐着一个东西呢。”他吃了一惊。",
+  fam_h2: "他与妻子往返远处的一座寺庙，祈祷精进了三天。妹妹从附体中解脱，此后未曾复发，过得很好。三日祈祷之中，第一天他听见“猫叫的声音”，第二天听见“螽斯叫的声音”，最后一天听见“云雀高飞入天、啁啾歌唱的声音”。他能听见、也能确认附在妹妹身上的灵魂之灵性渐渐柔化、前往灵性界的过程。一同祈祷的妻子听不见，只有他听见，觉得神奇。僧人说：“居士开了听见天声的神通。”",
+  fam_h3_i: "驱魔师的解读",
+  fam_i1: "妹妹从附体中解脱、恢复正常之后，“定要查出把我们一家弄成这样的存在是谁”的决心仍不曾改变。为了解开这事，他四处打听，终于见到一位眼明的驱魔师。在驱魔师祈祷之处，他把父母的照片供在佛前，参与他的祈祷。祈祷了一个多时辰，他开口说道。",
+  fam_i2: "“大约四百多年前，你的父母也曾是夫妻。两班之家常纳妾。这家的丈夫有一天也纳了一房。正室的性情刚强，嫉妒到了极处。丈夫出门后，夫人叫下人把她用席子卷起来打。那妾因此死了。为了解开这怨恨，她今生投生为你母亲的妹妹。此后怀着恨意在这家里徘徊。你母亲性情仍强，她动不了她；长子也不是容易越过的人。于是把虚弱的弟妹一个一个弄坏。所幸长子为她开了天路，她好好走了自己的路。总之，你做了好事。”他把这些年的缘由说了出来。",
+  fam_i3: "“可是我母亲没有妹妹啊。”他这么说，驱魔师一句截断：“有。”——“是吗？”他便不再问。出来之后，他给远住的大姨母打电话：“姨母，我有个最小的姨母吗？”“有啊。”“可我怎么不知道？”“那丫头死得早，你自然不知道。”“那为什么没人告诉我？”“嫁了人，那不成器的女婿踢了她怀孕的肚子，连孩子一起死了。这算什么好事，还特地讲给你听？”",
+
+  fam_h3_j: "啊，原来如此",
+  fam_j1: "身体死了便消失，其中的灵魂却还活着。生前的怨恨原样带着走。伺机等待解开的机会，遇到适当的缘分，便要把结下的怨恨解开。",
+  fam_j2: "超乎善恶，业潜藏在藏识——阿赖耶识——之中，在今生遇到缘——机会——便会解开，这是他明白的。我们应当修心。应当柔和地结束这一生再离去——他如此相信了。他决心完成〈Soul Free System〉并广为传布，在灵性上解开受伤的灵魂，尤其是青少年。",
+
+  fam_h3_k: "无慈之慈，慈之无慈",
+  fam_k1: "长子帮助弟妹们虽然一文不赚，却在这一生不挨饿，还把子女养大。弟妹们则把受灵性侵害而受苦的模样给长子看，使他探究灵性界并有所悟。结果，长子使父母兄弟得以生活，父母兄弟则使长子修了心。",
+  fam_k2: "无慈之慈 — 他悟到了这一环。无慈成为慈、苦魂成为道的原理，就在这里。",
+  fam_close: "纵然死去，也原样负在灵魂里带去。",
+
+  poem_h2: "灵性的进化",
+  poem_h2_en: "Evolution of Spirituality",
+  poem_sub: "诗 — 收于《Soul Free System》第二部",
+  poem_a_d: "第一天",
+  poem_a_l: "猫凄厉地叫了",
+  poem_b_d: "第二天",
+  poem_b_l: "螽斯柔柔地发出草叶之声",
+  poem_c_d: "第三天",
+  poem_c_l: "云雀啁啾着高飞入天",
+  poem_l1: "三日里尽了我的诚心",
+  poem_l2: "数日之后，又是啁啾…… 感恩之心传了过来",
+  poem_l3: "缠在一张网里的缘分之环，美丽而严整",
+  poem_sig: "— 〈灵性的进化〉，选自诗画集",
+
+  fr_h2: "友人的话",
+  fr_sub: "权煜铉 — 首尔大学名誉教授",
+  fr_p1: "多年的朋友贤贞，把对灵性世界的探究与构想写成《使灵魂自由的 Soul Free System》出版，我为此感到欣喜。对于他长久以来为寻找能帮助心怀痛苦者之路所付出的热情与努力，我致以温暖的鼓励。",
+  fr_p2: "作者关注舒曼共振这类自然的电磁现象，探究光与生命、以及人的内在之间究竟有何关系。那探究从这样一个想法出发：光不仅有我们眼睛看得见的物质层面，也应有看不见的灵性之力。",
+  fr_p3: "在本书中，作者展开这样的构想：透明之光帮助人回到本来的清明自身，白光的灵性之力使内在的浊气澄清，金光的灵性之力能鼓舞生命力。更进一步，他愿营造这样一片光之力发生作用的空间，以减轻心的痛苦，助人获得心理、精神与灵性的恢复。我所理解的，这就是作者所求的“Soul Free System”的旨趣。",
+  fr_p4: "作者希望这套系统能帮助那些因忧郁与深重的内在痛苦而艰难的人，尤其是青少年。他也寻求以科学而合理的方式检视自己构想的方法，并希望志同道合者把这探究继续下去。",
+  fr_p5: "对于一生从事工程与科学的我，灵魂与灵性的问题并非熟悉的研究领域，要充分理解作者提出的说明与疗愈的可能性，确有困难。只是，温暖的爱与关怀能减轻心的痛苦、帮助人重获生活的力量，这一点我深有同感。在这本书的底处，我也读到了作者想要寻找这样一条帮助之路的认真心意。",
+  fr_p6: "愿今后随科学技术的发展，对人的内在的理解更加深入，作者的构想也经过客观的研究与验证，成为有益于人们生活的果实。",
+
+  au_h2: "作者简介",
+  au_h2_en: "The Author",
+  au_sub: "太空 玄楨 — 太公 贤贞",
+  au_lead: "诗人、诗画家。1943年生于首尔，学习土木工程，任职于首尔市，并在荷兰代尔夫特理工大学取得卫生工程硕士。1976年经营皮包公司，1987年夏开始写诗作画，1996年以六首诗在季刊《海东文学》登上诗坛。1997年开设〈贤贞心性开发咨询中心〉，为青少年作咨询，那段经历成为〈Soul Free System〉的根基。",
+  au_tl: [
+    "1943 — 生于首尔",
+    "1962 — 京畿高中毕业",
+    "1969 — 汉阳大学土木工程系毕业，任职首尔市",
+    "1973 — 荷兰代尔夫特理工大学卫生工程硕士",
+    "1976 — 经营高丽皮包",
+    "1987年夏 — 开始写诗与作画",
+    "1996年春 — 在仁寺洞德原画廊举办个展，出版诗画集《寻找心的一片》",
+    "1996年秋 — 以六首诗在季刊《海东文学》（秋季号）登上诗坛",
+    "1997年1月 — 开设并运营〈贤贞心性开发咨询中心〉",
+    "1997年春 — 诗集《活着，爱着，悟着》出版",
+    "2022年秋 — 诗画集《寻找心的一片 Ⅱ》出版",
+    "2023年秋 — 《Soul Free System》出版",
+    "2024年夏 — 第四诗集《贤贞与露娜的诗谈》",
+    "2024年冬 — 第五诗集《贤贞与露娜，以诗画交谈》",
+    "2024年冬 — 获首尔诗人协会“2024年度诗人奖”",
+    "2025年1月 — 开始“贤贞的画 TV”",
+    "2025年春 — 第六诗集《息，以及存在》",
+    "2025年冬 — 第七诗集《寻找心的一片 Ⅲ》"
+  ],
+  au_award: "获首尔诗人协会“2024年度诗人奖”",
+  au_p2: "书名与徽记设计 — 崔英宝。",
+
+  bk_h2: "图书信息",
+  bk_h2_en: "About the Book",
+  bk_k_author_t: "作者",
+  bk_k_author_d: "贤贞（太空 玄楨）",
+  bk_k_pub_t: "出版者",
+  bk_k_pub_d: "한누리미디어（Hanuri Media）",
+  bk_k_pub2_t: "发行人·设计",
+  bk_k_pub2_d: "金英兰 · 智善淑（书名与徽记 崔英宝）",
+  bk_k_ed_t: "出版日期",
+  bk_k_ed_d: "2023年11月7日 初版 · 2026年11月25日 再版",
+  bk_k_isbn_t: "ISBN",
+  bk_k_isbn_d: "978-89-7969-880-0 03180",
+  bk_k_price_t: "定价",
+  bk_k_price_d: "18,000韩元",
+  bk_k_page_t: "构成",
+  bk_k_page_d: "本文 + 附英文译本",
+  bk_q: "生命的存在，本来是透明的光。光看起来既是灵性的，又是物质的存在。看得见的光是物质的存在，而看不见的光的能量场，应当是灵性的存在。这透明的光带上个性，被限定为各自固有的光。重新回到透明的光，就是回到本来的我。种种颜色的光所拥有的、看不见的健康能量场发生作用的物质空间，被称为〈Soul Free System〉。",
+  bk_q_sig: "— 摘自作者的〈序文〉",
+
+  ft_h: "出处与说明",
+  ft_p1: "本网页是为介绍诗人贤贞的著作《Soul Free System》（한누리미디어，2023年初版、2026年再版）而制作的。所引文字、诗作与封面的著作权属于作者与出版社。",
+  ft_p2: "书中的研究是作者的提案，不能代替医学诊断或治疗。若为忧郁或自杀冲动所苦，请寻求专业人士的帮助。（韩国自杀预防咨询电话 109）",
+  ft_p3: "本网页为无需外部程序、即使没有网络也能打开的单文件。",
+  ft_copy: "© 2026 贤贞. All rights reserved."
+};
+
+
+/* Soul Free System — render engine (no external dependencies) */
+(function () {
+  "use strict";
+
+  var DICTS = { ko: window.L_KO, en: window.L_EN, ja: window.L_JA, zh: window.L_ZH };
+  var LANGS = ["ko", "en", "ja", "zh"];
+  var HTML_LANG = { ko: "ko", en: "en", ja: "ja", zh: "zh-Hans" };
+  var LANG_NAME = { ko: "한국어", en: "English", ja: "日本語", zh: "中文" };
+
+  /* ---------- small helpers ---------- */
+  function li(a) { return a.map(function (x) { return "<li>" + x + "</li>"; }).join(""); }
+  function kv(rows) {
+    return '<dl class="kv">' + rows.map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + "</dl>";
+  }
+  function cards(items) {
+    return '<div class="cards">' + items.map(function (c) {
+      return '<div class="card">' +
+        (c.dot ? '<div class="k"><span class="dot ' + c.dot + '"></span>' + c.k + "</div>" : '<div class="k">' + c.k + "</div>") +
+        (c.en ? '<div class="en">' + c.en + "</div>" : "") +
+        (c.d ? "<p>" + c.d + "</p>" : "") + "</div>";
+    }).join("") + "</div>";
+  }
+  function steps(a) {
+    return '<div class="flow">' + a.map(function (s) {
+      return '<div class="step"><span class="st">' + s[0] + "</span>" + (s[1] ? "<p>" + s[1] + "</p>" : "") + "</div>";
+    }).join("") + "</div>";
+  }
+  function h2(t, key, num) {
+    var en = t[key + "_en"];
+    return (num ? '<p class="sec-num">' + num + "</p>" : "") +
+      '<h2 class="sec-h" id="h-' + key + '">' + t[key] + (en ? '<span class="h-en">' + en + "</span>" : "") + "</h2>";
+  }
+  function ph(inner) { return "<p>" + inner + "</p>"; }
+
+  /* ---------- cover symbol ---------- */
+  function mark(size) {
+    return '<svg viewBox="0 0 200 200" role="img" aria-hidden="true" focusable="false">' +
+      '<defs><radialGradient id="sfg" cx="50%" cy="50%" r="50%">' +
+      '<stop offset="0%" stop-color="#7d7478"/><stop offset="100%" stop-color="#5c5458"/></radialGradient>' +
+      '<linearGradient id="gld" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f6c85a"/><stop offset="100%" stop-color="#c8781a"/></linearGradient>' +
+      '<linearGradient id="blu" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4f8fe6"/><stop offset="100%" stop-color="#1c4d9c"/></linearGradient></defs>' +
+      '<circle cx="100" cy="100" r="96" fill="url(#sfg)"/>' +
+      '<path d="M100 72 L127 124 L73 124 Z" fill="#0d0b0c"/>' +
+      '<line x1="100" y1="66" x2="100" y2="55" stroke="#0d0b0c" stroke-width="3"/>' +
+      '<line x1="74" y1="126" x2="63" y2="132" stroke="#0d0b0c" stroke-width="3"/>' +
+      '<line x1="126" y1="126" x2="137" y2="132" stroke="#0d0b0c" stroke-width="3"/>' +
+      '<circle cx="100" cy="45" r="15" fill="url(#blu)"/>' +
+      '<circle cx="50" cy="136" r="14" fill="#fdfdfb" stroke="#d8d4cc" stroke-width="1"/>' +
+      '<circle cx="150" cy="136" r="15" fill="url(#gld)"/>' +
+      "</svg>";
+  }
+
+  /* ---------- sections ---------- */
+  var SECTIONS = [
+    { id: "preface", nav: "nav_preface", build: function (t) {
+      return h2(t, "pre_h2") +
+        '<blockquote><p>' + t.pre_p1 + '</p><cite>' + t.pre_sig + "</cite></blockquote>" +
+        ph(t.pre_p2) + ph(t.pre_p3) + ph(t.pre_p4) +
+        '<div class="callout"><span class="t">' + t.pre_def_t + "</span>" +
+        cards([{ k: t.pre_def1_t, d: t.pre_def1_d }, { k: t.pre_def2_t, d: t.pre_def2_d }]) + "</div>" +
+        ph(t.pre_p5) + ph(t.pre_p6);
+    }},
+
+    { id: "light", nav: "nav_light", build: function (t) {
+      return h2(t, "light_h2") + '<p class="lead">' + t.light_lead + "</p>" +
+        cards([
+          { k: t.light_c1_k, d: t.light_c1_d, en: t.light_c1_en, dot: "trans" },
+          { k: t.light_c2_k, d: t.light_c2_d, en: t.light_c2_en, dot: "white" },
+          { k: t.light_c3_k, d: t.light_c3_d, en: t.light_c3_en, dot: "gold" }
+        ]) + '<p class="note">' + t.light_note + "</p>";
+    }},
+
+    { id: "part1", nav: "nav_part1", part: true, build: function (t) {
+      return '<section class="part-banner" id="part1"><div class="wrap">' +
+        '<p class="pb-k">' + t.part1_k + "</p><h2>" + t.part1_h + "</h2>" +
+        "<p>" + t.part1_p + '</p><p class="pb-en">' + t.part1_en + "</p></div></section>";
+    }, banner: true },
+
+    { id: "ideology", nav: "nav_ideology", build: function (t) {
+      return h2(t, "ideo_h2") + '<p class="lead">' + t.ideo_lead + "</p>" +
+        '<h3><span class="h3n">01</span>' + t.ideo_h3_space + "</h3><ul>" + li(t.ideo_space) + "</ul>" +
+        '<h3><span class="h3n">02</span>' + t.ideo_h3_para + "</h3><ul>" + li(t.ideo_para) + "</ul>" +
+        '<h3><span class="h3n">03</span>' + t.ideo_h3_design + "</h3>" +
+        kv([[t.ideo_k_atm_t, t.ideo_k_atm_d], [t.ideo_k_in_t, t.ideo_k_in_d], [t.ideo_k_fix_t, t.ideo_k_fix_d], [t.ideo_k_doc_t, t.ideo_k_doc_d], [t.ideo_k_op_t, t.ideo_k_op_d]]);
+    }},
+
+    { id: "goals", nav: "nav_goals", build: function (t) {
+      return h2(t, "goals_h2") + "<ul>" + li(t.goals_items) + "</ul>" +
+        '<p class="note">' + t.goals_note + "</p>" +
+        "<h3>" + t.goals_h3 + "</h3><ul>" + li(t.goals_q) + "</ul>";
+    }},
+
+    { id: "action", nav: "nav_action", build: function (t) {
+      return h2(t, "act_h2") +
+        cards([
+          { k: t.act_c1_t, d: t.act_c1_d, dot: "trans" },
+          { k: t.act_c2_t, d: t.act_c2_d, dot: "white" },
+          { k: t.act_c3_t, d: t.act_c3_d, dot: "gold" },
+          { k: t.act_c4_t, d: t.act_c4_d }
+        ]) + ph(t.act_p1) +
+        "<h3>" + t.act_h3_energy + "</h3><ul>" + li(t.act_energy) + "</ul>" +
+        '<div class="callout"><span class="t">Tip</span><p>' + t.act_tip + "</p></div>";
+    }},
+
+    { id: "why", nav: "nav_why", build: function (t) {
+      return h2(t, "why_h2") + "<ul>" + li(t.why_items) + "</ul>" +
+        '<p class="note">' + t.why_note + "</p>" +
+        '<div class="callout"><p>' + t.why_ref + "</p></div>";
+    }},
+
+    { id: "motivation", nav: "nav_motivation", build: function (t) {
+      return h2(t, "mot_h2") + "<blockquote><p>" + t.mot_q + "</p></blockquote>" + ph(t.mot_p1) + ph(t.mot_p2);
+    }},
+
+    { id: "study", nav: "nav_study", build: function (t) {
+      return h2(t, "study_h2") + '<p class="lead">' + t.study_lead + "</p>" +
+        "<ol>" + li(t.study_items) + "</ol>" + '<p class="note">' + t.study_note + "</p>";
+    }},
+
+    { id: "topics", nav: "nav_topics", build: function (t) {
+      return h2(t, "topics_h2") + '<p class="lead">' + t.topics_lead + "</p>" +
+        "<ol>" + li(t.topics_items) + "</ol>";
+    }},
+
+    { id: "counsel", nav: "nav_counsel", build: function (t) {
+      return h2(t, "coun_h2") + '<p class="lead">' + t.coun_lead + "</p>" +
+        "<ul>" + li(t.coun_items) + "</ul>";
+    }},
+
+    { id: "isearch", nav: "nav_isearch", build: function (t) {
+      return h2(t, "is_h2") + '<p class="lead">' + t.is_lead + "</p>" +
+        "<ul>" + li(t.is_items) + "</ul>" + '<p class="note">' + t.is_note + "</p>";
+    }},
+
+    { id: "thought", nav: "nav_thought", build: function (t) {
+      return h2(t, "th_h2") + ph(t.th_p1) + ph(t.th_p2);
+    }},
+
+    { id: "research", nav: "nav_research", build: function (t) {
+      return h2(t, "res_h2") +
+        "<h3>" + t.res_h3_1 + "</h3><ul>" + li(t.res_items) + "</ul>" +
+        "<h3>" + t.res_h3_2 + "</h3><ul>" + li(t.res_explore) + "</ul>";
+    }},
+
+    { id: "devices", nav: "nav_devices", build: function (t) {
+      return h2(t, "dev_h2") +
+        "<h3>" + t.dev_h3_1 + "</h3><ul>" + li(t.dev_items) + "</ul>" +
+        "<h3>" + t.dev_h3_2 + "</h3>" +
+        '<p class="note" style="margin-top:0">' + t.dev_src + "</p>" +
+        '<ul class="tight" style="columns:2;column-gap:1.6rem">' + li(t.dev_list) + "</ul>" +
+        "<style>@media(max-width:40rem){#devices ul.tight{columns:1!important}}</style>";
+    }},
+
+    { id: "journal", nav: "nav_journal", build: function (t) {
+      return h2(t, "jn_h2") +
+        "<h3>" + t.jn_h3_1 + "</h3><ul class='tight' style='columns:2;column-gap:1.6rem'>" + li(t.jn_items) + "</ul>" +
+        "<h3>" + t.jn_h3_2 + "</h3>" + ph(t.jn_p1) +
+        "<h3>" + t.jn_h3_3 + "</h3>" + ph(t.jn_p2);
+    }},
+
+    { id: "method", nav: "nav_method", build: function (t) {
+      return h2(t, "me_h2") +
+        "<h3>" + t.me_h3_1 + "</h3><ul>" + li(t.me_items) + "</ul>" +
+        "<h3>" + t.me_h3_2 + "</h3>" + ph(t.me_p1) + "<ul>" + li(t.me_items2) + "</ul>";
+    }},
+
+    { id: "first", nav: "nav_first", build: function (t) {
+      return h2(t, "f_h2") + '<p class="lead en-term">' + t.f_sub + "</p>" + ph(t.f_p1) +
+        cards([
+          { k: t.f_c1_t, en: t.f_c1_l, d: t.f_c1.map(function (x) { return "· " + x; }).join("<br>"), dot: "trans" },
+          { k: t.f_c2_t, en: t.f_c2_l, d: t.f_c2.map(function (x) { return "· " + x; }).join("<br>"), dot: "white" },
+          { k: t.f_c3_t, en: t.f_c3_l, d: t.f_c3.map(function (x) { return "· " + x; }).join("<br>"), dot: "gold" }
+        ]) + '<p class="note">' + t.f_extra + "</p>" +
+        "<h3>" + t.f_h3 + "</h3>" + ph(t.f_p_gold) + ph(t.f_p_white) + ph(t.f_p_trans) +
+        "<blockquote><p>" + t.f_sky + "</p></blockquote>" +
+        "<h3>" + t.f_h3_tool + "</h3>" + ph(t.f_ball) + ph(t.f_band);
+    }},
+
+    { id: "second", nav: "nav_second", build: function (t) {
+      return h2(t, "s_h2") + '<p class="lead en-term">' + t.s_sub + "</p>" + ph(t.s_p1) +
+        "<h3>" + t.s_h3_flow + "</h3>" +
+        cards([
+          { k: t.s_f1, dot: "trans" }, { k: t.s_f2, dot: "white" }, { k: t.s_f3, dot: "gold" }
+        ]) + "<blockquote><p>" + t.s_def + "</p></blockquote>" + ph(t.s_aim) +
+        "<h3>" + t.s_h3_view + "</h3>" + ph(t.s_p2) + ph(t.s_p3);
+    }},
+
+    { id: "third", nav: "nav_third", build: function (t) {
+      return h2(t, "t_h2") + '<p class="lead en-term">' + t.t_sub + "</p>" + ph(t.t_p1) +
+        "<h3>" + t.t_h3_view + "</h3>" + ph(t.t_p2) + ph(t.t_p3);
+    }},
+
+    { id: "master", nav: "nav_master", build: function (t) {
+      return h2(t, "mc_h2") + '<p class="lead">' + t.mc_sub + "</p>" +
+        "<h3>" + t.mc_h3 + "</h3>" +
+        steps([[t.mc_f1, ""], [t.mc_f2, ""], [t.mc_f3, ""]]) +
+        "<ul>" + li([t.mc_real, t.mc_spirit]) + "</ul>" + ph(t.mc_p2);
+    }},
+
+    { id: "making", nav: "nav_making", build: function (t) {
+      return h2(t, "mk_h2") + '<p class="lead">' + t.mk_sub + "</p>" +
+        "<blockquote><p>" + t.mk_p1 + "</p></blockquote>" +
+        "<ul>" + li(t.mk_ops) + "</ul>" + ph(t.mk_p2) +
+        '<div class="callout"><p>' + t.mk_wish + "</p></div>" + '<p class="note">' + t.mk_note + "</p>";
+    }},
+
+    { id: "superball", nav: "nav_superball", build: function (t) {
+      return h2(t, "sb_h2") + '<p class="lead en-term">' + t.sb_sub + "</p>" + ph(t.sb_p1) +
+        steps([[t.sb_f1, ""], [t.sb_f2, ""], [t.sb_f3, ""]]) +
+        ph(t.sb_p2) + "<blockquote><p>" + t.sb_p3 + "</p></blockquote>";
+    }},
+
+    { id: "proof", nav: "nav_proof", build: function (t) {
+      return h2(t, "pr_h2") + ph(t.pr_p1) +
+        steps([[t.pr_f1, ""], [t.pr_f2, ""], [t.pr_f3, ""], [t.pr_f4, ""]]) +
+        "<h3>" + t.pr_h3 + "</h3>" + ph(t.pr_p2) + ph(t.pr_p3) + ph(t.pr_p4) + ph(t.pr_p5) + ph(t.pr_p6) + ph(t.pr_p7) +
+        '<div class="callout"><span class="t">Caution</span><p>' + t.pr_warn + "</p></div>";
+    }},
+
+    { id: "sequence", nav: "nav_sequence", build: function (t) {
+      return h2(t, "sq_h2") + '<p class="note" style="margin-top:0">' + t.sq_note + "</p>" +
+        steps([[t.sq_s1_t, t.sq_s1_d], [t.sq_s2_t, t.sq_s2_d], [t.sq_s3_t, t.sq_s3_d], [t.sq_s4_t, t.sq_s4_d], [t.sq_s5_t, t.sq_s5_d]]) +
+        "<ul>" + li([t.sq_case1, t.sq_case2]) + "</ul>";
+    }},
+
+    { id: "twogoals", nav: "nav_twogoals", build: function (t) {
+      return h2(t, "tg_h2") + "<ol>" + li(t.tg_items) + "</ol>" + ph(t.tg_p1);
+    }},
+
+    { id: "buddha", nav: "nav_buddha", build: function (t) {
+      return h2(t, "bd_h2") + '<p class="lead">' + t.bd_lead + "</p>" + ph(t.bd_p1) +
+        cards([
+          { k: t.bd_c1_t, d: t.bd_c1_d, dot: "gold" },
+          { k: t.bd_c2_t, d: t.bd_c2_d, dot: "white" },
+          { k: t.bd_c3_t, d: t.bd_c3_d, dot: "trans" }
+        ]) + "<blockquote><p>" + t.bd_p2 + "</p></blockquote>" + ph(t.bd_p3);
+    }},
+
+    { id: "part2", nav: "nav_part2", part: true, build: function (t) {
+      return '<section class="part-banner" id="part2"><div class="wrap">' +
+        '<p class="pb-k">' + t.part2_k + "</p><h2>" + t.part2_h + "</h2>" +
+        "<p>" + t.part2_p + '</p><p class="pb-en">' + t.part2_en + "</p></div></section>";
+    }, banner: true },
+
+    { id: "family", nav: "nav_family", build: function (t) {
+      return h2(t, "fam_h2") + '<p class="lead">' + t.fam_sub + "</p>" +
+        "<h3>" + t.fam_h3_a + "</h3>" + ph(t.fam_a1) + ph(t.fam_a2) + ph(t.fam_a3) + ph(t.fam_a4) + ph(t.fam_a5) +
+        "<h3>" + t.fam_h3_b + "</h3>" + ph(t.fam_b1) +
+        "<h3>" + t.fam_h3_c + "</h3>" + ph(t.fam_c1) +
+        "<h3>" + t.fam_h3_d + "</h3>" + ph(t.fam_d1) +
+        "<h3>" + t.fam_h3_e + "</h3>" + ph(t.fam_e1) + ph(t.fam_e2) + ph(t.fam_e3) + ph(t.fam_e4) + ph(t.fam_e5) +
+        "<h3>" + t.fam_h3_f + "</h3>" + ph(t.fam_f1) +
+        "<h3>" + t.fam_h3_g + "</h3>" + ph(t.fam_g1) +
+        "<h3>" + t.fam_h3_h + "</h3>" + ph(t.fam_h1) + ph(t.fam_h2) +
+        "<h3>" + t.fam_h3_i + "</h3>" + ph(t.fam_i1) + ph(t.fam_i2) + ph(t.fam_i3) +
+        "<h3>" + t.fam_h3_j + "</h3>" + ph(t.fam_j1) + ph(t.fam_j2) +
+        "<h3>" + t.fam_h3_k + "</h3>" + ph(t.fam_k1) + ph(t.fam_k2) +
+        "<blockquote><p>" + t.fam_close + "</p></blockquote>";
+    }},
+
+    { id: "poem", nav: "nav_poem", build: function (t) {
+      return h2(t, "poem_h2") + '<p class="note" style="margin-top:0">' + t.poem_sub + "</p>" +
+        '<div class="poem"><p class="ph">' + t.poem_h2_en + "</p>" +
+        "<p><em>" + t.poem_a_d + "</em></p><p>" + t.poem_a_l + "</p>" +
+        '<div class="gap"></div><p><em>' + t.poem_b_d + "</em></p><p>" + t.poem_b_l + "</p>" +
+        '<div class="gap"></div><p><em>' + t.poem_c_d + "</em></p><p>" + t.poem_c_l + "</p>" +
+        '<div class="gap"></div><p>' + t.poem_l1 + "</p><p>" + t.poem_l2 + "</p>" +
+        '<div class="gap"></div><p>' + t.poem_l3 + "</p>" +
+        '<p class="sig">' + t.poem_sig + "</p></div>";
+    }},
+
+    { id: "friend", nav: "nav_friend", build: function (t) {
+      return h2(t, "fr_h2") + '<p class="lead">' + t.fr_sub + "</p>" +
+        ph(t.fr_p1) + ph(t.fr_p2) + ph(t.fr_p3) + ph(t.fr_p4) + ph(t.fr_p5) + ph(t.fr_p6);
+    }},
+
+    { id: "author", nav: "nav_author", build: function (t) {
+      return h2(t, "au_h2") + '<p class="lead"><strong>' + t.au_sub + "</strong></p>" + ph(t.au_lead) +
+        '<ul class="tl">' + t.au_tl.map(function (x) {
+          var p = x.indexOf(" — ");
+          return p > 0 ? "<li><span class='y'>" + x.slice(0, p) + "</span>" + x.slice(p + 3) + "</li>" : "<li>" + x + "</li>";
+        }).join("") + "</ul>" +
+        '<div class="callout"><p>' + t.au_award + "</p></div>" + '<p class="note">' + t.au_p2 + "</p>";
+    }},
+
+    { id: "book", nav: "nav_book", build: function (t) {
+      return h2(t, "bk_h2") +
+        kv([[t.bk_k_author_t, t.bk_k_author_d], [t.bk_k_pub_t, t.bk_k_pub_d], [t.bk_k_pub2_t, t.bk_k_pub2_d],
+            [t.bk_k_ed_t, t.bk_k_ed_d], [t.bk_k_isbn_t, t.bk_k_isbn_d], [t.bk_k_price_t, t.bk_k_price_d], [t.bk_k_page_t, t.bk_k_page_d]]) +
+        "<blockquote><p>" + t.bk_q + '</p><cite>' + t.bk_q_sig + "</cite></blockquote>";
+    }}
+  ];
+
+  /* ---------- render ---------- */
+  var app = document.getElementById("app");
+  var tocEl = document.getElementById("toc-list");
+  var heroEl = document.getElementById("hero");
+  var footEl = document.getElementById("foot-body");
+  var htmlEl = document.documentElement;
+
+  function renderHero(t) {
+    heroEl.innerHTML =
+      '<div class="hero-in">' +
+        '<div class="hero-copy">' +
+          '<p class="hero-kicker">' + t.hero_kicker + "</p>" +
+          "<h1>Soul Free System</h1>" +
+          '<p class="hero-sub">' + t.brand_sub + "</p>" +
+          '<hr class="hero-rule">' +
+          '<p class="hero-desc">' + t.hero_desc + "</p>" +
+          '<p class="hero-meta">' + t.hero_meta + "</p>" +
+          '<div class="hero-cta"><a class="cta" href="#preface">' + t.hero_btn_read + '</a><a class="cta ghost" href="#toc">' + t.hero_btn_toc + "</a></div>" +
+        "</div>" +
+        '<div class="hero-art">' +
+          '<div class="cover-wrap"><img src="cover.jpg" alt="' + t.cover_caption + '"></div>' +
+          '<p class="caption">' + t.cover_caption + "</p>" +
+          '<div style="width:6.5rem;margin-top:.2rem">' + mark() + "</div>" +
+          '<p class="caption">' + t.symbol_caption + "</p>" +
+        "</div>" +
+      "</div>";
+  }
+
+  function renderApp(lang) {
+    var t = DICTS[lang] || DICTS.ko;
+    htmlEl.lang = HTML_LANG[lang];
+    document.body.setAttribute("data-lang", lang);
+    document.title = t.doc_title;
+
+    var n = 0;
+    app.innerHTML = SECTIONS.map(function (s) {
+      if (s.banner) return s.build(t);
+      n += 1;
+      return '<section class="sec" id="' + s.id + '"><div class="wrap">' + s.build(t) + "</div></section>";
+    }).join("");
+
+    var m = 0;
+    tocEl.innerHTML = SECTIONS.map(function (s) {
+      if (s.banner) {
+        return '<li><a class="part" href="#' + s.id + '"><span class="n">§</span>' + t[s.nav] + "</a></li>";
+      }
+      m += 1;
+      return '<li><a href="#' + s.id + '"><span class="n">' + (m < 10 ? "0" : "") + m + "</span>" + t[s.nav] + "</a></li>";
+    }).join("");
+
+    renderHero(t);
+
+    footEl.innerHTML =
+      "<h2>" + t.ft_h + "</h2><p>" + t.ft_p1 + "</p><p>" + t.ft_p2 + '</p><p class="disc">' + t.ft_p3 + "</p>" +
+      '<p class="copy">' + t.ft_copy + "</p>";
+
+    // header / labels
+    var bs = document.getElementById("brand-sub"); if (bs) bs.textContent = t.brand_sub;
+    var tt = document.getElementById("toc-title"); if (tt) tt.textContent = t.toc_title;
+    var rb = document.getElementById("resetBtn"); if (rb) rb.textContent = t.reset;
+    var ll = document.getElementById("langLabel"); if (ll) ll.textContent = t.lang_label;
+    var fl = document.getElementById("fsLabel"); if (fl) fl.textContent = t.font_label;
+    var lg = document.getElementById("langGroup"); if (lg) lg.setAttribute("aria-label", t.lang_label);
+    var toclead = document.getElementById("toc-lead");
+    if (toclead) toclead.textContent = t.toc_lead;
+
+    // language buttons
+    Array.prototype.forEach.call(document.querySelectorAll(".btn.lang"), function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    });
+
+    // back to top button label
+    var bt = document.getElementById("backtop");
+    if (bt) { bt.setAttribute("aria-label", t.back_top); bt.setAttribute("title", t.back_top); }
+    if (rb) { rb.setAttribute("title", t.reset_title); }
+  }
+
+  /* ---------- font size ---------- */
+  var FS_KEY = "sfs.fs", LANG_KEY = "sfs.lang", FS_DEFAULT = 20, FS_MIN = 15, FS_MAX = 34;
+
+  function applyFS(px) {
+    px = Math.max(FS_MIN, Math.min(FS_MAX, px));
+    htmlEl.style.setProperty("--fs", px + "px");
+    try { localStorage.setItem(FS_KEY, String(px)); } catch (e) {}
+    return px;
+  }
+  var cur = FS_DEFAULT;
+  try { var saved = parseInt(localStorage.getItem(FS_KEY), 10); if (saved) cur = saved; } catch (e) {}
+  applyFS(cur);
+
+  window.SFS = {
+    setLang: function (lang) {
+      if (LANGS.indexOf(lang) < 0) lang = "ko";
+      renderApp(lang);
+      try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+      // keep focus context
+      window.scrollTo({ top: 0, behavior: "auto" });
+    },
+    bigger: function () { applyFS(cur + 2); cur = Math.min(FS_MAX, cur + 2); },
+    smaller: function () { applyFS(cur - 2); cur = Math.max(FS_MIN, cur - 2); },
+    reset: function () { cur = FS_DEFAULT; applyFS(cur); }
+  };
+
+  /* ---------- boot ---------- */
+  var boot = "ko";
+  try { var l = localStorage.getItem(LANG_KEY); if (l && LANGS.indexOf(l) >= 0) boot = l; } catch (e) {}
+  renderApp(boot);
+
+  // back-to-top visibility
+  var bt = document.getElementById("backtop");
+  window.addEventListener("scroll", function () {
+    if (!bt) return;
+    if (window.scrollY > 700) bt.classList.add("show"); else bt.classList.remove("show");
+  }, { passive: true });
+  if (bt) bt.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+})();
+
+</script>
+</body>
+</html>
